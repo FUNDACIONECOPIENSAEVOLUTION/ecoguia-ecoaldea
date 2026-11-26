@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ECOGUÍA: guías agroecológicas para ecoaldeas y ecogranjas, con calendarios, alimentación, costos y economía circular segura.">
+<meta name="theme-color" content="#133e32">
+<title>ECOGUÍA | Fundación Ecopiensa Evolution</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#catalogo">Saltar al catálogo</a>
+<header class="topbar"><div class="container nav">
+<a class="brand" href="#inicio"><img alt="Logotipo de Ecopiensa Evolution" src="logo%20ecopiensa%20%20traspaewncia.png"><span><b>ECOGUÍA</b><small>Fundación Ecopiensa Evolution</small></span></a>
+<nav aria-label="Navegación principal"><a href="#catalogo">Guías</a><a href="#circuito">Economía circular</a><a href="#costos">Simulador</a><a class="nav-link" target="_blank" rel="noopener" href="https://github.com/FUNDACIONECOPIENSAEVOLUTION/ecoguia-ecoaldea">GitHub ↗</a></nav>
+</div></header>
+<main>
+<section id="inicio" class="hero"><div class="container hero-grid">
+<div class="hero-text"><p class="eyebrow">🌿 Biblioteca abierta de producción sostenible · Versión 0.1</p>
+<h1>Una guía para cada cultivo. <em>Todo conectado.</em></h1>
+<p class="lead">Aprende a planear una ecogranja paso a paso: peces, gallinas, hortalizas y bioinsumos, con calendarios, alimentación y presupuestos editables.</p>
+<div class="actions"><a class="btn primary" href="#catalogo">Explorar guías <span>↗</span></a><a class="btn outline" href="#circuito">Ver las conexiones</a></div>
+<p class="smallnote">Enfoque agroecológico, bienestar animal y economía circular con controles de inocuidad.</p>
+</div>
+<div class="hero-image"><div class="image-label">SISTEMA PRODUCTIVO INTEGRADO</div><img src="assets/circuito.svg" alt="Esquema propio: huerta, larvas y gallinas vinculadas mediante procesos seguros; piscicultura con tratamiento de agua y excedentes a ECO-CIA."></div>
+</div></section>
+<section class="quick"><div class="container counters"><div><strong>04</strong><span>guías iniciales</span></div><div><strong>02</strong><span>calculadoras de alimento</span></div><div><strong>100%</strong><span>costos editables</span></div><div><strong>01</strong><span>ecosistema interconectado</span></div></div></section>
+<section class="section" id="catalogo"><div class="container">
+<div class="sectionhead"><div><span class="eyebrow dark">CONOCIMIENTO APLICADO</span><h2>Biblioteca de producción</h2><p>Selecciona una unidad para consultar fases, necesidades, rutinas, riesgos y relaciones con otras guías.</p></div><span class="draft">● Fichas en validación técnica</span></div>
+<div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Buscar guías</span><input id="buscar" type="search" placeholder="Buscar cultivo, animal o tecnología…" autocomplete="off"></label><div id="filtros" class="filters" aria-label="Filtrar por categoría"></div></div>
+<div id="cards" class="cards" aria-live="polite"></div><p id="sinResultados" class="empty" hidden>No encontramos una guía con ese término.</p>
+<article id="detalle" class="detail" hidden aria-live="polite"></article>
+</div></section>
+<section class="section alt" id="circuito"><div class="container">
+<div class="sectionhead"><div><span class="eyebrow dark">APROVECHAR SIN CONTAMINAR</span><h2>Conexiones entre unidades</h2><p>La economía circular requiere procesos intermedios, controles sanitarios y registros. No todas las salidas son alimento o abono inmediato.</p></div></div>
+<div class="connections">
+<div class="connection"><b>🥬 Huerta</b><span>Restos vegetales <em>limpios y segregados</em></span><span class="arrow">↓</span><b>🐛 Mosca soldado negra</b><span>Larvas tratadas y verificadas</span><span class="arrow">↓</span><b>🐔 Gallinas</b></div>
+<div class="connection"><b>🐔 Gallinas</b><span>Gallinaza recolectada aparte</span><span class="arrow">↓</span><b>♻️ Compostaje controlado</b><span>Maduración y verificación</span><span class="arrow">↓</span><b>🍅 Suelo de huerta</b></div>
+<div class="connection"><b>🐟 Piscicultura</b><span>Agua y sólidos separados</span><span class="arrow">↓</span><b>💧 Filtración / biofiltro</b><span>Calidad del agua verificada</span><span class="arrow">↓</span><b>🌱 Cultivo apto</b></div>
+</div>
+<p class="notice">⚠️ Nunca incorporar estiércol fresco directamente a peces u hortalizas; tampoco dar a animales insectos producidos sobre residuos de origen dudoso. ECO-CIA es independiente: recibe excedentes aprovechables cuando corresponde.</p>
+</div></section>
+<section class="section" id="costos"><div class="container cost-grid">
+<div><span class="eyebrow dark">PLANIFICACIÓN EN COP</span><h2>Calcula cuánto alimento necesitas</h2><p>Simula un gasto de 30 días con el tamaño de tu lote, peso real y precio local del alimento. El costo es orientativo y <strong>no equivale al presupuesto completo del ciclo</strong>.</p>
+<div class="calcbadge">Ejemplos editables, no cotizaciones ni promesas de rendimiento.</div></div>
+<form id="calc" class="calculator">
+<label>Producción<select id="tipoCalc"><option value="fish">🐟 Tilapia de engorde</option><option value="hens">🐔 Gallinas ponedoras</option></select></label>
+<div class="fieldrow"><label>Número de animales<input id="cantidad" type="number" min="1" max="999999" step="1" value="100"></label><label id="pesoLabel">Peso medio por pez (g)<input id="peso" type="number" min="1" max="50000" step="1" value="200"></label></div>
+<div class="fieldrow"><label id="tasaLabel">Ración (% biomasa/día)<input id="tasa" type="number" min="0.1" max="30" step="0.1" value="3"></label><label>Precio alimento (COP/kg)<input id="precio" type="number" min="0" max="10000000" step="100" value="3600"></label></div>
+<div class="calcresult"><span>Alimento diario estimado</span><strong id="kgDia">—</strong><span>Alimento en 30 días, a biomasa constante</span><strong id="kgMes">—</strong><span>Costo estimado / 30 días</span><strong id="costoMes">—</strong></div>
+<p id="calcWarning" class="fineprint"></p>
+</form>
+</div></section>
+<section class="section bottom"><div class="container finalcta"><div><span class="eyebrow">PRÓXIMAS GUÍAS</span><h2>Seguiremos ampliando la biblioteca</h2><p>Cachama, pollos de engorde, lechuga, fríjol, compost, lombricultura, captación de agua, energía solar y módulos de modelado 3D.</p></div><a class="btn outline light" href="docs/hoja-de-ruta.md">Consultar hoja de ruta ↗</a></div></section>
+</main>
+<footer><div class="container foot"><span>© Fundación Ecopiensa Evolution · ECOGUÍA</span><span>Agroecología ≠ certificación orgánica. <a href="docs/criterios-tecnicos.md">Criterios técnicos</a> · <a href="https://github.com/FUNDACIONECOPIENSAEVOLUTION/ecoguia-ecoaldea">Repositorio</a></span></div></footer>
+<script src="data/guias.js"></script><script src="app.js"></script>
+</body>
+</html>

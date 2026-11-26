@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="t d"><title id="t">Ecosistema ECOGUÍA</title><desc id="d">Tres circuitos productivos conectados con tratamientos sanitarios y una unidad de excedentes separada.</desc>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e9f8e3"/><stop offset="1" stop-color="#c9ebe5"/></linearGradient></defs>
+<rect width="600" height="450" rx="26" fill="url(#g)"/>
+<path d="M173 117 H285 M401 117 H446 M180 288 H285 M401 288 H446 M119 166V240 M344 166V240 M505 166V240" stroke="#528a6e" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 10" fill="none"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="25" y="40" width="175" height="130" rx="24" fill="#fff" stroke="#96c5a8"/><text x="112" y="94" font-size="43">🍅</text><text x="112" y="128" font-size="17" font-weight="bold" fill="#235741">HUERTA</text><text x="112" y="149" font-size="12" fill="#6d8e7a">Vegetales limpios</text>
+<rect x="229" y="40" width="174" height="130" rx="24" fill="#fff" stroke="#96c5a8"/><text x="316" y="94" font-size="43">🐛</text><text x="316" y="128" font-size="17" font-weight="bold" fill="#235741">LARVAS</text><text x="316" y="149" font-size="12" fill="#6d8e7a">Proceso controlado</text>
+<rect x="432" y="40" width="142" height="130" rx="24" fill="#fff" stroke="#96c5a8"/><text x="503" y="94" font-size="43">🐔</text><text x="503" y="128" font-size="17" font-weight="bold" fill="#235741">GALLINAS</text><text x="503" y="149" font-size="12" fill="#6d8e7a">Dieta completa</text>
+<rect x="25" y="238" width="175" height="128" rx="24" fill="#fff" stroke="#96c5a8"/><text x="112" y="291" font-size="41">🐟</text><text x="112" y="326" font-size="17" font-weight="bold" fill="#235741">PECES</text><text x="112" y="348" font-size="12" fill="#6d8e7a">Agua segura</text>
+<rect x="229" y="238" width="174" height="128" rx="24" fill="#fff" stroke="#96c5a8"/><text x="316" y="291" font-size="41">♻️</text><text x="316" y="326" font-size="17" font-weight="bold" fill="#235741">TRATAMIENTO</text><text x="316" y="348" font-size="12" fill="#6d8e7a">Compost / filtros</text>
+<rect x="432" y="238" width="142" height="128" rx="24" fill="#fff" stroke="#96c5a8"/><text x="503" y="291" font-size="41">🌿</text><text x="503" y="326" font-size="17" font-weight="bold" fill="#235741">SUELO VIVO</text><text x="503" y="348" font-size="12" fill="#6d8e7a">Aprovechamiento</text>
+<rect x="205" y="391" width="193" height="39" rx="19" fill="#174a37"/><text x="302" y="416" font-size="14" font-weight="bold" fill="#fff">ECO-CIA · excedentes</text>
+</g></svg>

@@ -1,0 +1,25 @@
+(function(){
+"use strict";
+const items=Array.isArray(window.ECOGUIAS)?window.ECOGUIAS:[];
+const $=id=>document.getElementById(id);
+const cards=$("cards"),filters=$("filtros"),input=$("buscar"),detail=$("detalle");
+const categories=["Todas",...new Set(items.map(g=>g.cat))];
+let current="Todas";
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+const money=n=>new Intl.NumberFormat("es-CO",{style:"currency",currency:"COP",maximumFractionDigits:0}).format(n);
+const kg=n=>new Intl.NumberFormat("es-CO",{maximumFractionDigits:2}).format(n)+" kg";
+function showFilters(){filters.innerHTML=categories.map(c=>'<button type="button" class="filter" aria-pressed="'+(c===current)+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>').join("");}
+function render(){const term=input.value.trim().toLocaleLowerCase("es");const visible=items.filter(g=>(current==="Todas"||g.cat===current)&&[g.name,g.cat,g.scientific,g.intro,...g.inputs].join(" ").toLocaleLowerCase("es").includes(term));cards.innerHTML=visible.map(g=>'<article class="guide-card"><div class="cardart '+esc(g.color)+'"><span class="emoji" aria-hidden="true">'+esc(g.icon)+'</span></div><div class="cardmain"><div class="cardtag">'+esc(g.cat)+'</div><h3>'+esc(g.name)+'</h3><p>'+esc(g.intro)+'</p><div class="cardmeta"><span>⏱ '+esc(g.eta)+'</span><span>Borrador 0.1</span></div><button type="button" data-guide="'+esc(g.id)+'" aria-label="Abrir guía de '+esc(g.name)+'">Ver ficha técnica ↗</button></div></article>').join("");$("sinResultados").hidden=!!visible.length;}
+filters.addEventListener("click",e=>{const b=e.target.closest("button[data-cat]");if(!b)return;current=b.dataset.cat;showFilters();render();});
+cards.addEventListener("click",e=>{const b=e.target.closest("button[data-guide]");if(!b)return;show(items.find(g=>g.id===b.dataset.guide));});
+input.addEventListener("input",render);
+function show(g){if(!g)return;
+detail.hidden=false;detail.innerHTML='<div class="detailhead"><div><div class="eyebrow dark">'+esc(g.cat)+' · BORRADOR TÉCNICO</div><h2>'+esc(g.icon)+' '+esc(g.name)+'</h2><div class="sub"><i>'+esc(g.scientific)+'</i> · '+esc(g.eta)+'</div><p>'+esc(g.intro)+'</p><p><b>Referencia productiva:</b> '+esc(g.yield)+'</p></div><button class="close" type="button" id="closeDetail" aria-label="Cerrar ficha">✕ Cerrar</button></div><h3>Calendario de trabajo (valores orientativos)</h3><div class="timeline">'+g.phases.map(p=>'<div class="phase"><strong>'+esc(p[0])+'</strong><span>'+esc(p[1])+'</span><small>'+esc(p[2])+'</small></div>').join("")+'</div><div class="detailgrid"><div class="detailbox"><h3>Herramientas e insumos</h3><ul>'+g.inputs.map(t=>'<li>'+esc(t)+'</li>').join("")+'</ul></div><div class="detailbox"><h3>Rutina operativa</h3><ul>'+g.routine.map(t=>'<li>'+esc(t)+'</li>').join("")+'</ul></div></div><div class="notice"><b>Bioseguridad:</b> '+esc(g.risk)+'</div><h3>Relaciones con otras guías</h3><ul>'+g.connections.map(c=>{const match=items.find(x=>x.id===c[0]);return '<li><b>'+esc(match?.name||c[0])+':</b> '+esc(c[1])+'</li>';}).join("")+'</ul><div class="detailbottom"><a class="doclink" target="_blank" rel="noopener" href="'+esc(g.doc)+'">Leer la guía completa ↗</a><div class="sources"><b>Fuentes:</b>'+g.sources.map(s=>'<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+' ↗</a>').join("")+'</div></div>';
+$("closeDetail").addEventListener("click",()=>{detail.hidden=true;document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});});
+detail.scrollIntoView({behavior:"smooth",block:"start"});}
+const kind=$("tipoCalc"),qty=$("cantidad"),weight=$("peso"),rate=$("tasa"),price=$("precio");
+function configure(){const fish=kind.value==="fish";qty.value=fish?100:50;weight.value=fish?200:115;rate.value=3;rate.disabled=!fish;$("pesoLabel").childNodes[0].nodeValue=fish?"Peso medio por pez (g)":"Consumo adulto (g/ave/día)";$("tasaLabel").childNodes[0].nodeValue=fish?"Ración (% biomasa/día)":"Ración (solo aplica a peces)";price.value=fish?3600:2700;calculate();}
+function calculate(){const n=Math.max(0,Number(qty.value)||0),w=Math.max(0,Number(weight.value)||0),p=Math.max(0,Number(price.value)||0),r=Math.max(0,Number(rate.value)||0);const daily=kind.value==="fish"?n*w/1000*r/100:n*w/1000;$("kgDia").textContent=kg(daily);$("kgMes").textContent=kg(daily*30);$("costoMes").textContent=money(daily*30*p);$("calcWarning").textContent=kind.value==="fish"?"Biomasa y porcentaje se mantienen fijos en este ejemplo de 30 días; en cultivo real el pez crece y se recalcula la ración mediante muestreos y calidad de agua.":"Consumo por ave de referencia: ajustar a genética, clima y postura. El costo excluye cría, insumos, instalaciones y sanidad.";}
+kind.addEventListener("change",configure);[qty,weight,rate,price].forEach(el=>el.addEventListener("input",calculate));
+showFilters();render();calculate();
+})();
