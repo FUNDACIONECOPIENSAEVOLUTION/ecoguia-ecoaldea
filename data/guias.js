@@ -313,5 +313,346 @@ window.ECOGUIAS = [
     ],
     "image": "assets/fotos/03_huerta_hortalizas.jpg",
     "layout": "Ensayo: 20 plantas a 0,50 m entre plantas × 1 m entre hileras: unos 10 m² netos de camas, sin senderos; ajustar a variedad y ventilación."
+  },
+  {
+    "id": "lechuga",
+    "name": "Lechuga",
+    "scientific": "Lactuca sativa",
+    "cat": "Hortalizas",
+    "eta": "40–60 días (tipo hoja)",
+    "icon": "",
+    "color": "orange",
+    "intro": "Clima fresco; en tierras cálidas ensayar variedades tolerantes y sombra parcial.",
+    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
+    "layout": "Suelo friable, drenado y con materia orgánica madura; cama de 1 m de ancho, 20–30 cm entre plantas según variedad.",
+    "phases": [
+      [
+        "Días 0–10",
+        "Emergencia",
+        "Mantener humedad superficial"
+      ],
+      [
+        "Semanas 2–3",
+        "Hojas verdaderas",
+        "Aclarar o trasplantar"
+      ],
+      [
+        "Semanas 4–6",
+        "Roseta",
+        "Revisar calor y humedad"
+      ],
+      [
+        "Días 40–60",
+        "Cosecha",
+        "Cortar hojas o planta según variedad"
+      ]
+    ],
+    "inputs": [
+      "Suelo friable, drenado y con materia orgánica madura; cama de 1 m de ancho, 20–30 cm entre plantas según variedad.",
+      "Sembrar superficialmente en semillero o cama; mantener humedad; aclarar y trasplantar con raíces intactas."
+    ],
+    "routine": [
+      "Compost maduro antes de sembrar según análisis; revisar vigor semanalmente y corregir nitrógeno solo si se diagnostica déficit; evitar estiércol crudo.",
+      "Revisar humedad cada mañana; riego suave al suelo, especialmente al germinar; evitar saturación.",
+      "Pulgones, babosas y espigado por calor; malla, monitoreo y rotación; lavar con agua segura."
+    ],
+    "risk": "Pulgones, babosas y espigado por calor; malla, monitoreo y rotación; lavar con agua segura.",
+    "connections": [
+      [
+        "compost",
+        "Usar únicamente compost maduro y apto según análisis."
+      ],
+      [
+        "mosca",
+        "Segregar descartes vegetales sanos para bioconversión controlada."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-lettuce-endive-and-radicchio"
+      ],
+      [
+        "Manejo del suelo",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+      ]
+    ],
+    "doc": "guias/hortalizas/lechuga.md",
+    "climate": "Clima fresco; en tierras cálidas ensayar variedades tolerantes y sombra parcial.",
+    "plant": "Sembrar superficialmente en semillero o cama; mantener humedad; aclarar y trasplantar con raíces intactas.",
+    "feed": "Compost maduro antes de sembrar según análisis; revisar vigor semanalmente y corregir nitrógeno solo si se diagnostica déficit; evitar estiércol crudo.",
+    "water": "Revisar humedad cada mañana; riego suave al suelo, especialmente al germinar; evitar saturación."
+  },
+  {
+    "id": "zanahoria",
+    "name": "Zanahoria",
+    "scientific": "Daucus carota",
+    "cat": "Hortalizas",
+    "eta": "50–75 días, según variedad",
+    "icon": "",
+    "color": "orange",
+    "intro": "Preferir ambientes frescos y suelos profundos.",
+    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
+    "layout": "Suelo franco arenoso, sin piedras ni terrones; siembra directa en hileras separadas 25–30 cm, aclarar a 5–8 cm.",
+    "phases": [
+      [
+        "Semana 1–3",
+        "Emergencia",
+        "Evitar costra superficial"
+      ],
+      [
+        "Semana 3–4",
+        "Aclareo",
+        "Separar plantas"
+      ],
+      [
+        "Semana 5–8",
+        "Engrosamiento",
+        "Mantener humedad estable"
+      ],
+      [
+        "Días 50–75",
+        "Cosecha",
+        "Comprobar diámetro y calidad"
+      ]
+    ],
+    "inputs": [
+      "Suelo franco arenoso, sin piedras ni terrones; siembra directa en hileras separadas 25–30 cm, aclarar a 5–8 cm.",
+      "Preparar cama fina y sembrar poco profundo; no trasplantar raíces; aclarar temprano."
+    ],
+    "routine": [
+      "Compost completamente maduro incorporado antes de siembra según análisis; evitar estiércol fresco y exceso de nitrógeno que favorece follaje.",
+      "Mantener humedad superficial durante emergencia; después riego uniforme según humedad a profundidad.",
+      "Evitar compactación, alternar familias, vigilar mosca de la zanahoria y pudriciones."
+    ],
+    "risk": "Evitar compactación, alternar familias, vigilar mosca de la zanahoria y pudriciones.",
+    "connections": [
+      [
+        "compost",
+        "Usar únicamente compost maduro y apto según análisis."
+      ],
+      [
+        "mosca",
+        "Segregar descartes vegetales sanos para bioconversión controlada."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips"
+      ],
+      [
+        "Manejo del suelo",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+      ]
+    ],
+    "doc": "guias/hortalizas/zanahoria.md",
+    "climate": "Preferir ambientes frescos y suelos profundos.",
+    "plant": "Preparar cama fina y sembrar poco profundo; no trasplantar raíces; aclarar temprano.",
+    "feed": "Compost completamente maduro incorporado antes de siembra según análisis; evitar estiércol fresco y exceso de nitrógeno que favorece follaje.",
+    "water": "Mantener humedad superficial durante emergencia; después riego uniforme según humedad a profundidad."
+  },
+  {
+    "id": "habichuela",
+    "name": "Habichuela",
+    "scientific": "Phaseolus vulgaris",
+    "cat": "Hortalizas",
+    "eta": "45–65 días, variedades arbustivas",
+    "icon": "",
+    "color": "orange",
+    "intro": "Clima templado a cálido sin calor extremo.",
+    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
+    "layout": "Suelo drenado, con estructura estable; ensayo de hileras a 45–60 cm y plantas a 10–15 cm.",
+    "phases": [
+      [
+        "Semana 1–2",
+        "Emergencia",
+        "Revisar población"
+      ],
+      [
+        "Semana 3–4",
+        "Desarrollo",
+        "Tutorar si corresponde"
+      ],
+      [
+        "Semana 4–6",
+        "Floración",
+        "Evitar estrés hídrico"
+      ],
+      [
+        "Días 45–65",
+        "Vainas tiernas",
+        "Cosechar periódicamente"
+      ]
+    ],
+    "inputs": [
+      "Suelo drenado, con estructura estable; ensayo de hileras a 45–60 cm y plantas a 10–15 cm.",
+      "Siembra directa de semilla sana, aproximadamente 2–3 cm de profundidad; instalar soporte si es trepadora."
+    ],
+    "routine": [
+      "Compost maduro previo según análisis; evitar exceso de nitrógeno; verificar nodulación y fósforo/potasio antes de complementar.",
+      "Revisar humedad diaria, especialmente floración y llenado de vainas; regar al pie.",
+      "Monitorear antracnosis, roya y trips; no manipular follaje mojado; rotar con otras familias."
+    ],
+    "risk": "Monitorear antracnosis, roya y trips; no manipular follaje mojado; rotar con otras familias.",
+    "connections": [
+      [
+        "compost",
+        "Usar únicamente compost maduro y apto según análisis."
+      ],
+      [
+        "mosca",
+        "Segregar descartes vegetales sanos para bioconversión controlada."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/climate-resilience-resources-vegetable-growers-minnesota"
+      ],
+      [
+        "Manejo del suelo",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+      ]
+    ],
+    "doc": "guias/hortalizas/habichuela.md",
+    "climate": "Clima templado a cálido sin calor extremo.",
+    "plant": "Siembra directa de semilla sana, aproximadamente 2–3 cm de profundidad; instalar soporte si es trepadora.",
+    "feed": "Compost maduro previo según análisis; evitar exceso de nitrógeno; verificar nodulación y fósforo/potasio antes de complementar.",
+    "water": "Revisar humedad diaria, especialmente floración y llenado de vainas; regar al pie."
+  },
+  {
+    "id": "yuca",
+    "name": "Yuca",
+    "scientific": "Manihot esculenta",
+    "cat": "Raíces y tubérculos",
+    "eta": "8–12 meses como hipótesis de planificación",
+    "icon": "",
+    "color": "orange",
+    "intro": "Zonas cálidas; seleccionar material regional y verificar aptitud local.",
+    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
+    "layout": "Suelo profundo, aireado y sin encharcamiento; módulo de ensayo 1 × 1 m por planta.",
+    "phases": [
+      [
+        "Mes 0",
+        "Estaca",
+        "Seleccionar material sano"
+      ],
+      [
+        "Mes 1–2",
+        "Brotación",
+        "Controlar competencia"
+      ],
+      [
+        "Mes 3–6",
+        "Desarrollo",
+        "Monitorear nutrición"
+      ],
+      [
+        "Mes 8–12",
+        "Cosecha tentativa",
+        "Muestrear raíces y materia seca"
+      ]
+    ],
+    "inputs": [
+      "Suelo profundo, aireado y sin encharcamiento; módulo de ensayo 1 × 1 m por planta.",
+      "Seleccionar estacas sanas de tallo maduro, preparar terreno con mínima perturbación y sembrar según recomendación varietal."
+    ],
+    "routine": [
+      "Compost maduro antes de siembra según análisis; evaluar potasio y otros nutrientes durante establecimiento y engrosamiento; no aplicar dosis fijas.",
+      "Asegurar humedad durante establecimiento; luego regar según lluvia y suelo, evitando saturación.",
+      "Vigilar bacteriosis, ácaros y pudriciones; usar material sano. No consumir raíces crudas; procesar apropiadamente según variedad."
+    ],
+    "risk": "Vigilar bacteriosis, ácaros y pudriciones; usar material sano. No consumir raíces crudas; procesar apropiadamente según variedad.",
+    "connections": [
+      [
+        "compost",
+        "Usar únicamente compost maduro y apto según análisis."
+      ],
+      [
+        "mosca",
+        "Segregar descartes vegetales sanos para bioconversión controlada."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/401"
+      ],
+      [
+        "Manejo del suelo",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+      ]
+    ],
+    "doc": "guias/raices/yuca.md",
+    "climate": "Zonas cálidas; seleccionar material regional y verificar aptitud local.",
+    "plant": "Seleccionar estacas sanas de tallo maduro, preparar terreno con mínima perturbación y sembrar según recomendación varietal.",
+    "feed": "Compost maduro antes de siembra según análisis; evaluar potasio y otros nutrientes durante establecimiento y engrosamiento; no aplicar dosis fijas.",
+    "water": "Asegurar humedad durante establecimiento; luego regar según lluvia y suelo, evitando saturación."
+  },
+  {
+    "id": "compost",
+    "name": "Compostaje controlado",
+    "scientific": "Proceso biológico aeróbico",
+    "cat": "Bioinsumos",
+    "eta": "Semanas a meses, según madurez",
+    "icon": "",
+    "color": "orange",
+    "intro": "Área cubierta, ventilada y separada de alimentos y fuentes de agua.",
+    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
+    "layout": "Base drenada con control de lixiviados; módulo piloto de aproximadamente 1 m³, sin asumir capacidad térmica.",
+    "phases": [
+      [
+        "Inicio",
+        "Clasificación",
+        "Separar materiales"
+      ],
+      [
+        "Fase activa",
+        "Calentamiento",
+        "Registrar temperatura"
+      ],
+      [
+        "Enfriamiento",
+        "Estabilización",
+        "Mantener aireación"
+      ],
+      [
+        "Maduración",
+        "Producto evaluado",
+        "Verificar madurez e inocuidad"
+      ]
+    ],
+    "inputs": [
+      "Base drenada con control de lixiviados; módulo piloto de aproximadamente 1 m³, sin asumir capacidad térmica.",
+      "Separar residuos vegetales limpios y material seco; mezclar, humedecer y registrar temperatura; manejar estiércoles en proceso separado validado."
+    ],
+    "routine": [
+      "Equilibrar materiales ricos en carbono y nitrógeno; ajustar humedad y aireación según medición, no calendario fijo.",
+      "Revisar temperatura, humedad y olor diariamente; voltear si el protocolo lo requiere; dejar madurar.",
+      "No usar residuos peligrosos ni compost inmaduro; para estiércoles verificar reducción de patógenos y análisis antes de usar en cultivos."
+    ],
+    "risk": "No usar residuos peligrosos ni compost inmaduro; para estiércoles verificar reducción de patógenos y análisis antes de usar en cultivos.",
+    "connections": [
+      [
+        "mosca",
+        "Segregar descartes vegetales sanos para bioconversión controlada."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+      ],
+      [
+        "Manejo del suelo",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+      ]
+    ],
+    "doc": "guias/bioinsumos/compost.md",
+    "climate": "Área cubierta, ventilada y separada de alimentos y fuentes de agua.",
+    "plant": "Separar residuos vegetales limpios y material seco; mezclar, humedecer y registrar temperatura; manejar estiércoles en proceso separado validado.",
+    "feed": "Equilibrar materiales ricos en carbono y nitrógeno; ajustar humedad y aireación según medición, no calendario fijo.",
+    "water": "Revisar temperatura, humedad y olor diariamente; voltear si el protocolo lo requiere; dejar madurar."
   }
 ];
