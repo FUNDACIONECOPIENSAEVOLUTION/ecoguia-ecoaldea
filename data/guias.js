@@ -78,7 +78,8 @@ window.ECOGUIAS = [
         "https://redcol.minciencias.gov.co/Record/Agrosavia2_69d9bf5cf9d1b565284780ebf3990dc7/Description"
       ]
     ],
-    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/08_acuicultura_peces.jpg"
+    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/08_acuicultura_peces.jpg",
+    "layout": "Estanque en tierra: ejemplo de 5 × 10 m (50 m²) y profundidad orientativa 1–1,5 m. La FAO describe 1–2 peces/m² para sistemas de estanque poco intensivos (50–100 peces aquí), condicionado a agua, oxígeno y permisos; no extrapolar a tanques."
   },
   {
     "id": "ponedoras",
@@ -159,7 +160,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/05_avicultura_gallinas.jpg"
+    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/05_avicultura_gallinas.jpg",
+    "layout": "50 gallinas: entre 14 y 23 m² interiores como referencia educativa de 3–5 ft²/ave (UMN), además de patio, sombra y zonas de manejo. Adaptar al bienestar y normas locales."
   },
   {
     "id": "mosca",
@@ -233,7 +235,8 @@ window.ECOGUIAS = [
         "FAO AGRIS: sustratos vegetales",
         "https://agris.fao.org/search/en/records/65de351663b8185d9ca787cc"
       ]
-    ]
+    ],
+    "layout": "Ensayo: dos bandejas lavables de 60 × 40 × 15 cm. La carga de larvas, cantidad de sustrato y rendimiento deben comprobarse experimentalmente; dimensiones no son una capacidad certificada."
   },
   {
     "id": "tomate",
@@ -308,6 +311,7 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/03_huerta_hortalizas.jpg"
+    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/03_huerta_hortalizas.jpg",
+    "layout": "Ensayo: 20 plantas a 0,50 m entre plantas × 1 m entre hileras: unos 10 m² netos de camas, sin senderos; ajustar a variedad y ventilación."
   }
 ];

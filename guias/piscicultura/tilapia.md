@@ -12,6 +12,11 @@ Cría semi-intensiva de tilapia (verificar especie y origen permitido) en estanq
 4. Medir oxígeno disuelto, pH y temperatura al menos en la mañana; disponer de oxímetro confiable y registro.
 5. Incorporar alevines de origen trazable. Aclimatarlos siguiendo el proveedor, evitando cambios bruscos.
 
+## Dimensiones de un módulo piloto
+Un estanque **en tierra** de **5 m × 10 m = 50 m²**, de **1–1,5 m de profundidad** orientativa, sirve como ejemplo de dimensionamiento. En sistemas extensivos FAO refiere **1–2 peces/m²**: en ese ejemplo, **50–100 alevines**, sujetos a calidad/renovación de agua, oxígeno, permisos, destino de efluentes y manejo hasta la cosecha. No extrapolar esa densidad a tanques de recirculación.
+
+Fuentes: [FAO, tilapia del Nilo](https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm) y [FAO, estanques de agua cálida](https://www.fao.org/4/t8389e/T8389E11.htm).
+
 ## Crecimiento orientativo (escenario de planificación, no curva certificada)
 | Momento desde siembra | Peso individual orientativo | Decisión |
 | --- | --- | --- |

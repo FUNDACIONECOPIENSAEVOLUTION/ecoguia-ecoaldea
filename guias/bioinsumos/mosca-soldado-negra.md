@@ -8,6 +8,9 @@ Las larvas pueden bioconvertir determinadas corrientes orgánicas en biomasa; el
 ## Instalación piloto
 Área sombreada, separada de cocina y fuentes de agua, con superficies lavables; contenedores con ventilación, protección de aves/roedores, bandejas, tamices y báscula. Controlar temperatura, humedad, olores y limpieza. Mantener lotes identificados.
 
+## Dimensiones de la prueba inicial
+Como ejemplo de infraestructura de ensayo, **dos bandejas lavables de 60 × 40 × 15 cm** dentro de una zona separada, sombreada y ventilada. La cantidad de larvas, sustrato y rendimiento **no se obtiene** del volumen teórico de la bandeja: medir y registrar por lote, evitando sobrecarga y lixiviados.
+
 ## Materias primas: criterios
 **Fase inicial permitida en el piloto educativo:** cáscaras y descartes **vegetales limpios de preconsumo**, sin plaguicidas, separados de empaques, vidrio y metales. Picar y dosificar según capacidad de procesado de las larvas.
 

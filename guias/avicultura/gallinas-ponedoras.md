@@ -5,6 +5,9 @@
 ## Propósito y escala piloto
 Unidad familiar ilustrativa de **50 gallinas ponedoras**. Es un ejemplo didáctico, no recomendación de densidad ni garantía de huevos. Separar áreas de aves y alimentos; ofrecer refugio ventilado, seco, nidos, perchas, sombra, patio seguro y agua potable ininterrumpida. Bioseguridad para visitantes, roedores y aves silvestres.
 
+## Dimensiones de un módulo piloto
+Para **50 ponedoras**, un rango de **3–5 pies² interiores/ave** señalado por Minnesota Extension equivale a **14–23 m² de superficie interior**. Además se necesita patio accesible, sombra, nidos, perchas, alimentación y protección. Este rango es orientativo y requiere validación de bienestar y normativas locales. Fuente: [UMN](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs).
+
 ## Calendario
 | Edad | Etapa | Meta de manejo |
 | --- | --- | --- |

@@ -8,6 +8,9 @@ Producir tomate con diversidad, cobertura vegetal, compost maduro, control cultu
 ## Preparación del lugar
 Elegir sitio soleado, con drenaje, agua segura, acceso a monitoreo y rotación respecto de otras solanáceas. Levantar análisis de suelo y materia orgánica; hacer camas, acolchado vegetal limpio y tutorado. Distancias definitivas según variedad y sistema; como primera hipótesis para ensayar considerar 40–60 cm entre plantas, verificando ventilación, vigor y recomendaciones agronómicas locales.
 
+## Dimensiones de un módulo piloto
+Para **20 plantas**, ensayar **0,50 m entre plantas × 1 m entre hileras** da aproximadamente **10 m² netos de cultivo**, sin incluir pasillos. Ajustar según porte de la variedad, sistema de entutorado, humedad y ventilación. [UMN Extension](https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/bacterial-spot-of-tomato-and-pepper) presenta espaciamientos diferenciados según manejo.
+
 ## Calendario ilustrativo
 | Fase | Tiempo orientativo | Tarea |
 | --- | --- | --- |
