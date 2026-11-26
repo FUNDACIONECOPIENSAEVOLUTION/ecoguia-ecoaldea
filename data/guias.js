@@ -77,7 +77,8 @@ window.ECOGUIAS = [
         "AGROSAVIA: policultivos",
         "https://redcol.minciencias.gov.co/Record/Agrosavia2_69d9bf5cf9d1b565284780ebf3990dc7/Description"
       ]
-    ]
+    ],
+    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/08_acuicultura_peces.jpg"
   },
   {
     "id": "ponedoras",
@@ -157,7 +158,8 @@ window.ECOGUIAS = [
         "ICA: agricultura ecológica",
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
-    ]
+    ],
+    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/05_avicultura_gallinas.jpg"
   },
   {
     "id": "mosca",
@@ -305,6 +307,7 @@ window.ECOGUIAS = [
         "ICA: agricultura ecológica",
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
-    ]
+    ],
+    "image": "https://raw.githubusercontent.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/main/assets/biblioteca/ecoaldeas/paquete-01/03_huerta_hortalizas.jpg"
   }
 ];

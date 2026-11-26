@@ -52,3 +52,6 @@ Peces: cachama, bocachico, especies nativas autorizadas. Animales: pollos de eng
 ## Licencias y recursos
 
 No se asigna licencia abierta automáticamente al código ni a la marca. La Fundación podrá definir por separado licencia del contenido, código, fotografías y renders. La imagen del logo institucional original se conserva sin alteración. El SVG de la primera versión es una creación original del portal.
+## Ilustraciones reutilizadas
+
+Se reutilizan por URL imágenes conceptuales del repositorio institucional [Ecorecycle](https://github.com/FUNDACIONECOPIENSAEVOLUTION/Ecorecycle/tree/main/assets/biblioteca/ecoaldeas), especialmente los paquetes 01 y 02 de ecoaldeas. Permanecen en el repositorio de origen (no se duplican ni alteran). No deben presentarse como fotografías de instalaciones ejecutadas ni como prueba de rendimiento. Si el repositorio de origen cambia de ruta, las tarjetas conservan su alternativa gráfica y deben actualizarse los enlaces.
