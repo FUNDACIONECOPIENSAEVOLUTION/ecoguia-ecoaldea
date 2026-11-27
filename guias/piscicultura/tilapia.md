@@ -51,3 +51,5 @@ Biomasa estimada; número sembrado/vivo; temperatura, oxígeno, pH; ingesta; sig
 - [WorldFish – manejo de estanques](https://digitalarchive.worldfishcenter.org/items/2f4f1cf3-e31b-43fb-a1ea-0c97b81856dd)
 - [FAO – acuaponía](https://www.fao.org/newsroom/story/Seven-rules-of-thumb-to-follow-in-aquaponics/en)
 - [AGROSAVIA – policultivos y peces](https://redcol.minciencias.gov.co/Record/Agrosavia2_69d9bf5cf9d1b565284780ebf3990dc7/Description)
+## Control cuantitativo de alimentación
+Ejemplo de planificación: 100 peces de 200 g representan 20 kg de biomasa. A una tasa ilustrativa de 3 % diario son 600 g de alimento al día, o 300 g por toma si se divide en dos. La tasa real depende de la talla, temperatura, oxígeno y ficha del alimento. Registrar biomasa semanal o quincenal, consumo, mortalidad y oxígeno al amanecer. No usar larvas como dieta exclusiva. Si el alimento cuesta 3.600 COP/kg (supuesto, no cotización), la ración constante costaría 2.160 COP/día. Recalcular tras cada muestreo.

@@ -40,3 +40,6 @@ Registrar cantidad, unidad, precio COP, fecha y proveedor de insumos, mano de ob
 
 ## Referencia de consulta
 - https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/297
+
+## Aforo del potrero
+Tomar muestras representativas con un marco de área conocida, pesar material fresco y determinar materia seca con análisis. Ejemplo: 0,8 kg frescos/m² con 25 % de materia seca representan 2.000 kg MS/ha; al aprovechar 60 % quedan 1.200 kg MS/ha utilizables. Son supuestos, no rendimiento garantizado. Dividir la oferta utilizable por demanda diaria del lote para estimar días de ocupación; ajustar por altura residual, suelo, especie y rebrote.

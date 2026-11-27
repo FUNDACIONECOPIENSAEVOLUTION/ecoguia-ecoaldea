@@ -1,0 +1,32 @@
+name: Generar PDF ECOGUIA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['guias/**','data/guias.js','atlas.js','manual.js','guia.html','biblioteca.html','styles.css','assets/atlas/**','scripts/generar-pdf.mjs','.github/workflows/ecoguia-pdf.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ecoguia-pdf
+  cancel-in-progress: true
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/generar-pdf.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ECOGUIA-PDF
+          path: pdf/
+      - run: |
+          git config user.name "ECOGUIA PDF"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pdf/
+          git diff --cached --quiet || git commit -m "docs: regenerar manuales PDF ilustrados"
+          git push origin HEAD:main

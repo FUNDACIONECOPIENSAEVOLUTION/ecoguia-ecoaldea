@@ -38,3 +38,5 @@ Entradas por lote, vacunación y manejo veterinario, bajas, edad, alimento (kg/d
 - [University of Minnesota – criar gallinas para huevos](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs)
 - [University of Minnesota – pollitas y levante](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets)
 - [University of Minnesota – inocuidad del compost](https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/can-i-safely-use-animal-based-compost.html)
+## Balance diario del módulo de 50 aves
+Ejemplo de planificación para adultas: 115 g de dieta completa por ave/día equivalen a 5,75 kg/día y 172,5 kg en 30 días. A 2.700 COP/kg hipotéticos, el costo mensual es 465.750 COP. El consumo real depende de genética, calor y producción. Revisar comederos, agua y aves mañana y tarde; mantener acceso continuo y pesar una muestra semanal durante levante. Maíz y larvas son ingredientes, no una dieta completa; formular con un profesional.

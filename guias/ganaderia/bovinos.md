@@ -40,3 +40,6 @@ Registrar cantidad, unidad, precio COP, fecha y proveedor de insumos, mano de ob
 
 ## Referencia de consulta
 - https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/455
+
+## Presupuesto de materia seca y capacidad de carga
+Ejemplo: 5 bovinos de 400 kg con consumo supuesto de 2,5 % del peso vivo requieren 50 kg de materia seca al día. Si el forraje contiene 25 % de materia seca, se necesitan 200 kg frescos consumidos, antes de pérdidas. Con aprovechamiento supuesto del 60 %, la oferta requerida es 83,3 kg de materia seca/día. Aforar potreros en estación seca y ajustar la carga; registrar peso, condición corporal y agua. No fijar dieta únicamente por esta fórmula.
