@@ -654,5 +654,335 @@ window.ECOGUIAS = [
     "plant": "Separar residuos vegetales limpios y material seco; mezclar, humedecer y registrar temperatura; manejar estiércoles en proceso separado validado.",
     "feed": "Equilibrar materiales ricos en carbono y nitrógeno; ajustar humedad y aireación según medición, no calendario fijo.",
     "water": "Revisar temperatura, humedad y olor diariamente; voltear si el protocolo lo requiere; dejar madurar."
+  },
+  {
+    "id": "pollo",
+    "name": "Pollo de engorde",
+    "scientific": "Gallus gallus domesticus",
+    "cat": "Avicultura",
+    "eta": "35–42 días comercial; campero variable",
+    "icon": "",
+    "color": "orange",
+    "intro": "Preparar galpón limpio y seco, calefacción controlada, bebederos y comederos antes de llegada; verificar origen y plan veterinario.",
+    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
+    "layout": "Lote piloto de 50 aves; dimensionar área por kg vivos finales, ventilación y bienestar, no solo número de aves.",
+    "phases": [
+      [
+        "Día 1",
+        "Recepción",
+        "Pesar muestra y comprobar agua"
+      ],
+      [
+        "Día 7",
+        "Inicio",
+        "Verificar uniformidad"
+      ],
+      [
+        "Día 14",
+        "Crecimiento",
+        "Revisar cama y consumo"
+      ],
+      [
+        "Día 21",
+        "Desarrollo",
+        "Pesar y ajustar equipos"
+      ],
+      [
+        "Día 28",
+        "Engorde",
+        "Controlar carga térmica"
+      ],
+      [
+        "Días 35–42",
+        "Salida comercial",
+        "Decidir por peso, bienestar y mercado"
+      ]
+    ],
+    "inputs": [
+      "Lote piloto de 50 aves; dimensionar área por kg vivos finales, ventilación y bienestar, no solo número de aves.",
+      "Preparar galpón limpio y seco, calefacción controlada, bebederos y comederos antes de llegada; verificar origen y plan veterinario."
+    ],
+    "routine": [
+      "Alimento completo iniciador, crecimiento y finalizador según genética; acceso continuo a agua y alimento. Registrar consumo diario, no reemplazar concentrado con maíz o larvas sin formulación.",
+      "Revisar temperatura a nivel de pollito y comportamiento varias veces al día, cama seca, ventilación y agua; pesar muestra semanal."
+    ],
+    "risk": "Mortalidad inusual, jadeo o cojera requieren revisión veterinaria; separar lotes y compostar cama bajo protocolo validado.",
+    "connections": [
+      [
+        "compost",
+        "Aprovechar residuos aptos mediante compostaje controlado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://aviagen.com/es/brands/ross/products/ross-308-ap"
+      ]
+    ],
+    "doc": "guias/avicultura/pollo.md"
+  },
+  {
+    "id": "cachama",
+    "name": "Cachama blanca",
+    "scientific": "Piaractus brachypomus",
+    "cat": "Piscicultura",
+    "eta": "6–8 meses: escenario preliminar",
+    "icon": "",
+    "color": "orange",
+    "intro": "Verificar aptitud regional, especie autorizada y proveedor de alevines; preparar estanque, aireación, drenaje y control de escapes; aclimatar antes de sembrar.",
+    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
+    "layout": "Estanque piloto de 50 m² como ejemplo geométrico, profundidad y densidad definidas por técnico según oxígeno, caudal, biomasa y permisos.",
+    "phases": [
+      [
+        "Inicio",
+        "Alevines",
+        "Registrar talla y origen"
+      ],
+      [
+        "Semanas 1–2",
+        "Adaptación",
+        "Vigilar mortalidad y agua"
+      ],
+      [
+        "Meses 1–2",
+        "Juveniles",
+        "Muestrear biomasa"
+      ],
+      [
+        "Meses 3–5",
+        "Engorde",
+        "Recalcular raciones"
+      ],
+      [
+        "Meses 5–6",
+        "Pre-cosecha",
+        "Evaluar peso comercial"
+      ],
+      [
+        "Meses 6–8",
+        "Cosecha tentativa",
+        "Confirmar peso y cadena de frío"
+      ]
+    ],
+    "inputs": [
+      "Estanque piloto de 50 m² como ejemplo geométrico, profundidad y densidad definidas por técnico según oxígeno, caudal, biomasa y permisos.",
+      "Verificar aptitud regional, especie autorizada y proveedor de alevines; preparar estanque, aireación, drenaje y control de escapes; aclimatar antes de sembrar."
+    ],
+    "routine": [
+      "Alimento completo para cachama según etapa y talla; calcular kg/día = biomasa viva × tasa diaria/100; ajustar con tabla del proveedor, temperatura y apetito. Fraccionar en tomas diurnas.",
+      "Medir oxígeno especialmente al amanecer, temperatura y pH; revisar sólidos y amonio; pesar muestra quincenal."
+    ],
+    "risk": "No incorporar estiércol, agua residual o residuos crudos al estanque. Suspender alimentación ante estrés por hipoxia y corregir con asistencia técnica.",
+    "connections": [
+      [
+        "compost",
+        "Aprovechar residuos aptos mediante compostaje controlado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://upra.gov.co/sites/default/files/publicaciones/documentos/20240320_Zonif_Cachama.pdf"
+      ]
+    ],
+    "doc": "guias/piscicultura/cachama.md"
+  },
+  {
+    "id": "maiz",
+    "name": "Maíz",
+    "scientific": "Zea mays",
+    "cat": "Cereales",
+    "eta": "14–20 semanas: grano seco, variable",
+    "icon": "",
+    "color": "orange",
+    "intro": "Seleccionar semilla regional; sembrar al inicio de lluvias confiables o con riego; profundidad según textura y humedad; registrar emergencia y población.",
+    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
+    "layout": "Suelo profundo, drenado y fértil. Piloto de 100 m² con surcos de 0,8 m y unas 4 plantas por metro lineal, sujeto a variedad.",
+    "phases": [
+      [
+        "Día 0",
+        "Siembra",
+        "Registrar semilla y lote"
+      ],
+      [
+        "Días 5–10",
+        "Emergencia",
+        "Contar plantas"
+      ],
+      [
+        "Semanas 2–5",
+        "Vegetativo temprano",
+        "Revisar nutrición"
+      ],
+      [
+        "Semanas 5–8",
+        "Desarrollo",
+        "Monitorear cogollero"
+      ],
+      [
+        "Semanas 9–14",
+        "Llenado",
+        "Evitar estrés hídrico"
+      ],
+      [
+        "Semanas 14–20",
+        "Cosecha tentativa",
+        "Distinguir choclo de grano seco"
+      ]
+    ],
+    "inputs": [
+      "Suelo profundo, drenado y fértil. Piloto de 100 m² con surcos de 0,8 m y unas 4 plantas por metro lineal, sujeto a variedad.",
+      "Seleccionar semilla regional; sembrar al inicio de lluvias confiables o con riego; profundidad según textura y humedad; registrar emergencia y población."
+    ],
+    "routine": [
+      "Aplicar compost maduro antes de siembra según análisis. Revisar necesidad de N en fase vegetativa temprana y P/K según diagnóstico. Usar biofertilizantes validados, no asumir que sustituyen toda la nutrición.",
+      "Revisar humedad especialmente en emergencia, floración y llenado; cobertura y control de arvenses sin dañar raíces."
+    ],
+    "risk": "Monitorear cogollero, enfermedades y pudriciones; manejo integrado y conservación de enemigos naturales. Secar grano y controlar humedad y micotoxinas.",
+    "connections": [
+      [
+        "compost",
+        "Aprovechar residuos aptos mediante compostaje controlado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://vivo.agrosavia.co/display/rete2096"
+      ]
+    ],
+    "doc": "guias/cereales/maiz.md"
+  },
+  {
+    "id": "pimenton",
+    "name": "Pimentón",
+    "scientific": "Capsicum annuum",
+    "cat": "Hortalizas",
+    "eta": "14–20 semanas desde siembra: hipótesis",
+    "icon": "",
+    "color": "orange",
+    "intro": "Sembrar en bandejas limpias; trasplantar plántulas endurecidas sin enterrar excesivamente el tallo; instalar tutorado según porte.",
+    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
+    "layout": "Suelo franco y drenado, pH orientativo 6–7; ensayo de 0,45 m entre plantas y 0,9 m entre hileras.",
+    "phases": [
+      [
+        "Días 8–14",
+        "Germinación",
+        "Mantener sustrato húmedo"
+      ],
+      [
+        "Semanas 3–5",
+        "Plántula",
+        "Revisar raíces"
+      ],
+      [
+        "Semanas 5–7",
+        "Trasplante",
+        "Endurecer antes"
+      ],
+      [
+        "Semanas 8–10",
+        "Floración",
+        "Revisar estrés"
+      ],
+      [
+        "Semanas 10–14",
+        "Fructificación",
+        "Mantener humedad"
+      ],
+      [
+        "Semanas 14–20",
+        "Cosecha tentativa",
+        "Cortar con pedúnculo"
+      ]
+    ],
+    "inputs": [
+      "Suelo franco y drenado, pH orientativo 6–7; ensayo de 0,45 m entre plantas y 0,9 m entre hileras.",
+      "Sembrar en bandejas limpias; trasplantar plántulas endurecidas sin enterrar excesivamente el tallo; instalar tutorado según porte."
+    ],
+    "routine": [
+      "Compost maduro según análisis antes de trasplante; revisar vigor a las 2–3 semanas y nutrición al cuajado; evitar exceso de N. No dosificar calcio sin diagnóstico.",
+      "Riego dirigido a raíces, revisar humedad diariamente y mantener uniforme durante fructificación; evitar mojar follaje."
+    ],
+    "risk": "Monitorear trips, ácaros, virosis y pudriciones; rotar fuera de solanáceas, usar material sano y proteger polinizadores.",
+    "connections": [
+      [
+        "compost",
+        "Aprovechar residuos aptos mediante compostaje controlado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+      ]
+    ],
+    "doc": "guias/hortalizas/pimenton.md"
+  },
+  {
+    "id": "pepino",
+    "name": "Pepino",
+    "scientific": "Cucumis sativus",
+    "cat": "Hortalizas",
+    "eta": "7–10 semanas desde siembra: hipótesis",
+    "icon": "",
+    "color": "orange",
+    "intro": "Sembrar directamente en suelo cálido o usar plántulas jóvenes sin dañar raíces; instalar tutor antes de expansión de guías.",
+    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
+    "layout": "Suelo suelto, drenado, con materia orgánica; ensayo tutorado con 0,4 m entre plantas y 1,2 m entre hileras.",
+    "phases": [
+      [
+        "Días 4–8",
+        "Germinación",
+        "Evitar saturación"
+      ],
+      [
+        "Semanas 2–3",
+        "Plántula",
+        "Revisar vigor"
+      ],
+      [
+        "Semanas 3–4",
+        "Establecimiento",
+        "Tutorar sin dañar raíz"
+      ],
+      [
+        "Semanas 5–6",
+        "Floración",
+        "Proteger polinizadores"
+      ],
+      [
+        "Semanas 6–8",
+        "Fruto tierno",
+        "Mantener agua uniforme"
+      ],
+      [
+        "Semanas 7–10",
+        "Cosecha tentativa",
+        "Cortar antes de sobremadurez"
+      ]
+    ],
+    "inputs": [
+      "Suelo suelto, drenado, con materia orgánica; ensayo tutorado con 0,4 m entre plantas y 1,2 m entre hileras.",
+      "Sembrar directamente en suelo cálido o usar plántulas jóvenes sin dañar raíces; instalar tutor antes de expansión de guías."
+    ],
+    "routine": [
+      "Compost maduro previo según análisis; revisar nutrición al inicio de floración y durante cosecha; evitar exceso de nitrógeno que favorece hojas sobre frutos.",
+      "Revisar humedad cada mañana, regar al pie y mantener uniforme durante floración y formación de fruto."
+    ],
+    "risk": "Vigilar mildeo, oídio, mosca blanca y virosis; rotar cucurbitáceas; asegurar polinización en variedades que la necesitan.",
+    "connections": [
+      [
+        "compost",
+        "Aprovechar residuos aptos mediante compostaje controlado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cucumbers"
+      ]
+    ],
+    "doc": "guias/hortalizas/pepino.md"
   }
 ];
