@@ -1,1 +1,333 @@
-const atlasIds=["tomate","lechuga","yuca","tilapia","ponedoras","compost","pollo","cachama","maiz","pimenton","pepino"];function mountAtlas(root){root.querySelectorAll("[data-atlas]").forEach(el=>{const id=el.dataset.atlas;if(!atlasIds.includes(id))return;const base="assets/atlas/"+id+"/";const im=new Image();im.alt="Lámina de etapas de "+id+" (representación IA)";im.onload=()=>{el.replaceChildren(im);if(el.classList.contains("atlas-full")){const cap=document.createElement("p");cap.textContent="Representación generada por IA. Las edades son orientativas; la ficha técnica prevalece. No es evidencia de una finca real.";el.append(cap);const grid=document.createElement("div");grid.className="atlas-stages";for(let n=1;n<=6;n++){const p=new Image();p.loading="lazy";p.alt="Etapa visual "+n;p.src=base+"etapa-0"+n+".webp";p.onerror=()=>p.remove();grid.append(p);}el.append(grid);}};im.src=base+"lamina.webp";});}
+window.ECOATLAS={
+  "tilapia": {
+    "name": "Tilapia / mojarra",
+    "poster": "assets/atlas/tilapia/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/tilapia/etapa-01.webp",
+        "label": "Alevines"
+      },
+      {
+        "src": "assets/atlas/tilapia/etapa-02.webp",
+        "label": "Adaptación"
+      },
+      {
+        "src": "assets/atlas/tilapia/etapa-03.webp",
+        "label": "Juveniles"
+      },
+      {
+        "src": "assets/atlas/tilapia/etapa-04.webp",
+        "label": "Engorde"
+      },
+      {
+        "src": "assets/atlas/tilapia/etapa-05.webp",
+        "label": "Pre-cosecha"
+      },
+      {
+        "src": "assets/atlas/tilapia/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  },
+  "ponedoras": {
+    "name": "Gallinas ponedoras",
+    "poster": "assets/atlas/ponedoras/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/ponedoras/etapa-01.webp",
+        "label": "Pollitas"
+      },
+      {
+        "src": "assets/atlas/ponedoras/etapa-02.webp",
+        "label": "Levante"
+      },
+      {
+        "src": "assets/atlas/ponedoras/etapa-03.webp",
+        "label": "Desarrollo"
+      },
+      {
+        "src": "assets/atlas/ponedoras/etapa-04.webp",
+        "label": "Inicio de postura"
+      },
+      {
+        "src": "assets/atlas/ponedoras/etapa-05.webp",
+        "label": "Producción"
+      },
+      {
+        "src": "assets/atlas/ponedoras/etapa-06.webp",
+        "label": "Recolección"
+      }
+    ]
+  },
+  "tomate": {
+    "name": "Tomate de huerta",
+    "poster": "assets/atlas/tomate/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/tomate/etapa-01.webp",
+        "label": "Germinación"
+      },
+      {
+        "src": "assets/atlas/tomate/etapa-02.webp",
+        "label": "Plántula"
+      },
+      {
+        "src": "assets/atlas/tomate/etapa-03.webp",
+        "label": "Trasplante"
+      },
+      {
+        "src": "assets/atlas/tomate/etapa-04.webp",
+        "label": "Floración"
+      },
+      {
+        "src": "assets/atlas/tomate/etapa-05.webp",
+        "label": "Fruto verde"
+      },
+      {
+        "src": "assets/atlas/tomate/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  },
+  "lechuga": {
+    "name": "Lechuga",
+    "poster": "assets/atlas/lechuga/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/lechuga/etapa-01.webp",
+        "label": "Siembra"
+      },
+      {
+        "src": "assets/atlas/lechuga/etapa-02.webp",
+        "label": "Plántula"
+      },
+      {
+        "src": "assets/atlas/lechuga/etapa-03.webp",
+        "label": "Trasplante"
+      },
+      {
+        "src": "assets/atlas/lechuga/etapa-04.webp",
+        "label": "Desarrollo foliar"
+      },
+      {
+        "src": "assets/atlas/lechuga/etapa-05.webp",
+        "label": "Engorde"
+      },
+      {
+        "src": "assets/atlas/lechuga/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  },
+  "yuca": {
+    "name": "Yuca",
+    "poster": "assets/atlas/yuca/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/yuca/etapa-01.webp",
+        "label": "Estaca"
+      },
+      {
+        "src": "assets/atlas/yuca/etapa-02.webp",
+        "label": "Brotación"
+      },
+      {
+        "src": "assets/atlas/yuca/etapa-03.webp",
+        "label": "Planta joven"
+      },
+      {
+        "src": "assets/atlas/yuca/etapa-04.webp",
+        "label": "Desarrollo"
+      },
+      {
+        "src": "assets/atlas/yuca/etapa-05.webp",
+        "label": "Engrosamiento"
+      },
+      {
+        "src": "assets/atlas/yuca/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  },
+  "compost": {
+    "name": "Compostaje controlado",
+    "poster": "assets/atlas/compost/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/compost/etapa-01.webp",
+        "label": "Selección"
+      },
+      {
+        "src": "assets/atlas/compost/etapa-02.webp",
+        "label": "Mezcla"
+      },
+      {
+        "src": "assets/atlas/compost/etapa-03.webp",
+        "label": "Humedad"
+      },
+      {
+        "src": "assets/atlas/compost/etapa-04.webp",
+        "label": "Calentamiento"
+      },
+      {
+        "src": "assets/atlas/compost/etapa-05.webp",
+        "label": "Maduración"
+      },
+      {
+        "src": "assets/atlas/compost/etapa-06.webp",
+        "label": "Aplicación"
+      }
+    ]
+  },
+  "pollo": {
+    "name": "Pollo de engorde",
+    "poster": "assets/atlas/pollo/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/pollo/etapa-01.webp",
+        "label": "Recepción"
+      },
+      {
+        "src": "assets/atlas/pollo/etapa-02.webp",
+        "label": "Inicio"
+      },
+      {
+        "src": "assets/atlas/pollo/etapa-03.webp",
+        "label": "Crecimiento"
+      },
+      {
+        "src": "assets/atlas/pollo/etapa-04.webp",
+        "label": "Desarrollo"
+      },
+      {
+        "src": "assets/atlas/pollo/etapa-05.webp",
+        "label": "Finalización"
+      },
+      {
+        "src": "assets/atlas/pollo/etapa-06.webp",
+        "label": "Salida"
+      }
+    ]
+  },
+  "cachama": {
+    "name": "Cachama blanca",
+    "poster": "assets/atlas/cachama/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/cachama/etapa-01.webp",
+        "label": "Alevines"
+      },
+      {
+        "src": "assets/atlas/cachama/etapa-02.webp",
+        "label": "Adaptación"
+      },
+      {
+        "src": "assets/atlas/cachama/etapa-03.webp",
+        "label": "Juveniles"
+      },
+      {
+        "src": "assets/atlas/cachama/etapa-04.webp",
+        "label": "Engorde"
+      },
+      {
+        "src": "assets/atlas/cachama/etapa-05.webp",
+        "label": "Pre-cosecha"
+      },
+      {
+        "src": "assets/atlas/cachama/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  },
+  "maiz": {
+    "name": "Maíz",
+    "poster": "assets/atlas/maiz/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/maiz/etapa-01.webp",
+        "label": "Siembra"
+      },
+      {
+        "src": "assets/atlas/maiz/etapa-02.webp",
+        "label": "Emergencia"
+      },
+      {
+        "src": "assets/atlas/maiz/etapa-03.webp",
+        "label": "Crecimiento"
+      },
+      {
+        "src": "assets/atlas/maiz/etapa-04.webp",
+        "label": "Desarrollo"
+      },
+      {
+        "src": "assets/atlas/maiz/etapa-05.webp",
+        "label": "Llenado de mazorca"
+      },
+      {
+        "src": "assets/atlas/maiz/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  },
+  "pimenton": {
+    "name": "Pimentón",
+    "poster": "assets/atlas/pimenton/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/pimenton/etapa-01.webp",
+        "label": "Germinación"
+      },
+      {
+        "src": "assets/atlas/pimenton/etapa-02.webp",
+        "label": "Plántula"
+      },
+      {
+        "src": "assets/atlas/pimenton/etapa-03.webp",
+        "label": "Trasplante"
+      },
+      {
+        "src": "assets/atlas/pimenton/etapa-04.webp",
+        "label": "Floración"
+      },
+      {
+        "src": "assets/atlas/pimenton/etapa-05.webp",
+        "label": "Fructificación"
+      },
+      {
+        "src": "assets/atlas/pimenton/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  },
+  "pepino": {
+    "name": "Pepino",
+    "poster": "assets/atlas/pepino/lamina.webp",
+    "stages": [
+      {
+        "src": "assets/atlas/pepino/etapa-01.webp",
+        "label": "Germinación"
+      },
+      {
+        "src": "assets/atlas/pepino/etapa-02.webp",
+        "label": "Plántula"
+      },
+      {
+        "src": "assets/atlas/pepino/etapa-03.webp",
+        "label": "Trasplante"
+      },
+      {
+        "src": "assets/atlas/pepino/etapa-04.webp",
+        "label": "Floración"
+      },
+      {
+        "src": "assets/atlas/pepino/etapa-05.webp",
+        "label": "Fruto tierno"
+      },
+      {
+        "src": "assets/atlas/pepino/etapa-06.webp",
+        "label": "Cosecha"
+      }
+    ]
+  }
+};
+function mountAtlas(root){root.querySelectorAll("[data-atlas]").forEach(el=>{const g=window.ECOATLAS[el.dataset.atlas];if(!g||el.dataset.mounted)return;el.dataset.mounted="1";const full=el.classList.contains("atlas-full");function photo(src,alt){const im=document.createElement("img");im.src=src;im.alt=alt;im.loading=full?"eager":"lazy";im.decoding="async";im.onerror=()=>{im.replaceWith(document.createTextNode("Imagen no disponible"));};return im;}function link(src,alt){const a=document.createElement("a");a.href=src;a.target="_blank";a.rel="noopener";a.append(photo(src,alt));return a;}if(!full){el.replaceChildren(photo(g.stages.at(-1)?.src||g.poster,g.name+" · representación IA"));return;}el.replaceChildren();const h=document.createElement("h2");h.textContent="Atlas visual · "+g.name;el.append(h);const p=document.createElement("p");p.textContent="Ilustraciones hiperrealistas generadas por IA. Las seis imágenes son recortes de la lámina, no fotografías independientes ni evidencia de campo. Los tiempos de la guía técnica prevalecen.";el.append(p);const poster=document.createElement("figure");poster.className="atlas-poster";poster.append(link(g.poster,"Lámina completa de "+g.name));const cap=document.createElement("figcaption");cap.textContent="Lámina general · pulsar para ampliar";poster.append(cap);el.append(poster);const grid=document.createElement("div");grid.className="atlas-stages";g.stages.forEach((s,i)=>{const fig=document.createElement("figure");fig.append(link(s.src,g.name+" · "+s.label));const c=document.createElement("figcaption");c.textContent=(i+1)+". "+s.label;fig.append(c);grid.append(fig);});el.append(grid);});}
