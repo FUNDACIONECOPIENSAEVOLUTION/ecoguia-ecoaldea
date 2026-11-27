@@ -1153,5 +1153,93 @@ window.ECOGUIAS = [
       ]
     ],
     "doc": "guias/bioinsumos/lombricultura.md"
+  },
+  {
+    "id": "papaya",
+    "name": "Papaya",
+    "scientific": "Carica papaya",
+    "cat": "Frutales",
+    "color": "orange",
+    "icon": "",
+    "eta": "Cosecha inicial orientativa: 8–12 meses desde siembra",
+    "intro": "Frutal tropical de crecimiento continuo; requiere drenaje, agua y nutrición sostenida.",
+    "yield": "Registrar kg comerciales por planta y semana; no se garantiza rendimiento.",
+    "layout": "Piloto de 20 plantas a 2,5 × 2,5 m: 125 m² netos teóricos, más accesos; ajustar a variedad y drenaje.",
+    "phases": [
+      [
+        "Inicio",
+        "Semillero",
+        "Semilla trazable y sustrato limpio"
+      ],
+      [
+        "Semanas 4–8",
+        "Trasplante orientativo",
+        "Elegir plantas sanas y endurecidas"
+      ],
+      [
+        "Meses 2–4",
+        "Establecimiento",
+        "Revisar raíces y drenaje"
+      ],
+      [
+        "Meses 4–7",
+        "Floración y cuajado",
+        "Evaluar nutrición y tipo floral"
+      ],
+      [
+        "Meses 6–10",
+        "Llenado",
+        "Mantener humedad uniforme"
+      ],
+      [
+        "Meses 8–12",
+        "Cosecha inicial tentativa",
+        "Seleccionar madurez según mercado"
+      ]
+    ],
+    "inputs": [
+      "Suelo profundo y drenado, pH orientativo 5,5–7",
+      "Semilla sana, semillero y riego localizado",
+      "Compost maduro analizado"
+    ],
+    "routine": [
+      "Inspección diaria de humedad, drenaje y síntomas",
+      "Revisar nutrición al establecimiento, floración y llenado; ajustar dosis por análisis",
+      "Registrar cosecha y descartes semanalmente"
+    ],
+    "risk": "No usar estiércol fresco ni lixiviados crudos. Vigilar virosis, antracnosis y pudriciones; retirar plantas enfermas según diagnóstico y no trasladar residuos infectados a larvas o compost sin protocolo.",
+    "connections": [
+      [
+        "compost",
+        "Compost maduro proveniente de residuos vegetales o estiércol tratado, según análisis."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado como enmienda según diagnóstico."
+      ],
+      [
+        "mosca",
+        "Solo descartes vegetales sanos y trazables, si el sustrato es apto."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO EcoCrop",
+        "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=630"
+      ],
+      [
+        "AGROSAVIA establecimiento",
+        "https://vivo.agrosavia.co/display/cali1284"
+      ],
+      [
+        "AGROSAVIA cosecha y poscosecha",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/12"
+      ],
+      [
+        "AGROSAVIA fertilización",
+        "https://av.agrosavia.co/display/arco5035"
+      ]
+    ],
+    "doc": "guias/frutales/papaya.md"
   }
 ];
