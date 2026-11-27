@@ -653,7 +653,8 @@ window.ECOGUIAS = [
     "climate": "Área cubierta, ventilada y separada de alimentos y fuentes de agua.",
     "plant": "Separar residuos vegetales limpios y material seco; mezclar, humedecer y registrar temperatura; manejar estiércoles en proceso separado validado.",
     "feed": "Equilibrar materiales ricos en carbono y nitrógeno; ajustar humedad y aireación según medición, no calendario fijo.",
-    "water": "Revisar temperatura, humedad y olor diariamente; voltear si el protocolo lo requiere; dejar madurar."
+    "water": "Revisar temperatura, humedad y olor diariamente; voltear si el protocolo lo requiere; dejar madurar.",
+    "image": "assets/fotos/04_compostaje_monitoreado.jpg"
   },
   {
     "id": "pollo",
@@ -984,5 +985,173 @@ window.ECOGUIAS = [
       ]
     ],
     "doc": "guias/hortalizas/pepino.md"
+  },
+  {
+    "id": "platano",
+    "name": "Plátano",
+    "scientific": "Musa AAB",
+    "cat": "Frutales",
+    "eta": "10–18 meses orientativos",
+    "icon": "",
+    "color": "orange",
+    "intro": "Clima cálido a templado húmedo; verificar aptitud y viento.",
+    "yield": "Medir producción útil por lote; sin garantía.",
+    "layout": "Suelo profundo y drenado; ensayo 3 × 3 m, ajustar a cultivar, pendiente y sistema.",
+    "phases": [
+      [
+        "Mes 0",
+        "Siembra",
+        "Registrar material"
+      ],
+      [
+        "Meses 1–3",
+        "Establecimiento",
+        "Revisar prendimiento"
+      ],
+      [
+        "Meses 4–8",
+        "Desarrollo",
+        "Manejo de hijos y nutrición"
+      ],
+      [
+        "Meses 8–18",
+        "Racimo y cosecha",
+        "Evaluar llenado y mercado"
+      ]
+    ],
+    "inputs": [
+      "Suelo profundo y drenado; ensayo 3 × 3 m, ajustar a cultivar, pendiente y sistema.",
+      "Elegir colinos sanos de origen trazable; preparar drenaje, sembrar sin enterrar excesivamente el cuello, cubrir suelo."
+    ],
+    "routine": [
+      "Analizar suelo antes de siembra; compost maduro como enmienda según diagnóstico; revisar N y K durante crecimiento y antes de emisión de racimo. No repetir dosis sin análisis.",
+      "Revisar humedad y drenaje diariamente en establecimiento; mantener cobertura; deshije y deshoje sanitario con herramientas limpias."
+    ],
+    "risk": "Vigilar sigatoka, picudo y síntomas de marchitez; reportar sospechas de enfermedades cuarentenarias al ICA; no mover material sospechoso.",
+    "connections": [
+      [
+        "compost",
+        "Integrar compost apto y trazable según diagnóstico."
+      ]
+    ],
+    "sources": [
+      [
+        "Manual técnico AGROSAVIA / FAO",
+        "https://www.fao.org/family-farming/detail/es/c/1732528/"
+      ]
+    ],
+    "doc": "guias/frutales/platano.md"
+  },
+  {
+    "id": "aguacate",
+    "name": "Aguacate Hass",
+    "scientific": "Persea americana",
+    "cat": "Frutales",
+    "eta": "Primeras cosechas generalmente a partir de varios años",
+    "icon": "",
+    "color": "orange",
+    "intro": "Pisos templados aptos para Hass; no extrapolar al valle cálido sin evaluación.",
+    "yield": "Medir producción útil por lote; sin garantía.",
+    "layout": "Suelo aireado, profundo y con drenaje excelente; ensayo 6 × 6 m sujeto a patrón y pendiente.",
+    "phases": [
+      [
+        "Mes 0",
+        "Plantación",
+        "Registrar patrón y variedad"
+      ],
+      [
+        "Año 1",
+        "Establecimiento",
+        "Evaluar raíces y copa"
+      ],
+      [
+        "Años 2–3",
+        "Formación",
+        "Manejo de copa y nutrición"
+      ],
+      [
+        "Años 3+",
+        "Producción tentativa",
+        "Evaluar floración y materia seca"
+      ]
+    ],
+    "inputs": [
+      "Suelo aireado, profundo y con drenaje excelente; ensayo 6 × 6 m sujeto a patrón y pendiente.",
+      "Seleccionar plantas injertadas sanas, analizar suelo y agua, plantar al nivel del cepellón y proteger de viento."
+    ],
+    "routine": [
+      "Compost maduro según análisis antes de siembra; evaluar nutrición foliar y suelo por fase vegetativa, floración y llenado; evitar acumulación de sales.",
+      "Revisar humedad de raíces y lluvia; regar según balance hídrico y evitar saturación; cobertura sin tocar tronco."
+    ],
+    "risk": "Vigilar pudrición radicular por Phytophthora, trips y daños de fruto; usar material limpio y drenaje; consultar especialista.",
+    "connections": [
+      [
+        "compost",
+        "Integrar compost apto y trazable según diagnóstico."
+      ]
+    ],
+    "sources": [
+      [
+        "Manual técnico AGROSAVIA / FAO",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/357"
+      ]
+    ],
+    "doc": "guias/frutales/aguacate.md"
+  },
+  {
+    "id": "lombricultura",
+    "name": "Lombricultura",
+    "scientific": "Eisenia fetida",
+    "cat": "Bioinsumos",
+    "eta": "Ciclo variable; semanas a meses",
+    "icon": "",
+    "color": "orange",
+    "intro": "Área sombreada, ventilada y protegida de lluvia intensa.",
+    "yield": "Medir producción útil por lote; sin garantía.",
+    "layout": "Lecho piloto de 1 × 2 m con drenaje y material de cama húmedo; sin profundidad universal.",
+    "phases": [
+      [
+        "Inicio",
+        "Preparación",
+        "Precompostar y enfriar"
+      ],
+      [
+        "Semana 1",
+        "Inoculación",
+        "Observar adaptación"
+      ],
+      [
+        "Semanas siguientes",
+        "Transformación",
+        "Alimentar según consumo"
+      ],
+      [
+        "Final variable",
+        "Separación",
+        "Evaluar humus y recuperar lombrices"
+      ]
+    ],
+    "inputs": [
+      "Lecho piloto de 1 × 2 m con drenaje y material de cama húmedo; sin profundidad universal.",
+      "Preparar sustrato vegetal precompostado y enfriado; introducir lombrices de origen conocido; agregar alimento por capas delgadas solo cuando se consume el anterior."
+    ],
+    "routine": [
+      "No añadir estiércol fresco ni residuos calientes; revisar temperatura, humedad y pH del sustrato antes de alimentar. Evitar exceso de cítricos, sal y grasas.",
+      "Inspeccionar diariamente humedad, olor, temperatura y presencia de plagas; mantener humedad sin charcos y evitar sol directo."
+    ],
+    "risk": "No usar lixiviados como fertilizante foliar sin tratamiento y análisis; comprobar madurez e inocuidad del humus.",
+    "connections": [
+      [
+        "compost",
+        "Integrar compost apto y trazable según diagnóstico."
+      ]
+    ],
+    "sources": [
+      [
+        "Manual técnico AGROSAVIA / FAO",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/327"
+      ]
+    ],
+    "doc": "guias/bioinsumos/lombricultura.md"
   }
 ];
