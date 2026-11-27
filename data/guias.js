@@ -1463,5 +1463,367 @@ window.ECOGUIAS = [
       ]
     ],
     "doc": "guias/frutales/maracuya.md"
+  },
+  {
+    "id": "guayaba",
+    "name": "Guayaba",
+    "scientific": "Psidium guajava",
+    "cat": "Frutales",
+    "eta": "Producción inicial variable; fase productiva consolidada de varios años",
+    "icon": "",
+    "color": "orange",
+    "intro": "Piloto de 10 árboles a 5 × 5 m, 250 m² netos; ajustar a copa, variedad y pendiente. Suelo profundo drenado.",
+    "yield": "Medir producción útil; sin garantía.",
+    "layout": "Piloto de 10 árboles a 5 × 5 m, 250 m² netos; ajustar a copa, variedad y pendiente. Suelo profundo drenado.",
+    "phases": [
+      [
+        "Inicio",
+        "Vivero",
+        "Adquirir plantas sanas de vivero trazable; plantar a nivel del cepellón, tutorar y cubrir sin tocar el tronco."
+      ],
+      [
+        "Según desarrollo",
+        "Trasplante",
+        "Verificar establecimiento y registros"
+      ],
+      [
+        "Según desarrollo",
+        "Formación",
+        "Medir crecimiento y calidad"
+      ],
+      [
+        "Según desarrollo",
+        "Floración",
+        "Revisar nutrición y agua"
+      ],
+      [
+        "Según desarrollo",
+        "Fruto verde",
+        "Evaluar aptitud de aprovechamiento"
+      ],
+      [
+        "Según desarrollo",
+        "Cosecha",
+        "Registrar producción y destino"
+      ]
+    ],
+    "inputs": [
+      "Piloto de 10 árboles a 5 × 5 m, 250 m² netos; ajustar a copa, variedad y pendiente. Suelo profundo drenado.",
+      "Adquirir plantas sanas de vivero trazable; plantar a nivel del cepellón, tutorar y cubrir sin tocar el tronco."
+    ],
+    "routine": [
+      "Compost maduro según análisis antes de plantar; revisar nutrición después de poda, durante brotación y llenado. AGROSAVIA propone integrar poda, fertilización y riego en árboles productivos; no extrapolar dosis a plantas jóvenes.",
+      "Revisar humedad diariamente al establecer; en árboles adultos ajustar riego al balance hídrico y zona radicular."
+    ],
+    "risk": "Vigilar moscas de fruta, picudo y antracnosis; retirar frutos infestados del circuito de alimentación. Cosechar a mano evitando golpes.",
+    "connections": [
+      [
+        "compost",
+        "Compost maduro de residuos aptos y estiércol tratado según análisis."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
+      ],
+      [
+        "mosca",
+        "Descartes vegetales sanos únicamente si el sustrato está autorizado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://agris.fao.org/search/es/records/67dab6b0677d8be0233b5bb4"
+      ]
+    ],
+    "doc": "guias/frutales/guayaba.md"
+  },
+  {
+    "id": "cilantro",
+    "name": "Cilantro",
+    "scientific": "Coriandrum sativum",
+    "cat": "Hortalizas",
+    "eta": "40–60 días para hoja, variable",
+    "icon": "",
+    "color": "orange",
+    "intro": "Cama piloto de 1 × 10 m; suelo fino, drenado, sin compactación; hileras a 25 cm como ensayo.",
+    "yield": "Medir producción útil; sin garantía.",
+    "layout": "Cama piloto de 1 × 10 m; suelo fino, drenado, sin compactación; hileras a 25 cm como ensayo.",
+    "phases": [
+      [
+        "Inicio",
+        "Siembra",
+        "Sembrar directamente a poca profundidad; cubrir suavemente, mantener humedad, aclarar según vigor. Escalonar lotes cada 2 semanas como estrategia de planificación."
+      ],
+      [
+        "Según desarrollo",
+        "Plántula",
+        "Verificar establecimiento y registros"
+      ],
+      [
+        "Según desarrollo",
+        "Crecimiento",
+        "Medir crecimiento y calidad"
+      ],
+      [
+        "Según desarrollo",
+        "Follaje",
+        "Revisar nutrición y agua"
+      ],
+      [
+        "Según desarrollo",
+        "Corte",
+        "Evaluar aptitud de aprovechamiento"
+      ],
+      [
+        "Según desarrollo",
+        "Selección y empaque",
+        "Registrar producción y destino"
+      ]
+    ],
+    "inputs": [
+      "Cama piloto de 1 × 10 m; suelo fino, drenado, sin compactación; hileras a 25 cm como ensayo.",
+      "Sembrar directamente a poca profundidad; cubrir suavemente, mantener humedad, aclarar según vigor. Escalonar lotes cada 2 semanas como estrategia de planificación."
+    ],
+    "routine": [
+      "Compost maduro analizado antes de siembra; revisar vigor a las 2–3 semanas, sin exceso de N ni aplicación de estiércol fresco. No aplicar lixiviados sobre hojas.",
+      "Inspeccionar humedad mañana y tarde durante emergencia; regar al suelo cuando sea necesario, evitar saturación y calor excesivo."
+    ],
+    "risk": "Vigilar espigado, pudriciones y manchas; cosechar antes de floración para hoja, utilizar agua segura en poscosecha.",
+    "connections": [
+      [
+        "compost",
+        "Compost maduro de residuos aptos y estiércol tratado según análisis."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
+      ],
+      [
+        "mosca",
+        "Descartes vegetales sanos únicamente si el sustrato está autorizado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://repositorio.sena.edu.co/handle/11404/7553"
+      ]
+    ],
+    "doc": "guias/hortalizas/cilantro.md"
+  },
+  {
+    "id": "frijol",
+    "name": "Fríjol de grano",
+    "scientific": "Phaseolus vulgaris",
+    "cat": "Leguminosas",
+    "eta": "3–5 meses según variedad y ambiente; escenario orientativo",
+    "icon": "",
+    "color": "orange",
+    "intro": "Piloto arbustivo de 100 m², hileras a 50 cm y plantas a 15 cm como ensayo; ajustar variedad y clima. Suelo drenado.",
+    "yield": "Medir producción útil; sin garantía.",
+    "layout": "Piloto arbustivo de 100 m², hileras a 50 cm y plantas a 15 cm como ensayo; ajustar variedad y clima. Suelo drenado.",
+    "phases": [
+      [
+        "Inicio",
+        "Siembra",
+        "Semilla sana y trazable, siembra directa a 3–5 cm según textura; contar emergencia; instalar tutor para variedades volubles."
+      ],
+      [
+        "Según desarrollo",
+        "Emergencia",
+        "Verificar establecimiento y registros"
+      ],
+      [
+        "Según desarrollo",
+        "Crecimiento",
+        "Medir crecimiento y calidad"
+      ],
+      [
+        "Según desarrollo",
+        "Floración",
+        "Revisar nutrición y agua"
+      ],
+      [
+        "Según desarrollo",
+        "Llenado de vainas",
+        "Evaluar aptitud de aprovechamiento"
+      ],
+      [
+        "Según desarrollo",
+        "Cosecha",
+        "Registrar producción y destino"
+      ]
+    ],
+    "inputs": [
+      "Piloto arbustivo de 100 m², hileras a 50 cm y plantas a 15 cm como ensayo; ajustar variedad y clima. Suelo drenado.",
+      "Semilla sana y trazable, siembra directa a 3–5 cm según textura; contar emergencia; instalar tutor para variedades volubles."
+    ],
+    "routine": [
+      "Compost maduro antes de siembra según análisis; revisar nodulación y nutrición al crecimiento temprano y floración. Evitar exceso de N; evaluar P y K.",
+      "Revisar humedad diariamente durante germinación, floración y llenado de vainas; evitar saturación y trabajo con follaje mojado."
+    ],
+    "risk": "Monitorear antracnosis, roya, bacteriosis y plagas; rotar familias; secar y almacenar grano protegido de humedad y gorgojos. No suministrar grano crudo sin formulación y procesamiento apropiado.",
+    "connections": [
+      [
+        "compost",
+        "Compost maduro de residuos aptos y estiércol tratado según análisis."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
+      ],
+      [
+        "mosca",
+        "Descartes vegetales sanos únicamente si el sustrato está autorizado."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://www.agrosavia.co/productos-y-servicios/oferta-tecnol%C3%B3gica/l%C3%ADnea-agr%C3%ADcola/hortalizas-y-plantas-arom%C3%A1ticas/recomendaciones-protocolos-y-metodolog%C3%ADas/770-recomendaciones-para-la-producci%C3%B3n-de-semilla-de-calidad-de-fr%C3%ADjol"
+      ]
+    ],
+    "doc": "guias/leguminosas/frijol.md"
+  },
+  {
+    "id": "bovinos",
+    "name": "Producción bovina",
+    "scientific": "Bos taurus / Bos indicus",
+    "cat": "Ganadería",
+    "eta": "Ciclo plurianual; definir leche, cría o engorde por separado",
+    "icon": "",
+    "color": "orange",
+    "intro": "Dimensionar potreros por disponibilidad de materia seca en época crítica; sombra, cercas, bebederos y corral seguro. No fijar carga por hectárea sin aforo.",
+    "yield": "Medir producción útil; sin garantía.",
+    "layout": "Dimensionar potreros por disponibilidad de materia seca en época crítica; sombra, cercas, bebederos y corral seguro. No fijar carga por hectárea sin aforo.",
+    "phases": [
+      [
+        "Inicio",
+        "Cría",
+        "Seleccionar animales sanos adaptados al clima, registrar identificación y peso, acordar plan veterinario y cuarentena; verificar calostrado temprano en terneros."
+      ],
+      [
+        "Según desarrollo",
+        "Levante",
+        "Verificar establecimiento y registros"
+      ],
+      [
+        "Según desarrollo",
+        "Pastoreo",
+        "Medir crecimiento y calidad"
+      ],
+      [
+        "Según desarrollo",
+        "Agua y suplemento",
+        "Revisar nutrición y agua"
+      ],
+      [
+        "Según desarrollo",
+        "Leche o engorde",
+        "Evaluar aptitud de aprovechamiento"
+      ],
+      [
+        "Según desarrollo",
+        "Estiércol y compost",
+        "Registrar producción y destino"
+      ]
+    ],
+    "inputs": [
+      "Dimensionar potreros por disponibilidad de materia seca en época crítica; sombra, cercas, bebederos y corral seguro. No fijar carga por hectárea sin aforo.",
+      "Seleccionar animales sanos adaptados al clima, registrar identificación y peso, acordar plan veterinario y cuarentena; verificar calostrado temprano en terneros."
+    ],
+    "routine": [
+      "Forraje de calidad como base; agua limpia permanente, sales minerales y suplemento formulado según peso y estado productivo. Ejemplo de cálculo: bovino de 400 kg × 2,5 % de peso vivo = 10 kg de materia seca/día como hipótesis, no prescripción. Si forraje tiene 25 % MS, equivalen a 40 kg frescos si fuera la única fuente; evaluar calidad y pérdidas.",
+      "Revisar animales, agua y cercas mañana y tarde; medir oferta antes y después del pastoreo; pesar mensualmente y ajustar descansos a rebrote."
+    ],
+    "risk": "Plan sanitario y reproductivo con veterinario; no omitir tratamiento necesario por enfoque ecológico. Separar estiércol para compostaje validado, proteger fuentes de agua. Leche requiere higiene y cadena de frío.",
+    "connections": [
+      [
+        "forrajes",
+        "Forraje medido y formulado como base de dieta."
+      ],
+      [
+        "compost",
+        "Estiércol separado, tratado y analizado para fertilidad."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/455"
+      ]
+    ],
+    "doc": "guias/ganaderia/bovinos.md"
+  },
+  {
+    "id": "forrajes",
+    "name": "Pastos y forrajes",
+    "scientific": "Gramíneas y leguminosas forrajeras",
+    "cat": "Ganadería",
+    "eta": "Ciclos de rebrote según especie, clima y manejo",
+    "icon": "",
+    "color": "orange",
+    "intro": "Módulo piloto 500 m²; elegir especie según suelo, clima, uso y disponibilidad de agua. Separar potreros de áreas de compost.",
+    "yield": "Medir producción útil; sin garantía.",
+    "layout": "Módulo piloto 500 m²; elegir especie según suelo, clima, uso y disponibilidad de agua. Separar potreros de áreas de compost.",
+    "phases": [
+      [
+        "Inicio",
+        "Preparación",
+        "Analizar suelo, seleccionar semilla o material vegetativo según especie, preparar con mínima perturbación, establecer cobertura y controlar competencia."
+      ],
+      [
+        "Según desarrollo",
+        "Siembra",
+        "Verificar establecimiento y registros"
+      ],
+      [
+        "Según desarrollo",
+        "Emergencia",
+        "Medir crecimiento y calidad"
+      ],
+      [
+        "Según desarrollo",
+        "Desarrollo",
+        "Revisar nutrición y agua"
+      ],
+      [
+        "Según desarrollo",
+        "Corte o pastoreo",
+        "Evaluar aptitud de aprovechamiento"
+      ],
+      [
+        "Según desarrollo",
+        "Ensilaje",
+        "Registrar producción y destino"
+      ]
+    ],
+    "inputs": [
+      "Módulo piloto 500 m²; elegir especie según suelo, clima, uso y disponibilidad de agua. Separar potreros de áreas de compost.",
+      "Analizar suelo, seleccionar semilla o material vegetativo según especie, preparar con mínima perturbación, establecer cobertura y controlar competencia."
+    ],
+    "routine": [
+      "Compost estabilizado según análisis antes de establecimiento; revisar nutrientes tras corte o pastoreo según extracción y rebrote. Incorporar leguminosas adaptadas cuando proceda.",
+      "Aforar biomasa antes y después del aprovechamiento; determinar materia seca y ajustar descanso a recuperación de hojas. Reservar forraje para sequía."
+    ],
+    "risk": "No pastorear suelo saturado ni permitir sobrepastoreo; ensilar con compactación y sellado apropiados, descartar material mohoso o deteriorado.",
+    "connections": [
+      [
+        "bovinos",
+        "Suministrar forraje de calidad según materia seca y formulación."
+      ],
+      [
+        "compost",
+        "Enmienda madura según análisis."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/297"
+      ]
+    ],
+    "doc": "guias/ganaderia/forrajes.md"
   }
 ];
