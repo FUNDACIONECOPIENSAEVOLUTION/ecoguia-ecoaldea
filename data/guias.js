@@ -1241,5 +1241,227 @@ window.ECOGUIAS = [
       ]
     ],
     "doc": "guias/frutales/papaya.md"
+  },
+  {
+    "id": "pina",
+    "name": "Piña",
+    "scientific": "Ananas comosus",
+    "cat": "Frutales",
+    "eta": "12–24 meses como escenario preliminar; depende del propágulo y manejo",
+    "icon": "",
+    "color": "orange",
+    "intro": "Clima cálido, suelo ácido y muy bien drenado; módulo piloto de 100 plantas con distribución definida por variedad y acceso.",
+    "yield": "Medir producción comercial; sin garantía.",
+    "layout": "Clima cálido, suelo ácido y muy bien drenado; módulo piloto de 100 plantas con distribución definida por variedad y acceso.",
+    "phases": [
+      [
+        "Inicio",
+        "Propagación",
+        "Seleccionar colinos sanos de tamaño uniforme, preparar camas drenadas, plantar sin cubrir el cogollo."
+      ],
+      [
+        "Según desarrollo",
+        "Enraizamiento",
+        "Comprobar raíces y vigor"
+      ],
+      [
+        "Según desarrollo",
+        "Crecimiento",
+        "Registrar crecimiento y nutrición"
+      ],
+      [
+        "Según desarrollo",
+        "Floración",
+        "Verificar floración y sanidad"
+      ],
+      [
+        "Según desarrollo",
+        "Fruto verde",
+        "Revisar humedad y calidad"
+      ],
+      [
+        "Madurez comercial",
+        "Cosecha",
+        "Registrar kg y descartes"
+      ]
+    ],
+    "inputs": [
+      "Clima cálido, suelo ácido y muy bien drenado; módulo piloto de 100 plantas con distribución definida por variedad y acceso.",
+      "Seleccionar colinos sanos de tamaño uniforme, preparar camas drenadas, plantar sin cubrir el cogollo."
+    ],
+    "routine": [
+      "Compost maduro según análisis previo; revisar nutrición al enraizamiento, crecimiento y antes de floración; evaluar N y K y evitar enmiendas alcalinas sin diagnóstico.",
+      "Revisar humedad diariamente; riego localizado según balance, sin agua estancada en el cogollo."
+    ],
+    "risk": "Vigilar cochinillas, pudriciones y marchitez; no trasladar material enfermo. No inducir floración sin protocolo compatible con el sistema ecológico.",
+    "connections": [
+      [
+        "compost",
+        "Compost maduro de residuos aptos y estiércol tratado, según análisis."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
+      ],
+      [
+        "mosca",
+        "Solo descartes vegetales sanos, trazables y admitidos."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica AGROSAVIA",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/39"
+      ]
+    ],
+    "doc": "guias/frutales/pina.md"
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "scientific": "Mangifera indica",
+    "cat": "Frutales",
+    "eta": "Primeras cosechas de injertados generalmente después de varios años; no en un ciclo de semanas",
+    "icon": "",
+    "color": "orange",
+    "intro": "Clima cálido con buen drenaje; piloto de 10 árboles a 8 × 8 m (640 m² netos teóricos), ajustar a patrón y copa.",
+    "yield": "Medir producción comercial; sin garantía.",
+    "layout": "Clima cálido con buen drenaje; piloto de 10 árboles a 8 × 8 m (640 m² netos teóricos), ajustar a patrón y copa.",
+    "phases": [
+      [
+        "Inicio",
+        "Vivero e injerto",
+        "Adquirir árboles injertados sanos, plantar sin enterrar injerto, tutorar y cubrir suelo sin tocar tronco."
+      ],
+      [
+        "Según desarrollo",
+        "Trasplante",
+        "Comprobar raíces y vigor"
+      ],
+      [
+        "Según desarrollo",
+        "Formación del árbol",
+        "Registrar crecimiento y nutrición"
+      ],
+      [
+        "Según desarrollo",
+        "Floración",
+        "Verificar floración y sanidad"
+      ],
+      [
+        "Según desarrollo",
+        "Cuajado",
+        "Revisar humedad y calidad"
+      ],
+      [
+        "Madurez comercial",
+        "Cosecha",
+        "Registrar kg y descartes"
+      ]
+    ],
+    "inputs": [
+      "Clima cálido con buen drenaje; piloto de 10 árboles a 8 × 8 m (640 m² netos teóricos), ajustar a patrón y copa.",
+      "Adquirir árboles injertados sanos, plantar sin enterrar injerto, tutorar y cubrir suelo sin tocar tronco."
+    ],
+    "routine": [
+      "Compost maduro según análisis; revisar nutrición al establecimiento, brotación, floración y llenado; evitar excesos de N y podas severas sin criterio.",
+      "Revisar humedad semanalmente y diariamente durante establecimiento seco; regar según demanda, lluvia y profundidad radicular."
+    ],
+    "risk": "Vigilar antracnosis y moscas de fruta; recoger descartes, manejar según diagnóstico y proteger polinizadores.",
+    "connections": [
+      [
+        "compost",
+        "Compost maduro de residuos aptos y estiércol tratado, según análisis."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
+      ],
+      [
+        "mosca",
+        "Solo descartes vegetales sanos, trazables y admitidos."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica AGROSAVIA",
+        "https://www.fao.org/family-farming/detail/es/c/1742508/"
+      ]
+    ],
+    "doc": "guias/frutales/mango.md"
+  },
+  {
+    "id": "maracuya",
+    "name": "Maracuyá",
+    "scientific": "Passiflora edulis",
+    "cat": "Frutales",
+    "eta": "Primera cosecha variable, escenario de planificación 8–12 meses",
+    "icon": "",
+    "color": "orange",
+    "intro": "Clima cálido a templado, suelo drenado; piloto de 20 plantas a 3 × 3 m (180 m² netos), con espaldera resistente.",
+    "yield": "Medir producción comercial; sin garantía.",
+    "layout": "Clima cálido a templado, suelo drenado; piloto de 20 plantas a 3 × 3 m (180 m² netos), con espaldera resistente.",
+    "phases": [
+      [
+        "Inicio",
+        "Semillero",
+        "Sembrar material sano en vivero, trasplantar plántulas endurecidas, conducir un tallo al tutor y formar ramas productivas."
+      ],
+      [
+        "Según desarrollo",
+        "Trasplante",
+        "Comprobar raíces y vigor"
+      ],
+      [
+        "Según desarrollo",
+        "Tutorado",
+        "Registrar crecimiento y nutrición"
+      ],
+      [
+        "Según desarrollo",
+        "Floración",
+        "Verificar floración y sanidad"
+      ],
+      [
+        "Según desarrollo",
+        "Fruto verde",
+        "Revisar humedad y calidad"
+      ],
+      [
+        "Madurez comercial",
+        "Cosecha",
+        "Registrar kg y descartes"
+      ]
+    ],
+    "inputs": [
+      "Clima cálido a templado, suelo drenado; piloto de 20 plantas a 3 × 3 m (180 m² netos), con espaldera resistente.",
+      "Sembrar material sano en vivero, trasplantar plántulas endurecidas, conducir un tallo al tutor y formar ramas productivas."
+    ],
+    "routine": [
+      "Aplicar compost maduro según análisis; revisar nutrición al trasplante, crecimiento, floración y llenado. Evaluar N, K y otros nutrientes sin dosis universales.",
+      "Revisar agua diariamente y ajustar riego a humedad, especialmente floración y fruto; mantener cobertura y drenaje."
+    ],
+    "risk": "Monitorear trips, mosca del botón floral, virosis y marchitez; preservar polinizadores y retirar material enfermo bajo protocolo.",
+    "connections": [
+      [
+        "compost",
+        "Compost maduro de residuos aptos y estiércol tratado, según análisis."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
+      ],
+      [
+        "mosca",
+        "Solo descartes vegetales sanos, trazables y admitidos."
+      ]
+    ],
+    "sources": [
+      [
+        "Referencia técnica AGROSAVIA",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/172"
+      ]
+    ],
+    "doc": "guias/frutales/maracuya.md"
   }
 ];
