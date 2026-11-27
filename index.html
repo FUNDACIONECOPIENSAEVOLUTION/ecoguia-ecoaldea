@@ -5,17 +5,17 @@
 <meta name="description" content="ECOGUÍA: guías agroecológicas para ecoaldeas y ecogranjas, con calendarios, alimentación, costos y economía circular segura.">
 <meta name="theme-color" content="#133e32">
 <title>ECOGUÍA | Fundación Ecopiensa Evolution</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=051">
 </head>
 <body>
 <a class="skip" href="#catalogo">Saltar al catálogo</a>
 <header class="topbar"><div class="container nav">
 <a class="brand" href="#inicio"><img alt="Logotipo de Ecopiensa Evolution" src="logo%20ecopiensa%20%20traspaewncia.png"><span><b>ECOGUÍA</b><small>Fundación Ecopiensa Evolution</small></span></a>
-<nav aria-label="Navegación principal"><a href="#catalogo">Guías</a><a href="#circuito">Economía circular</a><a href="#costos">Simulador</a><a class="nav-link" target="_blank" rel="noopener" href="https://github.com/FUNDACIONECOPIENSAEVOLUTION/ecoguia-ecoaldea">GitHub ↗</a></nav>
+<nav aria-label="Navegación principal"><a href="#catalogo">Guías</a><a href="biblioteca.html">Manual completo</a><a href="#circuito">Economía circular</a><a href="#costos">Simulador</a><a class="nav-link" target="_blank" rel="noopener" href="https://github.com/FUNDACIONECOPIENSAEVOLUTION/ecoguia-ecoaldea">GitHub ↗</a></nav>
 </div></header>
 <main>
 <section id="inicio" class="hero"><div class="container hero-grid">
-<div class="hero-text"><p class="eyebrow">🌿 Biblioteca abierta de producción sostenible · Versión 0.4</p>
+<div class="hero-text"><p class="eyebrow">🌿 Biblioteca abierta de producción sostenible · Versión 0.5</p>
 <h1>Una guía para cada cultivo. <em>Todo conectado.</em></h1>
 <p class="lead">Aprende a planear una ecogranja paso a paso: peces, gallinas, hortalizas, raíces y bioinsumos, con calendarios, alimentación y presupuestos editables.</p>
 <div class="actions"><a class="btn primary" href="#catalogo">Explorar guías <span>↗</span></a><a class="btn outline" href="#circuito">Ver las conexiones</a></div>
@@ -27,7 +27,7 @@
 <section class="section" id="catalogo"><div class="container">
 <div class="sectionhead"><div><span class="eyebrow dark">CONOCIMIENTO APLICADO</span><h2>Biblioteca de producción</h2><p>Selecciona una unidad para consultar fases, necesidades, rutinas, riesgos y relaciones con otras guías.</p></div><span class="draft">● Fichas en validación técnica</span></div>
 <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Buscar guías</span><input id="buscar" type="search" placeholder="Buscar cultivo, animal o tecnología…" autocomplete="off"></label><div id="filtros" class="filters" aria-label="Filtrar por categoría"></div></div>
-<div id="cards" class="cards" aria-live="polite"></div><p id="sinResultados" class="empty" hidden>No encontramos una guía con ese término.</p>
+<div id="cards" class="cards" aria-live="polite"></div><section class="direct-catalog"><h3>Acceso directo a todas las guías</h3><p><a href="biblioteca.html">Abrir compendio completo e imprimible</a></p><div><a href="guia.html?id=tilapia">Tilapia / mojarra</a><a href="guia.html?id=ponedoras">Gallinas ponedoras</a><a href="guia.html?id=mosca">Mosca soldado negra</a><a href="guia.html?id=tomate">Tomate de huerta</a><a href="guia.html?id=lechuga">Lechuga</a><a href="guia.html?id=zanahoria">Zanahoria</a><a href="guia.html?id=habichuela">Habichuela</a><a href="guia.html?id=yuca">Yuca</a><a href="guia.html?id=compost">Compostaje controlado</a><a href="guia.html?id=pollo">Pollo de engorde</a><a href="guia.html?id=cachama">Cachama blanca</a><a href="guia.html?id=maiz">Maíz</a><a href="guia.html?id=pimenton">Pimentón</a><a href="guia.html?id=pepino">Pepino</a><a href="guia.html?id=platano">Plátano</a><a href="guia.html?id=aguacate">Aguacate Hass</a><a href="guia.html?id=lombricultura">Lombricultura</a></div></section><p id="sinResultados" class="empty" hidden>No encontramos una guía con ese término.</p>
 <article id="detalle" class="detail" hidden aria-live="polite"></article>
 </div></section>
 <section class="section alt" id="circuito"><div class="container">
@@ -59,6 +59,6 @@
 <section class="section bottom"><div class="container finalcta"><div><span class="eyebrow">PRÓXIMAS GUÍAS</span><h2>Seguiremos ampliando la biblioteca</h2><p>Cachama, pollos de engorde, lechuga, fríjol, compost, lombricultura, captación de agua, energía solar y módulos de modelado 3D.</p></div><a class="btn outline light" href="docs/hoja-de-ruta.md">Consultar hoja de ruta ↗</a></div></section>
 </main>
 <footer><div class="container foot"><span>© Fundación Ecopiensa Evolution · ECOGUÍA</span><span>Agroecología ≠ certificación orgánica. <a href="docs/criterios-tecnicos.md">Criterios técnicos</a> · <a href="https://github.com/FUNDACIONECOPIENSAEVOLUTION/ecoguia-ecoaldea">Repositorio</a></span></div></footer>
-<script src="data/guias.js"></script><script src="app.js"></script>
+<script src="data/guias.js?v=051"></script><script src="app.js?v=051"></script>
 </body>
 </html>
