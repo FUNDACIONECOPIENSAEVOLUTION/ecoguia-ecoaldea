@@ -8,3 +8,6 @@
 
 /* HD 0184 */
 .pisc-grid .pisc-img img,.pisc-table .pisc-img img,.pisc-side .pisc-img img{object-fit:contain;width:100%;height:auto;max-height:none}.pisc-grid .pisc-img{min-width:0}.pisc-lamina img{object-fit:contain;width:100%;height:auto;max-height:none}@media print{.pisc-lamina img{max-height:165mm;width:auto;max-width:100%}.pisc-grid .pisc-img img{max-height:95mm}.pisc-table .pisc-img img{max-height:48mm}}
+
+/* 0185: keep full frame without magnifying low-resolution provisional assets */
+.pisc-grid .pisc-img img,.pisc-table .pisc-img img,.pisc-side .pisc-img img{object-fit:contain;height:auto;max-width:100%;border-radius:6px}.pisc-img a{display:block}.pisc-table .pisc-img{min-width:0}.pisc-grid .pisc-img figcaption{font-weight:600}
