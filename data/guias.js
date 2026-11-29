@@ -1825,5 +1825,300 @@ window.ECOGUIAS = [
       ]
     ],
     "doc": "guias/ganaderia/forrajes.md"
+  },
+  {
+    "id": "fresa",
+    "name": "Fresa",
+    "scientific": "Fragaria × ananassa",
+    "cat": "Frutales",
+    "eta": "Pendiente de validación agronómica",
+    "icon": "",
+    "color": "orange",
+    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
+    "yield": "No determinado",
+    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "phases": [
+      [
+        "Por validar",
+        "Preparación del suelo",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Trasplante",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Desarrollo vegetativo",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Floración",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Fructificación",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Cosecha y selección",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ]
+    ],
+    "inputs": [
+      "Pendiente de especificación técnica"
+    ],
+    "routine": [
+      "Pendiente de calendario de manejo"
+    ],
+    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "connections": [
+      [
+        "compost",
+        "Evaluar compost maduro analizado según necesidades del suelo."
+      ]
+    ],
+    "sources": [],
+    "doc": "guias/frutales/fresa.md"
+  },
+  {
+    "id": "mora",
+    "name": "Mora de Castilla",
+    "scientific": "Rubus glaucus",
+    "cat": "Frutales",
+    "eta": "Pendiente de validación agronómica",
+    "icon": "",
+    "color": "orange",
+    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
+    "yield": "No determinado",
+    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "phases": [
+      [
+        "Por validar",
+        "Preparación del terreno",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Trasplante",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Tutorado y crecimiento",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Floración",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Fruto en desarrollo",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Cosecha",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ]
+    ],
+    "inputs": [
+      "Pendiente de especificación técnica"
+    ],
+    "routine": [
+      "Pendiente de calendario de manejo"
+    ],
+    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "connections": [
+      [
+        "compost",
+        "Evaluar compost maduro analizado según necesidades del suelo."
+      ]
+    ],
+    "sources": [],
+    "doc": "guias/frutales/mora.md"
+  },
+  {
+    "id": "lulo",
+    "name": "Lulo",
+    "scientific": "Solanum quitoense",
+    "cat": "Frutales",
+    "eta": "Pendiente de validación agronómica",
+    "icon": "",
+    "color": "orange",
+    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
+    "yield": "No determinado",
+    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "phases": [
+      [
+        "Por validar",
+        "Semillero",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Plántula",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Trasplante",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Floración",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Fruto verde",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Cosecha",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ]
+    ],
+    "inputs": [
+      "Pendiente de especificación técnica"
+    ],
+    "routine": [
+      "Pendiente de calendario de manejo"
+    ],
+    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "connections": [
+      [
+        "compost",
+        "Evaluar compost maduro analizado según necesidades del suelo."
+      ]
+    ],
+    "sources": [],
+    "doc": "guias/frutales/lulo.md"
+  },
+  {
+    "id": "papa",
+    "name": "Papa",
+    "scientific": "Solanum tuberosum",
+    "cat": "Raíces y tubérculos",
+    "eta": "Pendiente de validación agronómica",
+    "icon": "",
+    "color": "orange",
+    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
+    "yield": "No determinado",
+    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "phases": [
+      [
+        "Por validar",
+        "Preparación del suelo",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Siembra de tubérculos",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Emergencia",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Desarrollo vegetativo",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Tuberización (follaje)",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Cosecha",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ]
+    ],
+    "inputs": [
+      "Pendiente de especificación técnica"
+    ],
+    "routine": [
+      "Pendiente de calendario de manejo"
+    ],
+    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "connections": [
+      [
+        "compost",
+        "Evaluar compost maduro analizado según necesidades del suelo."
+      ]
+    ],
+    "sources": [],
+    "doc": "guias/raices/papa.md"
+  },
+  {
+    "id": "batata",
+    "name": "Batata",
+    "scientific": "Ipomoea batatas",
+    "cat": "Raíces y tubérculos",
+    "eta": "Pendiente de validación agronómica",
+    "icon": "",
+    "color": "orange",
+    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
+    "yield": "No determinado",
+    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "phases": [
+      [
+        "Por validar",
+        "Preparación del suelo",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Siembra de esquejes",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Cobertura inicial",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Desarrollo de guías",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Engrosamiento de raíces",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ],
+      [
+        "Por validar",
+        "Cosecha",
+        "Representación educativa; no es una instrucción agronómica validada."
+      ]
+    ],
+    "inputs": [
+      "Pendiente de especificación técnica"
+    ],
+    "routine": [
+      "Pendiente de calendario de manejo"
+    ],
+    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "connections": [
+      [
+        "compost",
+        "Evaluar compost maduro analizado según necesidades del suelo."
+      ]
+    ],
+    "sources": [],
+    "doc": "guias/raices/batata.md"
   }
 ];
