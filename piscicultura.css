@@ -11,3 +11,5 @@
 
 /* 0185: keep full frame without magnifying low-resolution provisional assets */
 .pisc-grid .pisc-img img,.pisc-table .pisc-img img,.pisc-side .pisc-img img{object-fit:contain;height:auto;max-width:100%;border-radius:6px}.pisc-img a{display:block}.pisc-table .pisc-img{min-width:0}.pisc-grid .pisc-img figcaption{font-weight:600}
+
+.pisc-lamina img{width:100%;height:auto;object-fit:contain}.pisc-lamina figcaption{text-align:left}.pisc-integration .eco-flow-card .pisc-img img{height:230px;max-height:230px;object-fit:contain}.pisc-table th[scope=row]{background:#edf4e8;color:#184735}@media print{.pisc-lamina img{max-height:165mm;width:auto;max-width:100%}.pisc-integration .eco-flow-card .pisc-img img{max-height:55mm;height:auto}}

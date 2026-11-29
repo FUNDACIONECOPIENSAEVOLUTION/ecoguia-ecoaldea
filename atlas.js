@@ -1,31 +1,31 @@
 window.ECOATLAS={
   "tilapia": {
     "name": "Tilapia / mojarra",
-    "poster": "assets/atlas/tilapia/lamina.webp",
+    "poster": "assets/atlas/piscicultura-comparativa/03-tilapia-del-nilo.png",
     "stages": [
       {
-        "src": "assets/atlas/tilapia/etapa-01.webp",
-        "label": "Alevines"
+        "label": "Reproductores y huevos",
+        "src": "assets/atlas/piscicultura-tilapia/etapa-01.webp"
       },
       {
-        "src": "assets/atlas/tilapia/etapa-02.webp",
-        "label": "Adaptación"
+        "label": "Incubación",
+        "src": "assets/atlas/piscicultura-tilapia/etapa-02.webp"
       },
       {
-        "src": "assets/atlas/tilapia/etapa-03.webp",
-        "label": "Juveniles"
+        "label": "Alevinaje",
+        "src": "assets/atlas/piscicultura-tilapia/etapa-03.webp"
       },
       {
-        "src": "assets/atlas/tilapia/etapa-04.webp",
-        "label": "Engorde"
+        "label": "Levante",
+        "src": "assets/atlas/piscicultura-tilapia/etapa-04.webp"
       },
       {
-        "src": "assets/atlas/tilapia/etapa-05.webp",
-        "label": "Pre-cosecha"
+        "label": "Engorde",
+        "src": "assets/atlas/piscicultura-tilapia/etapa-05.webp"
       },
       {
-        "src": "assets/atlas/tilapia/etapa-06.webp",
-        "label": "Cosecha"
+        "label": "Cosecha",
+        "src": "assets/atlas/piscicultura-tilapia/etapa-06.webp"
       }
     ]
   },
@@ -211,31 +211,31 @@ window.ECOATLAS={
   },
   "cachama": {
     "name": "Cachama blanca",
-    "poster": "assets/atlas/cachama/lamina.webp",
+    "poster": "assets/atlas/piscicultura-comparativa/04-cachama.png",
     "stages": [
       {
-        "src": "assets/atlas/cachama/etapa-01.webp",
-        "label": "Alevines"
+        "label": "Reproductores y huevos",
+        "src": "assets/atlas/piscicultura-cachama/etapa-01.webp"
       },
       {
-        "src": "assets/atlas/cachama/etapa-02.webp",
-        "label": "Adaptación"
+        "label": "Incubación",
+        "src": "assets/atlas/piscicultura-cachama/etapa-02.webp"
       },
       {
-        "src": "assets/atlas/cachama/etapa-03.webp",
-        "label": "Juveniles"
+        "label": "Alevinaje",
+        "src": "assets/atlas/piscicultura-cachama/etapa-03.webp"
       },
       {
-        "src": "assets/atlas/cachama/etapa-04.webp",
-        "label": "Engorde"
+        "label": "Levante",
+        "src": "assets/atlas/piscicultura-cachama/etapa-04.webp"
       },
       {
-        "src": "assets/atlas/cachama/etapa-05.webp",
-        "label": "Pre-cosecha"
+        "label": "Engorde",
+        "src": "assets/atlas/piscicultura-cachama/etapa-05.webp"
       },
       {
-        "src": "assets/atlas/cachama/etapa-06.webp",
-        "label": "Cosecha"
+        "label": "Cosecha",
+        "src": "assets/atlas/piscicultura-cachama/etapa-06.webp"
       }
     ]
   },
@@ -926,6 +926,36 @@ window.ECOATLAS={
       {
         "label": "Cosecha",
         "src": "assets/atlas/batata/etapa-06.webp"
+      }
+    ]
+  },
+  "trucha": {
+    "name": "Trucha arcoíris",
+    "poster": "assets/atlas/piscicultura-comparativa/05-trucha-arcoiris.png",
+    "stages": [
+      {
+        "label": "Reproductores y huevos",
+        "src": "assets/atlas/piscicultura-trucha/etapa-01.webp"
+      },
+      {
+        "label": "Incubación",
+        "src": "assets/atlas/piscicultura-trucha/etapa-02.webp"
+      },
+      {
+        "label": "Alevinaje",
+        "src": "assets/atlas/piscicultura-trucha/etapa-03.webp"
+      },
+      {
+        "label": "Levante",
+        "src": "assets/atlas/piscicultura-trucha/etapa-04.webp"
+      },
+      {
+        "label": "Engorde",
+        "src": "assets/atlas/piscicultura-trucha/etapa-05.webp"
+      },
+      {
+        "label": "Cosecha",
+        "src": "assets/atlas/piscicultura-trucha/etapa-06.webp"
       }
     ]
   }

@@ -2120,5 +2120,76 @@ window.ECOGUIAS = [
     ],
     "sources": [],
     "doc": "guias/raices/batata.md"
+  },
+  {
+    "id": "trucha",
+    "name": "Trucha arcoíris",
+    "scientific": "Oncorhynchus mykiss",
+    "cat": "Piscicultura",
+    "eta": "Ciclo según temperatura y talla inicial",
+    "icon": "",
+    "color": "blue",
+    "intro": "Producción en aguas frías, circuito independiente, caudal permanente y calidad verificada.",
+    "yield": "Dimensionar por biomasa, caudal, oxígeno y supervivencia.",
+    "layout": "Canales de flujo continuo o tanques según capacidad hidráulica y demanda de oxígeno.",
+    "phases": [
+      [
+        "Unidad especializada",
+        "Reproductores y huevos",
+        "Adquirir alevines trazables al iniciar."
+      ],
+      [
+        "Según temperatura",
+        "Incubación",
+        "Bandejas Heath o canales; flujo uniforme."
+      ],
+      [
+        "Alimentación exógena",
+        "Alevinaje",
+        "Microdieta completa por etapa."
+      ],
+      [
+        "Según talla",
+        "Levante",
+        "Clasificar por tamaño y evaluar capacidad receptora."
+      ],
+      [
+        "Según biomasa",
+        "Engorde",
+        "Medir temperatura, oxígeno y caudal."
+      ],
+      [
+        "Peso objetivo",
+        "Cosecha",
+        "Manejo humanitario y cadena de frío."
+      ]
+    ],
+    "inputs": [
+      "Agua fría apta, autorizada y de caudal comprobado",
+      "Canales, rejillas, drenajes, oxímetro, termómetro y caudalímetro",
+      "Alimento completo por etapa y contingencia"
+    ],
+    "routine": [
+      "Medir temperatura, oxígeno de entrada y salida y caudal; observar mortalidad mañana y tarde.",
+      "Ajustar ración según biomasa, temperatura y ficha del alimento."
+    ],
+    "risk": "No introducir estiércol, compost o efluentes pecuarios. Evaluar permisos y prevenir escapes.",
+    "connections": [
+      [
+        "compost",
+        "Sólidos piscícolas tratados y analizados para uso agrícola, no retorno a peces."
+      ]
+    ],
+    "sources": [
+      [
+        "FAO, ficha de especie",
+        "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/es/es_rainbowtrout.htm"
+      ],
+      [
+        "INCODER, guía práctica de piscicultura",
+        "https://www.aunap.gov.co/documentos/OGCI/Guia-Practica-de-Piscicultura-en-Colombia.pdf"
+      ]
+    ],
+    "doc": "guias/piscicultura/trucha.md"
   }
 ];

@@ -1,0 +1,7 @@
+# Auditoría 0.19
+
+Antes de esta revisión: 31 fichas y atlas con rutas existentes; cinco fichas preliminares sin referencias (fresa, mora, lulo, papa, batata). 10 PNG nuevos presentes pero la galería apuntaba a WebP. No había ficha individual de trucha ni PDF en el árbol. El lote previo de 16 láminas integrales no aparece en sus rutas previstas. ECOAGENT confirmó acceso público a portada, compendio, integración, núcleo, modelo radial, comunidad, central de fertilidad y comparativo. Las URL de fichas con query no fueron autorizadas en ECOAGENT; no se dispone de captura de pantalla pública mediante live_capture. Revisión visual de píxeles pendiente.
+
+Cambios: catálogo 32 fichas, atlas agrupado por categorías, galería original de diez láminas, conexiones ilustradas con destino y control, ficha preliminar de trucha. Se retira la galería histórica redundante de portada (archivos conservados). Lámina 09 conceptual en revisión por flechas potencialmente inseguras.
+
+Prioridad técnica: completar cinco fichas sin bibliografía; profundizar peces (incubación, caudal, profundidad, curvas de biomasa, alimentación, costos), gallinero, porqueriza, azolla, lenteja, alimento animal, balances y rotaciones. Generar PDF reales y comprobar despliegue; no confundir impresión con descarga. Validar las cifras de cada lámina y generar ilustración específica de porqueriza, separación de sólidos/líquidos y circuito de nutrientes seguro.
