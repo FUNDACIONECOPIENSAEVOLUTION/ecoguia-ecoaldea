@@ -1,18 +1,19 @@
 # Modelo comunitario ECOGUÍA · diez familias en una hectárea
 
-**Borrador de diseño 0.15; no plano constructivo ni garantía de autosuficiencia.**
+**Borrador de diseño 0.27.1; no plano constructivo ni garantía de autosuficiencia.**
 
 ## Áreas preliminares
 | Unidad | m² |
 |---|---:|
 | Viviendas (10 × 100 m²) | 1000 |
-| Servicios y circulación | 1000 |
-| Cultivos rotativos | 3500 |
-| Frutales permanentes | 1000 |
-| Producción animal | 900 |
-| Piscicultura y agua | 1000 |
-| Bioinsumos | 600 |
-| Biodiversidad y forrajes | 1000 |
+| Piscinas privadas (10 × 24 m²) | 240 |
+| Jardines privados (10 × 76 m²) | 760 |
+| Vías y servicios | 1000 |
+| Piscicultura y equipos | 800 |
+| Instalaciones animales | 900 |
+| Tratamiento | 600 |
+| Barreras verdes | 700 |
+| Agricultura y frutales comunitarios | 4000 |
 | Total | 10000 |
 
 ## Especialización inicial
@@ -30,6 +31,19 @@
 ## Modelo territorial de diez familias
 Una hectárea total, diez unidades equivalentes a 1.000 m² brutos. Restar viviendas, servicios, circulación y áreas compartidas. No se presupone que cada vivienda dispone de 1.000 m² cultivables. Toda la producción se concibe como comunitaria. La administración y distribución de cosechas queda fuera de esta guía.
 
+
+## Puntos fijos y rotación agrícola
+El modelo es funcional y adaptable, no una geometría obligatoria. La forma y posición de las unidades se deciden a partir del levantamiento real del territorio, su pendiente, disponibilidad de agua, vientos, accesos y restricciones. El núcleo puede ser central, longitudinal o distribuido en varios nodos conectados.
+
+| Componente | Unidades | Regla de implantación |
+|---|---|---|
+| Infraestructura fija | Estanques, incubación y tratamiento de agua; gallineros, porquerizas y demás instalaciones pecuarias aprobadas; central de fertilidad, redes, viviendas, piscinas y vías. | Se ubican una vez para cada predio; no rotan con los cultivos. Sus ubicaciones no son universales. |
+| Vegetación permanente | Frutales, árboles de sombra, barreras vivas y conservación. | Permanecen en su sitio; se manejan según raíces, sombra y sanidad. |
+| Producción agrícola rotativa | Camas de hortalizas, cereales, leguminosas y otros cultivos de ciclo compatible. | Cambian de cultivo entre ciclos según familias botánicas, descanso, cobertura y diagnóstico. Las camas no se desplazan físicamente. |
+| Pastoreo y forrajes | Potreros y franjas de corte cuando exista capacidad. | Rotar ocupación o corte según recuperación del forraje; no confundir con traslado de establos. |
+
+Los módulos de peces y ganadería son puntos fijos una vez diseñado y aprobado cada emplazamiento. No tienen que ocupar el centro geométrico ni estar contiguos: conservar barreras sanitarias y circuitos de agua independientes. Los dibujos circulares son referencias, no una exigencia de forma ni de autosuficiencia.
+
 ## Rotación y asociaciones
 Cinco bloques agrícolas rotan por camas y familias botánicas, no por una fecha rígida. Registrar parcela, familia, fecha, sanidad y cosecha. No trasladar cultivos vivos: sembrar el siguiente ciclo en otro bloque. Tomate, papa, lulo y pimentón son solanáceas; no alternarlos como si fueran familias diferentes. Separar ciclos largos de yuca y frutales. Mantener cobertura y evitar suelo desnudo.
 
@@ -46,7 +60,7 @@ Separar agua potable, lluvia, efluentes animales y piscicultura. No alimentar pe
 Priorizar compost maduro, humus, abonos verdes, cobertura, rotación, control físico y biológico. Vinagre, ajo, ají, neem y otros extractos son candidatos a investigación, no recetas validadas. No prescribir mezclas ni dosis sin evidencia específica, evaluación de fitotoxicidad y requisitos ICA. Preparar guías independientes para cada bioinsumo, con origen, lote, concentración, madurez, seguridad y destino. No omitir tratamiento veterinario necesario. La producción agroecológica no equivale automáticamente a certificación orgánica.
 
 ## Balance de alimentos y capacidad de carga
-Dimensionar a partir de habitantes, consumo mensual por grupo alimentario, pérdidas, rendimiento local, agua y mano de obra. No garantizar autosuficiencia de diez familias. Evaluar por separado viabilidad de bovinos y cerdos: 900 m² de instalaciones y 1.000 m² de forrajes/biodiversidad no prueban capacidad para sostenerlos. Comenzar con hortalizas, compost y módulos animales pequeños solo tras verificar recursos y permisos.
+Dimensionar a partir de habitantes, consumo mensual por grupo alimentario, pérdidas, rendimiento local, agua y mano de obra. No garantizar autosuficiencia de diez familias. Evaluar por separado viabilidad de bovinos y cerdos: 900 m² de instalaciones no prueban capacidad para sostenerlos; descontar los forrajes de los 4.000 m² agrícolas compartidos. Comenzar con hortalizas, compost y módulos animales pequeños solo tras verificar recursos y permisos.
 
 ## Estándar de enriquecimiento por guía
 Incluir especie y variedad, clima, pH y textura, dimensiones, distancias, calendario con origen temporal, requerimientos nutricionales por etapa, cálculo de aportes de abonos analizados, riego según balance, sanidad, asociaciones con evidencia, residuos, registros y costos COP. Distinguir dosis publicadas de hipótesis de ensayo. Incluir imágenes IA etiquetadas, bibliografía real y formato imprimible. No copiar manuales externos: sintetizar y adaptar con atribución.

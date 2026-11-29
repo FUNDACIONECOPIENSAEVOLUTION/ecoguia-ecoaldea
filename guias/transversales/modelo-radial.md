@@ -2,6 +2,19 @@
 Borrador conceptual. Entre 5 y 10 viviendas por hectárea como escenarios de estudio, no densidad autorizada. Verificar POT, usos compatibles, licencias, determinantes ambientales, agua y saneamiento antes de definir número de viviendas.
 ## Organización
 Periferia residencial con acceso vehicular, viviendas, jardines y piscinas independientes; franja intermedia de agricultura comunitaria y caminos peatonales; núcleo productivo central funcional, no necesariamente geométrico. Adaptar al polígono real, topografía, vientos, inundabilidad y distancias sanitarias. No imponer parcelas cuadradas. En predios alargados usar eje longitudinal; en predios irregulares usar agrupaciones conectadas.
+
+## Puntos fijos y rotación agrícola
+El modelo es funcional y adaptable, no una geometría obligatoria. La forma y posición de las unidades se deciden a partir del levantamiento real del territorio, su pendiente, disponibilidad de agua, vientos, accesos y restricciones. El núcleo puede ser central, longitudinal o distribuido en varios nodos conectados.
+
+| Componente | Unidades | Regla de implantación |
+|---|---|---|
+| Infraestructura fija | Estanques, incubación y tratamiento de agua; gallineros, porquerizas y demás instalaciones pecuarias aprobadas; central de fertilidad, redes, viviendas, piscinas y vías. | Se ubican una vez para cada predio; no rotan con los cultivos. Sus ubicaciones no son universales. |
+| Vegetación permanente | Frutales, árboles de sombra, barreras vivas y conservación. | Permanecen en su sitio; se manejan según raíces, sombra y sanidad. |
+| Producción agrícola rotativa | Camas de hortalizas, cereales, leguminosas y otros cultivos de ciclo compatible. | Cambian de cultivo entre ciclos según familias botánicas, descanso, cobertura y diagnóstico. Las camas no se desplazan físicamente. |
+| Pastoreo y forrajes | Potreros y franjas de corte cuando exista capacidad. | Rotar ocupación o corte según recuperación del forraje; no confundir con traslado de establos. |
+
+Los módulos de peces y ganadería son puntos fijos una vez diseñado y aprobado cada emplazamiento. No tienen que ocupar el centro geométrico ni estar contiguos: conservar barreras sanitarias y circuitos de agua independientes. Los dibujos circulares son referencias, no una exigencia de forma ni de autosuficiencia.
+
 ## Presupuesto de área ilustrativo
 Por vivienda: 100 m² de huella, 24 m² de piscina, 76 m² de jardín y espacio privado. Áreas comunes: vías y servicios 1000 m²; piscicultura y equipos 800; instalaciones animales 900; tratamiento 600; barreras verdes 700. Área restante para agricultura y frutales: 6000 menos 200 por vivienda: 5000 m² para cinco, 4400 para ocho, 4000 para diez. Verificar que las áreas reales de protección y servicios no excedan estas hipótesis.
 ## Núcleo y circuitos
