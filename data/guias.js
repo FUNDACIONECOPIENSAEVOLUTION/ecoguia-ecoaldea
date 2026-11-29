@@ -245,136 +245,169 @@ window.ECOGUIAS = [
     "icon": "🍅",
     "color": "red",
     "scientific": "Solanum lycopersicum",
-    "eta": "Primera cosecha: variable; aprox. 75–120 días desde trasplante",
-    "yield": "Producción depende de variedad, clima y manejo",
-    "intro": "Cultivo de suelo vivo con semillas adecuadas al clima, compost maduro, acolchado vegetal, rotación y monitoreo preventivo sin plaguicidas sintéticos de rutina.",
+    "eta": "75–120 días desde trasplante, escenario conservador",
+    "yield": "2 kg útiles/planta en el periodo como supuesto = 200 kg. Presupuestar semillas, bandejas, sustrato, tutores, laterales, empaques y herramientas.",
+    "intro": "Templado a cálido, evaluar 20–28 °C diurnos y pH 6–6,8 como hipótesis. Elegir chonto o cherry, hábito determinado o indeterminado; verificar cuajado bajo calor y ventilación.",
     "phases": [
       [
-        "Días 6–12",
-        "Germinación orientativa",
-        "Semillero aireado; evitar encharcamiento"
+        "Días 6–12 desde siembra",
+        "Germinación",
+        "Sembrar a 0,5–1 cm como ensayo y mantener humedad sin saturación."
+      ],
+      [
+        "Semanas 2–6",
+        "Plántula",
+        "Seleccionar raíces sanas y hojas verdaderas; endurecer gradualmente."
       ],
       [
         "Semana 4–6",
         "Trasplante",
-        "Plantines robustos, sustrato drenado"
+        "Regar antes y después, entutorar y verificar supervivencia a los siete días."
       ],
       [
-        "Semana 7–11",
-        "Floración / cuajado",
-        "Entutorar y regar de forma uniforme"
+        "Según cultivar",
+        "Floración",
+        "Contar flores y racimos, controlar calor, humedad y plagas."
       ],
       [
-        "Desde 75–120 días pos-trasplante",
-        "Cosecha progresiva",
-        "Depende de variedad, ambiente y sanidad"
+        "Tras cuajado",
+        "Fruto verde",
+        "Medir diámetro de frutos y sostener ramas; evitar oscilaciones de agua."
+      ],
+      [
+        "Desde 75–120 días postrasplante",
+        "Cosecha",
+        "Recolectar por madurez y destino; pesar frutos útiles y descartados."
       ]
     ],
     "inputs": [
-      "Semillas adecuadas y semillero",
-      "Camas elevadas de suelo fértil/drenado",
-      "Compost completamente estabilizado",
-      "Acolchado vegetal limpio y tutores",
-      "Riego por goteo o dirigido al suelo",
-      "Bitácora de plagas, humedad y cosecha"
+      "Cinco hileras de 10 m a 1 m y plantas a 0,5 m. 50 m de goteo, filtro, válvula, 100 puntos de tutorado; dimensionar estructura por carga y viento. Semillero 110 celdas como reserva. Sustrato limpio aireado.",
+      "Semilla trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Mañana: revisar humedad del suelo, manchas y plagas",
-      "Regar la zona radicular sin mojar innecesariamente el follaje",
-      "Semanal: tutorar, deshierbar y revisar acolchado",
-      "Cosecha: manipular con higiene y registrar kilos por cama"
+      "FAO tabla 8, Kc de referencia inicial/desarrollo/medio/final: 0.45 / 0.75 / 1.15 / 0.8. Con ETo supuesta de 4 mm/día, Kc medio 1.15, sin lluvia y eficiencia 90 %, el módulo requiere 256 L/día brutos en este escenario.",
+      "Semillero: salinidad baja, evitar N excesivo. Vegetativo: N, P y Mg según suelo. Floración: revisar P, K, Ca y B por análisis. Fruto: K, Ca y humedad estable; no atribuir pudrición apical automáticamente a falta de Ca. Evitar abonos líquidos sobre flores y frutos."
     ],
-    "risk": "No aplicar gallinaza cruda ni aguas residuales sobre cultivos. Los residuos vegetales enfermos no van automáticamente al compost de la huerta. Antes de afirmar 'certificación orgánica' deben verificarse requisitos colombianos, trazabilidad e insumos autorizados.",
+    "risk": "Mosca blanca, Tuta absoluta y manchas: inspección dos veces por semana, malla cuando proceda, tutorado, poda higiénica, trampas específicas y diagnóstico. Rotar fuera de solanáceas, evitar hojas mojadas.",
     "connections": [
       [
-        "mosca",
-        "Recortes vegetales limpios y sin plaguicidas pueden alimentar larvas con proceso separado."
+        "compost",
+        "Compost y humus maduros analizados desde la central de fertilidad. Residuos vegetales sanos a compostaje o sustratos autorizados; separar enfermos. Rotar por familia botánica. Agua piscícola solo tras tratamiento y comprobación de aptitud. Las asociaciones se desarrollarán en guías colectivas posteriores."
       ],
       [
-        "ponedoras",
-        "Gallinaza solo después de compostaje adecuado y controles de inocuidad."
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
       ]
     ],
     "calculator": null,
     "doc": "guias/hortalizas/tomate.md",
     "sources": [
       [
-        "Cornell: guía de cultivo de tomate",
-        "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/tomato-growing-guide/"
+        "AGROSAVIA, tomate en invernadero",
+        "https://vivo.agrosavia.co/display/li1607"
       ],
       [
-        "Minnesota: compost y seguridad",
-        "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/can-i-safely-use-animal-based-compost.html"
+        "AGROSAVIA, lombricompostaje y tomate",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/327"
       ],
       [
-        "ICA: agricultura ecológica",
+        "UMN, cultivo de tomate",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes"
+      ],
+      [
+        "FAO, agua por etapas",
+        "https://www.fao.org/4/s2022e/s2022e07.htm"
+      ],
+      [
+        "UMN, interpretación de análisis de suelo",
+        "https://es.extension.umn.edu/agriculture/specialty-crops/interpreting-soil-tests-for-fruit-and-vegetable-crops"
+      ],
+      [
+        "ICA, agricultura ecológica",
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "image": "assets/fotos/03_huerta_hortalizas.jpg",
-    "layout": "Ensayo: 20 plantas a 0,50 m entre plantas × 1 m entre hileras: unos 10 m² netos de camas, sin senderos; ajustar a variedad y ventilación."
+    "layout": "Cinco hileras de 10 m a 1 m y plantas a 0,5 m. 50 m de goteo, filtro, válvula, 100 puntos de tutorado; dimensionar estructura por carga y viento. Semillero 110 celdas como reserva. Sustrato limpio aireado."
   },
   {
     "id": "lechuga",
     "name": "Lechuga",
     "scientific": "Lactuca sativa",
     "cat": "Hortalizas",
-    "eta": "40–60 días (tipo hoja)",
+    "eta": "40–60 días desde siembra, ensayo",
     "icon": "",
     "color": "orange",
-    "intro": "Clima fresco; en tierras cálidas ensayar variedades tolerantes y sombra parcial.",
-    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
-    "layout": "Suelo friable, drenado y con materia orgánica madura; cama de 1 m de ancho, 20–30 cm entre plantas según variedad.",
+    "intro": "Clima fresco; UMN señala pH 6–6,8. En zonas calientes ensayar variedades resistentes a espigado y sombra ventilada.",
+    "yield": "250 g útiles/sitio como supuesto = 80 kg antes de pérdidas. Semilla, sustrato, 40 m lateral, malla si procede, cajas y frío.",
+    "layout": "Dos camas de 1 × 10 m, cuatro hileras por cama a 25 cm y plantas a 25 cm. 320 sitios; cuatro laterales de 10 m (comprobar humectación transversal), pasillos 0,5 m, semillero con 10 % de reserva. No enterrar corona.",
     "phases": [
       [
-        "Días 0–10",
-        "Emergencia",
-        "Mantener humedad superficial"
+        "Día 0",
+        "Siembra",
+        "Sembrar superficialmente y regar suave."
+      ],
+      [
+        "Días 7–21",
+        "Plántula",
+        "Mantener luz y humedad, seleccionar plantas sanas."
       ],
       [
         "Semanas 2–3",
-        "Hojas verdaderas",
-        "Aclarar o trasplantar"
+        "Trasplante",
+        "Trasplantar con cepellón y corona libre."
       ],
       [
-        "Semanas 4–6",
-        "Roseta",
-        "Revisar calor y humedad"
+        "Semanas 3–5",
+        "Desarrollo foliar",
+        "Vigilar hojas nuevas, pulgones y quemadura marginal."
+      ],
+      [
+        "Semanas 4–7",
+        "Engorde",
+        "Medir diámetro y peso de muestra; evitar calor y exceso de N."
       ],
       [
         "Días 40–60",
         "Cosecha",
-        "Cortar hojas o planta según variedad"
+        "Cortar con herramienta limpia, retirar hojas dañadas y enfriar."
       ]
     ],
     "inputs": [
-      "Suelo friable, drenado y con materia orgánica madura; cama de 1 m de ancho, 20–30 cm entre plantas según variedad.",
-      "Sembrar superficialmente en semillero o cama; mantener humedad; aclarar y trasplantar con raíces intactas."
+      "Dos camas de 1 × 10 m, cuatro hileras por cama a 25 cm y plantas a 25 cm. 320 sitios; cuatro laterales de 10 m (comprobar humectación transversal), pasillos 0,5 m, semillero con 10 % de reserva. No enterrar corona.",
+      "Semilla trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Compost maduro antes de sembrar según análisis; revisar vigor semanalmente y corregir nitrógeno solo si se diagnostica déficit; evitar estiércol crudo.",
-      "Revisar humedad cada mañana; riego suave al suelo, especialmente al germinar; evitar saturación.",
-      "Pulgones, babosas y espigado por calor; malla, monitoreo y rotación; lavar con agua segura."
+      "FAO tabla 8, Kc de referencia inicial/desarrollo/medio/final: 0.45 / 0.6 / 1 / 0.9. Con ETo supuesta de 4 mm/día, Kc medio 1, sin lluvia y eficiencia 90 %, el módulo requiere 89 L/día brutos en este escenario.",
+      "Compost maduro antes de siembra según análisis. Arraigo: P. Hojas: N, Mg y K según vigor y tejido. Formación final: Ca, agua y ventilación. Evitar exceso de N y contacto de hojas con estiércol y líquidos no validados."
     ],
-    "risk": "Pulgones, babosas y espigado por calor; malla, monitoreo y rotación; lavar con agua segura.",
+    "risk": "Vigilar babosas, pulgones, mildiu, pudriciones y espigado. Barreras físicas, riego al suelo, ventilación, rotación e higiene. Cosechar antes del espigado; lavado con agua apta y cadena de frío.",
     "connections": [
       [
         "compost",
-        "Usar únicamente compost maduro y apto según análisis."
+        "Compost y humus maduros analizados desde la central de fertilidad. Residuos vegetales sanos a compostaje o sustratos autorizados; separar enfermos. Rotar por familia botánica. Agua piscícola solo tras tratamiento y comprobación de aptitud. Las asociaciones se desarrollarán en guías colectivas posteriores."
       ],
       [
-        "mosca",
-        "Segregar descartes vegetales sanos para bioconversión controlada."
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
       ]
     ],
     "sources": [
       [
-        "Referencia técnica",
+        "UMN, lechuga",
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-lettuce-endive-and-radicchio"
       ],
       [
-        "Manejo del suelo",
-        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+        "FAO, agua por etapas",
+        "https://www.fao.org/4/s2022e/s2022e07.htm"
+      ],
+      [
+        "UMN, interpretación de análisis de suelo",
+        "https://es.extension.umn.edu/agriculture/specialty-crops/interpreting-soil-tests-for-fruit-and-vegetable-crops"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/hortalizas/lechuga.md",
@@ -388,62 +421,79 @@ window.ECOGUIAS = [
     "name": "Zanahoria",
     "scientific": "Daucus carota",
     "cat": "Hortalizas",
-    "eta": "50–75 días, según variedad",
+    "eta": "70–110 días desde siembra, hipótesis",
     "icon": "",
     "color": "orange",
-    "intro": "Preferir ambientes frescos y suelos profundos.",
-    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
-    "layout": "Suelo franco arenoso, sin piedras ni terrones; siembra directa en hileras separadas 25–30 cm, aclarar a 5–8 cm.",
+    "intro": "Clima fresco, suelo franco arenoso profundo, sin piedras ni compactación, pH piloto 6–7. Seleccionar variedad por longitud de raíz y profundidad efectiva.",
+    "yield": "80 g útiles/sitio como supuesto = 89,6 kg. Semillas, herramientas, 40 m lateral, cajas y lavado.",
+    "layout": "Dos camas 1 × 10 m, cuatro hileras por cama a 25 cm; 140 sitios por hilera a unos 7 cm. Siembra directa 0,5–1 cm según textura; no trasplantar. Preparar 25–30 cm de suelo suelto para cultivares largos, ajustar variedad; cuatro laterales de 10 m.",
     "phases": [
       [
-        "Semana 1–3",
+        "Día 0",
+        "Siembra",
+        "Sembrar fino, evitar costra y saturación."
+      ],
+      [
+        "Semanas 1–3",
         "Emergencia",
-        "Evitar costra superficial"
+        "Registrar emergencia y controlar arvenses."
       ],
       [
-        "Semana 3–4",
-        "Aclareo",
-        "Separar plantas"
+        "Semanas 3–6",
+        "Desarrollo foliar",
+        "Aclarar a 5–8 cm según calibre."
       ],
       [
-        "Semana 5–8",
+        "Semanas 6–12",
         "Engrosamiento",
-        "Mantener humedad estable"
+        "Muestrear raíces y mantener humedad estable."
       ],
       [
-        "Días 50–75",
+        "Días 70–110",
         "Cosecha",
-        "Comprobar diámetro y calidad"
+        "Aflojar suelo, extraer sin romper y medir calibre."
+      ],
+      [
+        "Día de cosecha",
+        "Selección",
+        "Retirar follaje, clasificar, lavar con agua apta y enfriar."
       ]
     ],
     "inputs": [
-      "Suelo franco arenoso, sin piedras ni terrones; siembra directa en hileras separadas 25–30 cm, aclarar a 5–8 cm.",
-      "Preparar cama fina y sembrar poco profundo; no trasplantar raíces; aclarar temprano."
+      "Dos camas 1 × 10 m, cuatro hileras por cama a 25 cm; 140 sitios por hilera a unos 7 cm. Siembra directa 0,5–1 cm según textura; no trasplantar. Preparar 25–30 cm de suelo suelto para cultivares largos, ajustar variedad; cuatro laterales de 10 m.",
+      "Semilla trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Compost completamente maduro incorporado antes de siembra según análisis; evitar estiércol fresco y exceso de nitrógeno que favorece follaje.",
-      "Mantener humedad superficial durante emergencia; después riego uniforme según humedad a profundidad.",
-      "Evitar compactación, alternar familias, vigilar mosca de la zanahoria y pudriciones."
+      "FAO tabla 8, Kc de referencia inicial/desarrollo/medio/final: 0.45 / 0.75 / 1.05 / 0.9. Con ETo supuesta de 4 mm/día, Kc medio 1.05, sin lluvia y eficiencia 90 %, el módulo requiere 93 L/día brutos en este escenario.",
+      "P antes de siembra según suelo, N moderado para hojas, K y agua durante engrosamiento; B solo por análisis. Evitar estiércol fresco y exceso de N."
     ],
-    "risk": "Evitar compactación, alternar familias, vigilar mosca de la zanahoria y pudriciones.",
+    "risk": "Evitar compactación, costra y fluctuaciones hídricas. Vigilar pudriciones y plagas de raíz según región; rotar fuera de Apiaceae (cilantro incluido). Segregar raíces enfermas.",
     "connections": [
       [
         "compost",
-        "Usar únicamente compost maduro y apto según análisis."
+        "Compost y humus maduros analizados desde la central de fertilidad. Residuos vegetales sanos a compostaje o sustratos autorizados; separar enfermos. Rotar por familia botánica. Agua piscícola solo tras tratamiento y comprobación de aptitud. Las asociaciones se desarrollarán en guías colectivas posteriores."
       ],
       [
-        "mosca",
-        "Segregar descartes vegetales sanos para bioconversión controlada."
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
       ]
     ],
     "sources": [
       [
-        "Referencia técnica",
+        "UMN, zanahoria",
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips"
       ],
       [
-        "Manejo del suelo",
-        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+        "FAO, agua por etapas",
+        "https://www.fao.org/4/s2022e/s2022e07.htm"
+      ],
+      [
+        "UMN, interpretación de análisis de suelo",
+        "https://es.extension.umn.edu/agriculture/specialty-crops/interpreting-soil-tests-for-fruit-and-vegetable-crops"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/hortalizas/zanahoria.md",
@@ -457,62 +507,83 @@ window.ECOGUIAS = [
     "name": "Habichuela",
     "scientific": "Phaseolus vulgaris",
     "cat": "Hortalizas",
-    "eta": "45–65 días, variedades arbustivas",
+    "eta": "45–65 días desde siembra, primeras vainas, ensayo",
     "icon": "",
     "color": "orange",
-    "intro": "Clima templado a cálido sin calor extremo.",
-    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
-    "layout": "Suelo drenado, con estructura estable; ensayo de hileras a 45–60 cm y plantas a 10–15 cm.",
+    "intro": "Templado a cálido moderado, suelo drenado, pH piloto 6–7. Variedad arbustiva para vainas tiernas; trepadoras requieren otro soporte.",
+    "yield": "0,15 kg útiles/planta como supuesto = 99 kg. Registrar cosechas sucesivas, semilla, riego, trabajo y empaque.",
+    "layout": "Diez hileras de 10 m a 0,5 m, plantas a 0,15 m (66 por hilera), 100 m de goteo si se utiliza. Siembra directa a 2–3 cm como ensayo; semilla sana.",
     "phases": [
       [
-        "Semana 1–2",
+        "Día 0",
+        "Siembra",
+        "Sembrar y registrar lote."
+      ],
+      [
+        "Semanas 1–2",
         "Emergencia",
-        "Revisar población"
+        "Contar emergencia y fallas."
       ],
       [
-        "Semana 3–4",
-        "Desarrollo",
-        "Tutorar si corresponde"
+        "Semanas 2–4",
+        "Crecimiento",
+        "Verificar nodulación de muestra y controlar arvenses."
       ],
       [
-        "Semana 4–6",
+        "Semanas 4–6",
         "Floración",
-        "Evitar estrés hídrico"
+        "Vigilar flores, trips y agua."
       ],
       [
-        "Días 45–65",
-        "Vainas tiernas",
-        "Cosechar periódicamente"
+        "Desde semana 5",
+        "Vainas",
+        "Medir ternura y longitud de vainas."
+      ],
+      [
+        "Días 45–65 y sucesivas",
+        "Cosecha",
+        "Cortar periódicamente antes de endurecer; pesar y refrigerar."
       ]
     ],
     "inputs": [
-      "Suelo drenado, con estructura estable; ensayo de hileras a 45–60 cm y plantas a 10–15 cm.",
-      "Siembra directa de semilla sana, aproximadamente 2–3 cm de profundidad; instalar soporte si es trepadora."
+      "Diez hileras de 10 m a 0,5 m, plantas a 0,15 m (66 por hilera), 100 m de goteo si se utiliza. Siembra directa a 2–3 cm como ensayo; semilla sana.",
+      "Semilla trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Compost maduro previo según análisis; evitar exceso de nitrógeno; verificar nodulación y fósforo/potasio antes de complementar.",
-      "Revisar humedad diaria, especialmente floración y llenado de vainas; regar al pie.",
-      "Monitorear antracnosis, roya y trips; no manipular follaje mojado; rotar con otras familias."
+      "FAO tabla 8, Kc de referencia inicial/desarrollo/medio/final: 0.35 / 0.7 / 1.1 / 0.9. Con ETo supuesta de 4 mm/día, Kc medio 1.1, sin lluvia y eficiencia 90 %, el módulo requiere 244 L/día brutos en este escenario.",
+      "P y K según suelo, N moderado y nodulación efectiva. Si falla nodulación, diagnosticar pH, estrés y rizobios específicos permitidos. Floración y llenado: agua y K, Ca según análisis. No asumir aporte ilimitado de N."
     ],
-    "risk": "Monitorear antracnosis, roya y trips; no manipular follaje mojado; rotar con otras familias.",
+    "risk": "Antracnosis, roya, bacteriosis y trips: semilla sana, ventilación, no manipular follaje mojado, rotar fuera de Fabaceae (fríjol incluido). No usar grano crudo como dieta animal.",
     "connections": [
       [
         "compost",
-        "Usar únicamente compost maduro y apto según análisis."
+        "Compost y humus maduros analizados desde la central de fertilidad. Residuos vegetales sanos a compostaje o sustratos autorizados; separar enfermos. Rotar por familia botánica. Agua piscícola solo tras tratamiento y comprobación de aptitud. Las asociaciones se desarrollarán en guías colectivas posteriores."
       ],
       [
-        "mosca",
-        "Segregar descartes vegetales sanos para bioconversión controlada."
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
       ]
     ],
     "sources": [
       [
-        "Referencia técnica",
-        "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/climate-resilience-resources-vegetable-growers-minnesota"
+        "UMN, fríjoles y habichuelas",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
       ],
       [
-        "Manejo del suelo",
-        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+        "AGROSAVIA, manejo de fríjol",
+        "https://vivo.agrosavia.co/display/rete1801"
+      ],
+      [
+        "FAO, agua por etapas",
+        "https://www.fao.org/4/s2022e/s2022e07.htm"
+      ],
+      [
+        "UMN, interpretación de análisis de suelo",
+        "https://es.extension.umn.edu/agriculture/specialty-crops/interpreting-soil-tests-for-fruit-and-vegetable-crops"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/hortalizas/habichuela.md",
@@ -793,63 +864,87 @@ window.ECOGUIAS = [
     "name": "Maíz",
     "scientific": "Zea mays",
     "cat": "Cereales",
-    "eta": "14–20 semanas: grano seco, variable",
+    "eta": "14–20 semanas para grano seco, escenario; choclo antes",
     "icon": "",
     "color": "orange",
-    "intro": "Seleccionar semilla regional; sembrar al inicio de lluvias confiables o con riego; profundidad según textura y humedad; registrar emergencia y población.",
-    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
-    "layout": "Suelo profundo, drenado y fértil. Piloto de 100 m² con surcos de 0,8 m y unas 4 plantas por metro lineal, sujeto a variedad.",
+    "intro": "Cálido a templado según genotipo, pH piloto 5,8–7, suelo profundo y drenado. Diferenciar choclo, grano seco y forraje.",
+    "yield": "0,12 kg de grano seco útil/sitio como supuesto = 60 kg. Distinguir choclo fresco, grano y forraje; presupuestar secado y almacenamiento.",
+    "layout": "Surcos a 0,8 m y plantas a 0,25 m: 500 sitios teóricos; ajustar bordes. Bloque de varias hileras para polinización, no hilera aislada. Profundidad piloto 3–5 cm según textura; 125 m teóricos de surco.",
     "phases": [
       [
         "Día 0",
         "Siembra",
-        "Registrar semilla y lote"
+        "Seleccionar semilla y destino."
       ],
       [
         "Días 5–10",
         "Emergencia",
-        "Contar plantas"
+        "Contar población emergida."
       ],
       [
         "Semanas 2–5",
-        "Vegetativo temprano",
-        "Revisar nutrición"
+        "Crecimiento",
+        "Evaluar hojas, vigor y arvenses."
       ],
       [
-        "Semanas 5–8",
+        "Semanas 5–10",
         "Desarrollo",
-        "Monitorear cogollero"
+        "Vigilar cogollero y floración masculina/femenina."
       ],
       [
         "Semanas 9–14",
-        "Llenado",
-        "Evitar estrés hídrico"
+        "Llenado de mazorca",
+        "Controlar humedad y llenado; medir mazorcas."
       ],
       [
         "Semanas 14–20",
-        "Cosecha tentativa",
-        "Distinguir choclo de grano seco"
+        "Cosecha",
+        "Choclo: grano lechoso; seco: madurez, secado y control de humedad."
       ]
     ],
     "inputs": [
-      "Suelo profundo, drenado y fértil. Piloto de 100 m² con surcos de 0,8 m y unas 4 plantas por metro lineal, sujeto a variedad.",
-      "Seleccionar semilla regional; sembrar al inicio de lluvias confiables o con riego; profundidad según textura y humedad; registrar emergencia y población."
+      "Surcos a 0,8 m y plantas a 0,25 m: 500 sitios teóricos; ajustar bordes. Bloque de varias hileras para polinización, no hilera aislada. Profundidad piloto 3–5 cm según textura; 125 m teóricos de surco.",
+      "Semilla trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Aplicar compost maduro antes de siembra según análisis. Revisar necesidad de N en fase vegetativa temprana y P/K según diagnóstico. Usar biofertilizantes validados, no asumir que sustituyen toda la nutrición.",
-      "Revisar humedad especialmente en emergencia, floración y llenado; cobertura y control de arvenses sin dañar raíces."
+      "Sin Kc específico confirmado para esta variedad y destino. Ejemplo de déficit neto supuesto 3 mm/día y eficiencia 90 %: 333 L/día brutos.",
+      "N y P al establecimiento según suelo; N disponible durante crecimiento; K y agua en floración y llenado; Mg según diagnóstico. Programar mineralización de compost maduro. No asumir que leguminosa vecina suministra todo el N."
     ],
-    "risk": "Monitorear cogollero, enfermedades y pudriciones; manejo integrado y conservación de enemigos naturales. Secar grano y controlar humedad y micotoxinas.",
+    "risk": "Vigilar cogollero, daños de tallo y pudriciones; conservar enemigos naturales, control biológico específico permitido cuando proceda. Secar y medir humedad; segregar grano mohoso, no suministrarlo a animales.",
     "connections": [
       [
         "compost",
-        "Aprovechar residuos aptos mediante compostaje controlado."
+        "Compost y humus maduros analizados desde la central de fertilidad. Residuos vegetales sanos a compostaje o sustratos autorizados; separar enfermos. Rotar por familia botánica. Agua piscícola solo tras tratamiento y comprobación de aptitud. Las asociaciones se desarrollarán en guías colectivas posteriores."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado según diagnóstico."
       ]
     ],
     "sources": [
       [
-        "Referencia técnica",
-        "https://vivo.agrosavia.co/display/rete2096"
+        "UMN, crecimiento de maíz",
+        "https://extension.umn.edu/agriculture/crop-production/corn/growth-and-development"
+      ],
+      [
+        "UMN, maíz dulce y polinización",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-sweet-corn"
+      ],
+      [
+        "AGROSAVIA, sistemas maíz-fríjol",
+        "https://av.agrosavia.co/display/arco5370"
+      ],
+      [
+        "FAO, agua por etapas",
+        "https://www.fao.org/4/s2022e/s2022e07.htm"
+      ],
+      [
+        "UMN, interpretación de análisis de suelo",
+        "https://es.extension.umn.edu/agriculture/specialty-crops/interpreting-soil-tests-for-fruit-and-vegetable-crops"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/cereales/maiz.md"
@@ -1543,71 +1638,79 @@ window.ECOGUIAS = [
     "name": "Cilantro",
     "scientific": "Coriandrum sativum",
     "cat": "Hortalizas",
-    "eta": "40–60 días para hoja, variable",
+    "eta": "40–60 días desde siembra para hoja, ensayo",
     "icon": "",
     "color": "orange",
-    "intro": "Cama piloto de 1 × 10 m; suelo fino, drenado, sin compactación; hileras a 25 cm como ensayo.",
-    "yield": "Medir producción útil; sin garantía.",
-    "layout": "Cama piloto de 1 × 10 m; suelo fino, drenado, sin compactación; hileras a 25 cm como ensayo.",
+    "intro": "Ambiente fresco, suelo drenado y pH piloto 6–7; en calor ensayar sombra ventilada y variedades de espigado lento.",
+    "yield": "10 g útiles/sitio como supuesto = 8 kg. Semilla según pureza y germinación, 20 m de lateral, herramientas y empaques.",
+    "layout": "Cama 1 × 10 m, cuatro hileras a 25 cm. Aclarar a 5 cm: 800 sitios para hoja, no 800 semillas. USU señala separación cercana a 5 cm. Siembra directa a 1–1,3 cm ajustada a textura; dos laterales de 10 m.",
     "phases": [
       [
-        "Inicio",
+        "Día 0",
         "Siembra",
-        "Sembrar directamente a poca profundidad; cubrir suavemente, mantener humedad, aclarar según vigor. Escalonar lotes cada 2 semanas como estrategia de planificación."
+        "Sembrar directo y cubrir sin compactar."
       ],
       [
-        "Según desarrollo",
+        "Días 7–21",
         "Plántula",
-        "Verificar establecimiento y registros"
+        "Contar emergencia y aclarar gradualmente."
       ],
       [
-        "Según desarrollo",
+        "Semanas 2–4",
         "Crecimiento",
-        "Medir crecimiento y calidad"
+        "Retirar arvenses y observar hojas verdaderas."
       ],
       [
-        "Según desarrollo",
+        "Semanas 4–6",
         "Follaje",
-        "Revisar nutrición y agua"
+        "Medir altura y peso; revisar espigado."
       ],
       [
-        "Según desarrollo",
+        "Días 40–60",
         "Corte",
-        "Evaluar aptitud de aprovechamiento"
+        "Cortar antes de floración con herramienta limpia."
       ],
       [
-        "Según desarrollo",
+        "Día del corte",
         "Selección y empaque",
-        "Registrar producción y destino"
+        "Seleccionar, pesar, enfriar y proteger de contaminación."
       ]
     ],
     "inputs": [
-      "Cama piloto de 1 × 10 m; suelo fino, drenado, sin compactación; hileras a 25 cm como ensayo.",
-      "Sembrar directamente a poca profundidad; cubrir suavemente, mantener humedad, aclarar según vigor. Escalonar lotes cada 2 semanas como estrategia de planificación."
+      "Cama 1 × 10 m, cuatro hileras a 25 cm. Aclarar a 5 cm: 800 sitios para hoja, no 800 semillas. USU señala separación cercana a 5 cm. Siembra directa a 1–1,3 cm ajustada a textura; dos laterales de 10 m.",
+      "Semilla trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Compost maduro analizado antes de siembra; revisar vigor a las 2–3 semanas, sin exceso de N ni aplicación de estiércol fresco. No aplicar lixiviados sobre hojas.",
-      "Inspeccionar humedad mañana y tarde durante emergencia; regar al suelo cuando sea necesario, evitar saturación y calor excesivo."
+      "Sin Kc específico confirmado para esta variedad y destino. Ejemplo de déficit neto supuesto 3 mm/día y eficiencia 90 %: 33 L/día brutos.",
+      "Antes de siembra: P, K y pH según análisis; crecimiento: N y Mg según diagnóstico; antes del corte: no aplicar abonos líquidos sobre hojas. Producción de semilla requiere otro espaciamiento y calendario."
     ],
-    "risk": "Vigilar espigado, pudriciones y manchas; cosechar antes de floración para hoja, utilizar agua segura en poscosecha.",
+    "risk": "Vigilar manchas, pudriciones, pulgones y espigado. Rotar fuera de Apiaceae, regar al suelo, escalonar siembras cada 14 días como ensayo. Agua apta para poscosecha.",
     "connections": [
       [
         "compost",
-        "Compost maduro de residuos aptos y estiércol tratado según análisis."
+        "Compost y humus maduros analizados desde la central de fertilidad. Residuos vegetales sanos a compostaje o sustratos autorizados; separar enfermos. Rotar por familia botánica. Agua piscícola solo tras tratamiento y comprobación de aptitud. Las asociaciones se desarrollarán en guías colectivas posteriores."
       ],
       [
         "lombricultura",
         "Humus estabilizado según diagnóstico."
-      ],
-      [
-        "mosca",
-        "Descartes vegetales sanos únicamente si el sustrato está autorizado."
       ]
     ],
     "sources": [
       [
-        "Referencia técnica",
-        "https://repositorio.sena.edu.co/handle/11404/7553"
+        "USU, cilantro y coriandro",
+        "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
+      ],
+      [
+        "FAO, agua por etapas",
+        "https://www.fao.org/4/s2022e/s2022e07.htm"
+      ],
+      [
+        "UMN, interpretación de análisis de suelo",
+        "https://es.extension.umn.edu/agriculture/specialty-crops/interpreting-soil-tests-for-fruit-and-vegetable-crops"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/hortalizas/cilantro.md"
@@ -1617,71 +1720,83 @@ window.ECOGUIAS = [
     "name": "Fríjol de grano",
     "scientific": "Phaseolus vulgaris",
     "cat": "Leguminosas",
-    "eta": "3–5 meses según variedad y ambiente; escenario orientativo",
+    "eta": "3–5 meses desde siembra, ensayo",
     "icon": "",
     "color": "orange",
-    "intro": "Piloto arbustivo de 100 m², hileras a 50 cm y plantas a 15 cm como ensayo; ajustar variedad y clima. Suelo drenado.",
-    "yield": "Medir producción útil; sin garantía.",
-    "layout": "Piloto arbustivo de 100 m², hileras a 50 cm y plantas a 15 cm como ensayo; ajustar variedad y clima. Suelo drenado.",
+    "intro": "Grano seco, variedad arbustiva piloto, suelo drenado, pH piloto 6–7; seleccionar variedad colombiana por adaptación y resistencia.",
+    "yield": "35 g útiles de grano seco/sitio como supuesto = 46,2 kg. Presupuestar semilla, riego, secado, recipientes y medidor de humedad.",
+    "layout": "Veinte hileras de 10 m a 0,5 m y plantas a 0,15 m (66 por hilera); 200 m de lateral si se usa goteo. Siembra directa a 3–5 cm según textura. Variedades volubles requieren otro diseño.",
     "phases": [
       [
-        "Inicio",
+        "Día 0",
         "Siembra",
-        "Semilla sana y trazable, siembra directa a 3–5 cm según textura; contar emergencia; instalar tutor para variedades volubles."
+        "Sembrar material sano y registrar lote."
       ],
       [
-        "Según desarrollo",
+        "Semanas 1–2",
         "Emergencia",
-        "Verificar establecimiento y registros"
+        "Contar emergencia y observar pudriciones."
       ],
       [
-        "Según desarrollo",
+        "Semanas 2–5",
         "Crecimiento",
-        "Medir crecimiento y calidad"
+        "Evaluar nodulación, vigor y arvenses."
       ],
       [
-        "Según desarrollo",
+        "Semanas 4–7",
         "Floración",
-        "Revisar nutrición y agua"
+        "Mantener humedad y ventilación."
       ],
       [
-        "Según desarrollo",
+        "Semanas 6–12",
         "Llenado de vainas",
-        "Evaluar aptitud de aprovechamiento"
+        "Medir llenado de vainas y evitar estrés."
       ],
       [
-        "Según desarrollo",
+        "Meses 3–5",
         "Cosecha",
-        "Registrar producción y destino"
+        "Cosechar maduro, secar, medir humedad y almacenar protegido."
       ]
     ],
     "inputs": [
-      "Piloto arbustivo de 100 m², hileras a 50 cm y plantas a 15 cm como ensayo; ajustar variedad y clima. Suelo drenado.",
-      "Semilla sana y trazable, siembra directa a 3–5 cm según textura; contar emergencia; instalar tutor para variedades volubles."
+      "Veinte hileras de 10 m a 0,5 m y plantas a 0,15 m (66 por hilera); 200 m de lateral si se usa goteo. Siembra directa a 3–5 cm según textura. Variedades volubles requieren otro diseño.",
+      "Semilla trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Compost maduro antes de siembra según análisis; revisar nodulación y nutrición al crecimiento temprano y floración. Evitar exceso de N; evaluar P y K.",
-      "Revisar humedad diariamente durante germinación, floración y llenado de vainas; evitar saturación y trabajo con follaje mojado."
+      "FAO tabla 8, Kc de referencia inicial/desarrollo/medio/final: 0.35 / 0.7 / 1.1 / 0.3. Con ETo supuesta de 4 mm/día, Kc medio 1.1, sin lluvia y eficiencia 90 %, el módulo requiere 489 L/día brutos en este escenario.",
+      "P y K según suelo; evitar exceso N que reduzca fijación. Revisar nodulación, usar inoculante específico permitido solo si procede. Floración y llenado: equilibrio K, P y demás nutrientes. N fijado no equivale a N inmediatamente disponible para otra planta."
     ],
-    "risk": "Monitorear antracnosis, roya, bacteriosis y plagas; rotar familias; secar y almacenar grano protegido de humedad y gorgojos. No suministrar grano crudo sin formulación y procesamiento apropiado.",
+    "risk": "Antracnosis, roya, bacteriosis y gorgojos: semilla sana, rotación fuera Fabaceae y no manipular follaje húmedo. No usar grano mohoso; fríjol crudo requiere procesamiento apropiado para consumo humano y animal.",
     "connections": [
       [
         "compost",
-        "Compost maduro de residuos aptos y estiércol tratado según análisis."
+        "Compost y humus maduros analizados desde la central de fertilidad. Residuos vegetales sanos a compostaje o sustratos autorizados; separar enfermos. Rotar por familia botánica. Agua piscícola solo tras tratamiento y comprobación de aptitud. Las asociaciones se desarrollarán en guías colectivas posteriores."
       ],
       [
         "lombricultura",
         "Humus estabilizado según diagnóstico."
-      ],
-      [
-        "mosca",
-        "Descartes vegetales sanos únicamente si el sustrato está autorizado."
       ]
     ],
     "sources": [
       [
-        "Referencia técnica",
-        "https://www.agrosavia.co/productos-y-servicios/oferta-tecnol%C3%B3gica/l%C3%ADnea-agr%C3%ADcola/hortalizas-y-plantas-arom%C3%A1ticas/recomendaciones-protocolos-y-metodolog%C3%ADas/770-recomendaciones-para-la-producci%C3%B3n-de-semilla-de-calidad-de-fr%C3%ADjol"
+        "AGROSAVIA, manejo de fríjol",
+        "https://vivo.agrosavia.co/display/rete1801"
+      ],
+      [
+        "UMN, fríjoles",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+      ],
+      [
+        "FAO, agua por etapas",
+        "https://www.fao.org/4/s2022e/s2022e07.htm"
+      ],
+      [
+        "UMN, interpretación de análisis de suelo",
+        "https://es.extension.umn.edu/agriculture/specialty-crops/interpreting-soil-tests-for-fruit-and-vegetable-crops"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/leguminosas/frijol.md"
