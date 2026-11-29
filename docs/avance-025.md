@@ -1,0 +1,3 @@
+# ECOGUÍA 0.25
+
+ECOAGENT comprobó la versión 0.24 mediante capturas. Se mejora portada con imagen de asociaciones, tres tarjetas documentales y simulador ilustrado de siete especies/tipos. Se añade ficha porcina de prefactibilidad y búsqueda por sinónimos. Inventario: 19 ampliadas, 13 bases pendientes y una nueva ficha sin atlas. Se conserva todo el atlas anterior. La foto porcina requiere carga manual (archivo assets/atlas/cerdos/vista.webp); el simulador y buscador degradan sin error si aún no existe. PDF descargables pendientes. Las cifras del simulador son hipótesis editables, no dosis ni cotizaciones.

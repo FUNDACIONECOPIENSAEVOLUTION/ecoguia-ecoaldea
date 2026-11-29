@@ -79,7 +79,8 @@ window.ECOGUIAS = [
       ]
     ],
     "image": "assets/fotos/08_acuicultura_peces.jpg",
-    "layout": "Estanque en tierra: ejemplo de 5 × 10 m (50 m²) y profundidad orientativa 1–1,5 m. La FAO describe 1–2 peces/m² para sistemas de estanque poco intensivos (50–100 peces aquí), condicionado a agua, oxígeno y permisos; no extrapolar a tanques."
+    "layout": "Estanque en tierra: ejemplo de 5 × 10 m (50 m²) y profundidad orientativa 1–1,5 m. La FAO describe 1–2 peces/m² para sistemas de estanque poco intensivos (50–100 peces aquí), condicionado a agua, oxígeno y permisos; no extrapolar a tanques.",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "ponedoras",
@@ -161,7 +162,8 @@ window.ECOGUIAS = [
       ]
     ],
     "image": "assets/fotos/05_avicultura_gallinas.jpg",
-    "layout": "50 gallinas: entre 14 y 23 m² interiores como referencia educativa de 3–5 ft²/ave (UMN), además de patio, sombra y zonas de manejo. Adaptar al bienestar y normas locales."
+    "layout": "50 gallinas: entre 14 y 23 m² interiores como referencia educativa de 3–5 ft²/ave (UMN), además de patio, sombra y zonas de manejo. Adaptar al bienestar y normas locales.",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "mosca",
@@ -236,7 +238,8 @@ window.ECOGUIAS = [
         "https://agris.fao.org/search/en/records/65de351663b8185d9ca787cc"
       ]
     ],
-    "layout": "Ensayo: dos bandejas lavables de 60 × 40 × 15 cm. La carga de larvas, cantidad de sustrato y rendimiento deben comprobarse experimentalmente; dimensiones no son una capacidad certificada."
+    "layout": "Ensayo: dos bandejas lavables de 60 × 40 × 15 cm. La carga de larvas, cantidad de sustrato y rendimiento deben comprobarse experimentalmente; dimensiones no son una capacidad certificada.",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "tomate",
@@ -328,7 +331,8 @@ window.ECOGUIAS = [
       ]
     ],
     "image": "assets/fotos/03_huerta_hortalizas.jpg",
-    "layout": "Cinco hileras de 10 m a 1 m y plantas a 0,5 m. 50 m de goteo, filtro, válvula, 100 puntos de tutorado; dimensionar estructura por carga y viento. Semillero 110 celdas como reserva. Sustrato limpio aireado."
+    "layout": "Cinco hileras de 10 m a 1 m y plantas a 0,5 m. 50 m de goteo, filtro, válvula, 100 puntos de tutorado; dimensionar estructura por carga y viento. Semillero 110 celdas como reserva. Sustrato limpio aireado.",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "lechuga",
@@ -414,7 +418,8 @@ window.ECOGUIAS = [
     "climate": "Clima fresco; en tierras cálidas ensayar variedades tolerantes y sombra parcial.",
     "plant": "Sembrar superficialmente en semillero o cama; mantener humedad; aclarar y trasplantar con raíces intactas.",
     "feed": "Compost maduro antes de sembrar según análisis; revisar vigor semanalmente y corregir nitrógeno solo si se diagnostica déficit; evitar estiércol crudo.",
-    "water": "Revisar humedad cada mañana; riego suave al suelo, especialmente al germinar; evitar saturación."
+    "water": "Revisar humedad cada mañana; riego suave al suelo, especialmente al germinar; evitar saturación.",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "zanahoria",
@@ -500,7 +505,8 @@ window.ECOGUIAS = [
     "climate": "Preferir ambientes frescos y suelos profundos.",
     "plant": "Preparar cama fina y sembrar poco profundo; no trasplantar raíces; aclarar temprano.",
     "feed": "Compost completamente maduro incorporado antes de siembra según análisis; evitar estiércol fresco y exceso de nitrógeno que favorece follaje.",
-    "water": "Mantener humedad superficial durante emergencia; después riego uniforme según humedad a profundidad."
+    "water": "Mantener humedad superficial durante emergencia; después riego uniforme según humedad a profundidad.",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "habichuela",
@@ -590,7 +596,8 @@ window.ECOGUIAS = [
     "climate": "Clima templado a cálido sin calor extremo.",
     "plant": "Siembra directa de semilla sana, aproximadamente 2–3 cm de profundidad; instalar soporte si es trepadora.",
     "feed": "Compost maduro previo según análisis; evitar exceso de nitrógeno; verificar nodulación y fósforo/potasio antes de complementar.",
-    "water": "Revisar humedad diaria, especialmente floración y llenado de vainas; regar al pie."
+    "water": "Revisar humedad diaria, especialmente floración y llenado de vainas; regar al pie.",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "yuca",
@@ -680,7 +687,8 @@ window.ECOGUIAS = [
     "climate": "Zonas cálidas; seleccionar material regional y verificar aptitud local.",
     "plant": "Seleccionar estacas sanas de tallo maduro, preparar terreno con mínima perturbación y sembrar según recomendación varietal.",
     "feed": "Compost maduro antes de siembra según análisis; evaluar potasio y otros nutrientes durante establecimiento y engrosamiento; no aplicar dosis fijas.",
-    "water": "Asegurar humedad durante establecimiento; luego regar según lluvia y suelo, evitando saturación."
+    "water": "Asegurar humedad durante establecimiento; luego regar según lluvia y suelo, evitando saturación.",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "compost",
@@ -746,7 +754,8 @@ window.ECOGUIAS = [
     "plant": "Separar residuos vegetales limpios y material seco; mezclar, humedecer y registrar temperatura; manejar estiércoles en proceso separado validado.",
     "feed": "Equilibrar materiales ricos en carbono y nitrógeno; ajustar humedad y aireación según medición, no calendario fijo.",
     "water": "Revisar temperatura, humedad y olor diariamente; voltear si el protocolo lo requiere; dejar madurar.",
-    "image": "assets/fotos/04_compostaje_monitoreado.jpg"
+    "image": "assets/fotos/04_compostaje_monitoreado.jpg",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "pollo",
@@ -812,7 +821,8 @@ window.ECOGUIAS = [
         "https://aviagen.com/es/brands/ross/products/ross-308-ap"
       ]
     ],
-    "doc": "guias/avicultura/pollo.md"
+    "doc": "guias/avicultura/pollo.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "cachama",
@@ -878,7 +888,8 @@ window.ECOGUIAS = [
         "https://upra.gov.co/sites/default/files/publicaciones/documentos/20240320_Zonif_Cachama.pdf"
       ]
     ],
-    "doc": "guias/piscicultura/cachama.md"
+    "doc": "guias/piscicultura/cachama.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "maiz",
@@ -968,7 +979,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/cereales/maiz.md"
+    "doc": "guias/cereales/maiz.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "pimenton",
@@ -1054,7 +1066,8 @@ window.ECOGUIAS = [
         "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
       ]
     ],
-    "doc": "guias/hortalizas/pimenton.md"
+    "doc": "guias/hortalizas/pimenton.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "pepino",
@@ -1136,7 +1149,8 @@ window.ECOGUIAS = [
         "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
       ]
     ],
-    "doc": "guias/hortalizas/pepino.md"
+    "doc": "guias/hortalizas/pepino.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "platano",
@@ -1222,7 +1236,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/frutales/platano.md"
+    "doc": "guias/frutales/platano.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "aguacate",
@@ -1278,7 +1293,8 @@ window.ECOGUIAS = [
         "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/357"
       ]
     ],
-    "doc": "guias/frutales/aguacate.md"
+    "doc": "guias/frutales/aguacate.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "lombricultura",
@@ -1334,7 +1350,8 @@ window.ECOGUIAS = [
         "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/327"
       ]
     ],
-    "doc": "guias/bioinsumos/lombricultura.md"
+    "doc": "guias/bioinsumos/lombricultura.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "papaya",
@@ -1428,7 +1445,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/frutales/papaya.md"
+    "doc": "guias/frutales/papaya.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "pina",
@@ -1522,7 +1540,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/frutales/pina.md"
+    "doc": "guias/frutales/pina.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "mango",
@@ -1596,7 +1615,8 @@ window.ECOGUIAS = [
         "https://www.fao.org/family-farming/detail/es/c/1742508/"
       ]
     ],
-    "doc": "guias/frutales/mango.md"
+    "doc": "guias/frutales/mango.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "maracuya",
@@ -1694,7 +1714,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/frutales/maracuya.md"
+    "doc": "guias/frutales/maracuya.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "guayaba",
@@ -1768,7 +1789,8 @@ window.ECOGUIAS = [
         "https://agris.fao.org/search/es/records/67dab6b0677d8be0233b5bb4"
       ]
     ],
-    "doc": "guias/frutales/guayaba.md"
+    "doc": "guias/frutales/guayaba.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "cilantro",
@@ -1850,7 +1872,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/hortalizas/cilantro.md"
+    "doc": "guias/hortalizas/cilantro.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "frijol",
@@ -1936,7 +1959,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/leguminosas/frijol.md"
+    "doc": "guias/leguminosas/frijol.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "bovinos",
@@ -2006,7 +2030,8 @@ window.ECOGUIAS = [
         "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/455"
       ]
     ],
-    "doc": "guias/ganaderia/bovinos.md"
+    "doc": "guias/ganaderia/bovinos.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "forrajes",
@@ -2076,7 +2101,8 @@ window.ECOGUIAS = [
         "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/297"
       ]
     ],
-    "doc": "guias/ganaderia/forrajes.md"
+    "doc": "guias/ganaderia/forrajes.md",
+    "status": "Base técnica · ampliación pendiente"
   },
   {
     "id": "fresa",
@@ -2166,7 +2192,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/frutales/fresa.md"
+    "doc": "guias/frutales/fresa.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "mora",
@@ -2260,7 +2287,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/frutales/mora.md"
+    "doc": "guias/frutales/mora.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "lulo",
@@ -2354,7 +2382,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/frutales/lulo.md"
+    "doc": "guias/frutales/lulo.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "papa",
@@ -2444,7 +2473,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/raices/papa.md"
+    "doc": "guias/raices/papa.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "batata",
@@ -2530,7 +2560,8 @@ window.ECOGUIAS = [
         "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
-    "doc": "guias/raices/batata.md"
+    "doc": "guias/raices/batata.md",
+    "status": "Ampliada · prefactibilidad"
   },
   {
     "id": "trucha",
@@ -2601,6 +2632,103 @@ window.ECOGUIAS = [
         "https://www.aunap.gov.co/documentos/OGCI/Guia-Practica-de-Piscicultura-en-Colombia.pdf"
       ]
     ],
-    "doc": "guias/piscicultura/trucha.md"
+    "doc": "guias/piscicultura/trucha.md",
+    "status": "Base técnica · ampliación pendiente"
+  },
+  {
+    "id": "cerdos",
+    "name": "Cerdos de levante y engorde",
+    "scientific": "Sus scrofa domesticus",
+    "cat": "Ganadería",
+    "eta": "Compra de lechones destetados; ciclo según peso y ganancia",
+    "icon": "🐖",
+    "color": "green",
+    "status": "Nueva ficha de prefactibilidad · atlas pendiente",
+    "intro": "Módulo porcino de pequeña escala con alimento completo por fase, agua apta permanente, bienestar y recuperación separada de porcinaza.",
+    "yield": "Ejemplo de presupuesto: 10 cerdos con 2 kg/día de alimento cada uno durante 30 días consumen 600 kg; no es una ración universal.",
+    "layout": "Ensayo conceptual: 10 animales en dos grupos de cinco; dos corrales de 3 × 3 m, pasillo de servicio de 1,5 m, alojamiento de aislamiento independiente, drenajes separados y área de tratamiento. No es un plano definitivo ni mínimo normativo.",
+    "phases": [
+      [
+        "Antes de comprar",
+        "Construcción y alistamiento",
+        "Verificar registro, bioseguridad, bienestar, agua, alimento y tratamiento de residuos."
+      ],
+      [
+        "Ingreso",
+        "Recepción de lechones",
+        "Comprar animales destetados trazables; protocolo veterinario de aislamiento y adaptación."
+      ],
+      [
+        "Según peso real",
+        "Prelevante",
+        "Alimento completo de fase y agua apta; controlar peso, heces y consumo."
+      ],
+      [
+        "Según peso y dieta",
+        "Levante",
+        "Pesar muestras semanalmente, ajustar dieta y espacio según tamaño y clima."
+      ],
+      [
+        "Hasta peso de mercado",
+        "Engorde",
+        "Registrar ganancia, conversión, agua, bienestar y consumo."
+      ],
+      [
+        "Salida y vacío sanitario",
+        "Comercialización y limpieza",
+        "Movilización y sacrificio por canales autorizados; limpiar, tratar residuos y revisar resultados."
+      ]
+    ],
+    "inputs": [
+      "Material de construcción lavable, piso antideslizante, zona de descanso seca, sombra, ventilación, bebederos, comederos, báscula y depósito de alimento protegido.",
+      "Alimento completo por fase con ingredientes trazables, agua apta, asistencia veterinaria, medicamentos cuando sean necesarios.",
+      "Separación de aguas limpias, sólidos y líquidos pecuarios, almacenamiento impermeable y sistema de tratamiento dimensionado."
+    ],
+    "routine": [
+      "Revisar agua y consumo, respiración, locomoción, lesiones, heces y temperatura ambiental al menos mañana y tarde.",
+      "Pesar muestras y registrar consumo semanal; ajustar según alimento, genética, temperatura, estado sanitario y fase."
+    ],
+    "risk": "No suministrar excretas, aguas residuales, sobras de alimentación humana ni material contaminado. No descargar porcinaza en estanques o cuerpos de agua. Atención veterinaria oportuna y cumplimiento ICA.",
+    "connections": [
+      [
+        "compost",
+        "Sólidos tratados con carbono seco y verificación de madurez e inocuidad; líquidos separados, sin descarga directa a peces."
+      ],
+      [
+        "maiz",
+        "Ingrediente energético únicamente dentro de dieta completa formulada y con control de humedad y micotoxinas."
+      ],
+      [
+        "forrajes",
+        "No sustituir dieta de monogástricos por pasto; evaluar ingredientes aptos con nutricionista."
+      ]
+    ],
+    "sources": [
+      [
+        "ICA: buenas prácticas ganaderas y autorización sanitaria",
+        "https://www.ica.gov.co/areas/pecuaria/servicios/inocuidad-en-las-cadenas-agroalimentarias.aspx"
+      ],
+      [
+        "FAO: alojamiento porcino de pequeña escala",
+        "https://www.fao.org/4/s1250e/S1250E14.htm"
+      ],
+      [
+        "Ontario: alimentación y agua de cerdos por fase",
+        "https://www.ontario.ca/page/providing-feed-and-water-to-pigs"
+      ],
+      [
+        "AHDB: alimentación de cerdos en crecimiento y engorde",
+        "https://ahdb.org.uk/knowledge-library/feeding-growing-and-finishing-pigs"
+      ],
+      [
+        "WOAH: bienestar en sistemas porcinos",
+        "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_aw_pigs.htm"
+      ],
+      [
+        "UMN: formulación específica de dietas porcinas",
+        "https://extension.umn.edu/agriculture/animals-and-livestock/swine/formulating-farm-specific-swine-diets"
+      ]
+    ],
+    "doc": "guias/ganaderia/cerdos.md"
   }
 ];
