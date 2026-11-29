@@ -1831,58 +1831,89 @@ window.ECOGUIAS = [
     "name": "Fresa",
     "scientific": "Fragaria × ananassa",
     "cat": "Frutales",
-    "eta": "Pendiente de validación agronómica",
+    "eta": "Primeras cosechas: escenario de 3–5 meses desde trasplante de planta apta; validar variedad",
     "icon": "",
     "color": "orange",
-    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
-    "yield": "No determinado",
-    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "intro": "Guía agroecológica ampliada: Preferir piso fresco templado o frío, variedad adaptada al fotoperiodo y al clima local; no extrapolar calendarios de Minnesota al trópico. Suelo drenado, raíces superficiales; ensayo pH 5,5–6,5.",
+    "yield": "Consultar módulo, supuestos y registros de rendimiento en documento técnico.",
+    "layout": "Cinco camas de 1 × 10 m, pasillos de 0,5 m (superficie cultivada 50 m², más pasillos y cabeceras). Dos hileras por cama a 0,30 m entre plantas: 330 sitios aproximados. Separación transversal piloto 0,4 m. Dos líneas de goteo por cama, 100 m de lateral en total; filtro y válvula. Cobertura de paja limpia; corona al nivel del suelo.",
     "phases": [
       [
-        "Por validar",
+        "Antes de trasplantar",
         "Preparación del suelo",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Muestreo de suelo, camas elevadas si hay riesgo de encharcamiento, compost analizado y prueba de goteo."
       ],
       [
-        "Por validar",
+        "Día 0",
         "Trasplante",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Planta sana, corona al nivel del suelo, riego inmediato; contar sitios ocupados."
       ],
       [
-        "Por validar",
+        "Semanas 1–6, ensayo",
         "Desarrollo vegetativo",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Inspeccionar supervivencia, raíces y hojas nuevas; manejar estolones según sistema."
       ],
       [
-        "Por validar",
+        "Según cultivar",
         "Floración",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Proteger polinizadores, evitar mojado de flores; evaluar N, P, K, B y Ca según análisis."
       ],
       [
-        "Por validar",
+        "Tras cuajado",
         "Fructificación",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Humedad uniforme, cosechar frutos dañados por separado; revisar K y Ca sin sobrefertilizar."
       ],
       [
-        "Por validar",
+        "Desde mes 3–5, supuesto",
         "Cosecha y selección",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Recolectar fruto firme y coloreado según destino; enfriar y registrar kg útiles."
       ]
     ],
     "inputs": [
-      "Pendiente de especificación técnica"
+      "Cinco camas de 1 × 10 m, pasillos de 0,5 m (superficie cultivada 50 m², más pasillos y cabeceras). Dos hileras por cama a 0,30 m entre plantas: 330 sitios aproximados. Separación transversal piloto 0,4 m. Dos líneas de goteo por cama, 100 m de lateral en total; filtro y válvula. Cobertura de paja limpia; corona al nivel del suelo.",
+      "Material de propagación sano, análisis de suelo y agua, compost maduro analizado, herramientas y registros."
     ],
     "routine": [
-      "Pendiente de calendario de manejo"
+      "UMN indica como referencia de su entorno aproximadamente 25 mm/semana al establecimiento y 25–50 mm/semana en producción; NO adoptar como dotación colombiana fija. Revisar humedad superficial y radicular mañana y tarde, aplicar goteo temprano, dividir pulsos en suelo ligero y descontar lluvia. Ejemplo de cálculo: 50 m² × 25 mm = 1.250 L netos/semana antes de lluvia y eficiencia.",
+      "Establecimiento: evaluar P, N y pH antes de plantar; no colocar compost concentrado contra raíces. Vegetativo: ajustar N a vigor y análisis de tejido. Floración y fruto: mantener K y Ca suficientes y humedad uniforme; B solo ante diagnóstico por riesgo de toxicidad. No usar extractos ácidos ni estiércol fresco sobre frutos. La fresa no requiere una dosis universal de gallinaza: ajustar por N disponible, P acumulado, sales y análisis de lote."
     ],
-    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "risk": "Botrytis y otras pudriciones: ventilación, goteo, cobertura limpia, retirar frutos enfermos y no almacenar húmedos. Ácaros y trips: monitoreo de envés y flores; identificar antes de control biológico. Renovar material sano; rotar camas con gramíneas o especies no hospedantes según diagnóstico. Evitar aplicar preparados caseros sin evaluación. Cosechar en recipientes limpios, enfriar pronto y mantener cadena de frío.",
     "connections": [
       [
         "compost",
-        "Evaluar compost maduro analizado según necesidades del suelo."
+        "Compost y humus maduros desde central de fertilidad; paja sana de cereales como cobertura. Cultivar bandas florales con especies locales no invasoras sin afirmar repulsión universal. Retirar fruta enferma del circuito animal. Usar agua de calidad verificada; no riego sobre fruto con efluentes piscícolas sin validación."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado y analizado según necesidad."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "AGROSAVIA, guía del manejo de fresa",
+        "https://redcol.minciencias.gov.co/Record/Agrosavia2_72b270502b23fecf0d02c604e489837f"
+      ],
+      [
+        "UMN, cultivo de fresa",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-strawberries-in-the-home-garden"
+      ],
+      [
+        "UMN, riego de fresa",
+        "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/strawberry-farming/irrigating-strawberries"
+      ],
+      [
+        "FAO, evapotranspiración del cultivo",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "Utah State University, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ]
+    ],
     "doc": "guias/frutales/fresa.md"
   },
   {
@@ -1890,58 +1921,93 @@ window.ECOGUIAS = [
     "name": "Mora de Castilla",
     "scientific": "Rubus glaucus",
     "cat": "Frutales",
-    "eta": "Pendiente de validación agronómica",
+    "eta": "Primera cosecha: escenario de 7–12 meses; producción escalonada después de establecimiento",
     "icon": "",
     "color": "orange",
-    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
-    "yield": "No determinado",
-    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "intro": "Guía agroecológica ampliada: Mora de Castilla (Rubus glaucus), preferir laderas frescas andinas; manual técnico señala conveniencia por encima de 1.500 msnm. Validar humedad, lluvia, vientos, variedad con o sin espinas. Suelo profundo, aireado, sin saturación; pH piloto 5,5–6,5 a confirmar.",
+    "yield": "Consultar módulo, supuestos y registros de rendimiento en documento técnico.",
+    "layout": "Módulo de 20 plantas, ensayo a 2 × 2,5 m = 100 m² netos más accesos. Cuatro hileras de cinco plantas, espaldera anclada con postes y alambres resistentes, dimensionados por carga y viento. Goteo por hilera, franjas de cobertura y camino de cosecha; trazar a contorno si es apropiado al terreno.",
     "phases": [
       [
-        "Por validar",
+        "Antes de plantar",
         "Preparación del terreno",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Análisis de suelo, drenaje, trazado, instalación de espaldera."
       ],
       [
-        "Por validar",
+        "Día 0",
         "Trasplante",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Planta sana trazable, sin enterrar cuello, riego y registro."
       ],
       [
-        "Por validar",
+        "Meses 1–5, ensayo",
         "Tutorado y crecimiento",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Conducir tallos vigorosos y retirar ramas enfermas; medir longitud y número de tallos."
       ],
       [
-        "Por validar",
+        "Según madurez de ramas",
         "Floración",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Conservar ramas productivas, protección de polinizadores, revisar nutrición y humedad."
       ],
       [
-        "Por validar",
+        "Tras cuajado",
         "Fruto en desarrollo",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Registrar racimos y frutos; evitar exceso de follaje y humedad."
       ],
       [
-        "Por validar",
+        "Meses 7–12, supuesto",
         "Cosecha",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Recolectar por color y firmeza; podar ramas agotadas y enfriar frutos."
       ]
     ],
     "inputs": [
-      "Pendiente de especificación técnica"
+      "Módulo de 20 plantas, ensayo a 2 × 2,5 m = 100 m² netos más accesos. Cuatro hileras de cinco plantas, espaldera anclada con postes y alambres resistentes, dimensionados por carga y viento. Goteo por hilera, franjas de cobertura y camino de cosecha; trazar a contorno si es apropiado al terreno.",
+      "Material de propagación sano, análisis de suelo y agua, compost maduro analizado, herramientas y registros."
     ],
     "routine": [
-      "Pendiente de calendario de manejo"
+      "Controlar humedad bajo cobertura y en zona radicular, revisar cada mañana y después de lluvia; riego por goteo sin mojado de flores. Ejemplo supuesto: déficit neto 3 mm/día × 100 m² = 300 L/día; a 90 % de eficiencia, 333 L brutos. Ajustar a suelo, lluvia y ET local; suspender si saturado.",
+      "AGROSAVIA estudia curvas de absorción de N, P, K y Ca por etapas. Traducir la demanda a aportes orgánicos disponibles, no copiar dosis de fertilizantes minerales. Vegetativo: N equilibrado para ramas, P para raíces según suelo. Reproductivo: revisar K y Ca y equilibrio de N. Tras poda y cosecha: reponer extracción calculada. Muestreo foliar por etapa con protocolo del laboratorio; evitar exceso de gallinaza por sales y fósforo."
     ],
-    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "risk": "Antracnosis, moho gris, mildeos, ácaros y otros artrópodos: inspección dos veces por semana y registro por planta, poda con herramientas higienizadas y ventilación; retirar material enfermo y diagnosticar. Consultar guía AGROSAVIA/ICA antes de elegir control biológico registrado compatible. No aplicar mezclas de vinagre o ají sin evidencia. Cosechar seco cuando sea posible, recipientes poco profundos y enfriamiento rápido.",
     "connections": [
       [
         "compost",
-        "Evaluar compost maduro analizado según necesidades del suelo."
+        "Compost maduro y humus analizados; cobertura vegetal sin competir con corona. Franjas biodiversas y polinizadores; rotar parcela después del ciclo plurianual con no hospedantes, no mover plantas cada trimestre. Podas sanas triturables para compost; enfermas segregadas."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado y analizado según necesidad."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "AGROSAVIA, manual de nutrición de mora",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/27"
+      ],
+      [
+        "AGROSAVIA, tecnología para el cultivo de mora",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/46"
+      ],
+      [
+        "AGROSAVIA/ICA, enfermedades y artrópodos plaga",
+        "https://doi.org/10.21930/agrosavia.manual.7403251"
+      ],
+      [
+        "AGROSAVIA, manual técnico de mora",
+        "https://av.agrosavia.co/display/rete11115"
+      ],
+      [
+        "FAO, evapotranspiración del cultivo",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "Utah State University, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ]
+    ],
     "doc": "guias/frutales/mora.md"
   },
   {
@@ -1949,58 +2015,93 @@ window.ECOGUIAS = [
     "name": "Lulo",
     "scientific": "Solanum quitoense",
     "cat": "Frutales",
-    "eta": "Pendiente de validación agronómica",
+    "eta": "Primera cosecha de planificación: 8–12 meses desde establecimiento en campo; comprobar variedad",
     "icon": "",
     "color": "orange",
-    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
-    "yield": "No determinado",
-    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "intro": "Guía agroecológica ampliada: Una revisión colombiana describe cultivo frecuente a 1.900–2.200 msnm y 15–24 °C; suelo pH 5,5–6,5 y profundidad efectiva de 50–75 cm. No confundir rangos reportados con límites absolutos. Proteger de viento y evitar encharcamiento; evaluar variedad y sombra local.",
+    "yield": "Consultar módulo, supuestos y registros de rendimiento en documento técnico.",
+    "layout": "Módulo piloto de 12 plantas a 3 × 3 m, 108 m² netos más corredores; trazado ajustable a pendiente. Tres hileras de cuatro, goteo, tutores según carga, cobertura sin tocar tallo y espacio de poda.",
     "phases": [
       [
-        "Por validar",
         "Semillero",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Semillero",
+        "Semilla trazable, bandeja limpia, sustrato aireado y agua apta."
       ],
       [
-        "Por validar",
+        "Hasta planta robusta",
         "Plántula",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Control de humedad, endurecimiento gradual y selección sanitaria."
       ],
       [
-        "Por validar",
+        "Día 0 en campo",
         "Trasplante",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Plantar al nivel del cepellón, regar y tutorar."
       ],
       [
-        "Por validar",
+        "Según vigor",
         "Floración",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Evaluar polinización, nutrición y condición sanitaria."
       ],
       [
-        "Por validar",
+        "Después del cuajado",
         "Fruto verde",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Mantener humedad estable, vigilar perforadores y manchas; medir diámetro."
       ],
       [
-        "Por validar",
+        "Mes 8–12, ensayo",
         "Cosecha",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Recolectar según color y destino, proteger de golpes."
       ]
     ],
     "inputs": [
-      "Pendiente de especificación técnica"
+      "Módulo piloto de 12 plantas a 3 × 3 m, 108 m² netos más corredores; trazado ajustable a pendiente. Tres hileras de cuatro, goteo, tutores según carga, cobertura sin tocar tallo y espacio de poda.",
+      "Material de propagación sano, análisis de suelo y agua, compost maduro analizado, herramientas y registros."
     ],
     "routine": [
-      "Pendiente de calendario de manejo"
+      "Inspección diaria en establecimiento y llenado; goteo en raíz y cobertura, evitar fluctuaciones y saturación. Ejemplo de déficit 2,5 mm × 108 m² = 270 L netos/día; a eficiencia supuesta 90 % son 300 L brutos. Usar lluvia efectiva y balance de humedad, no una dosis fija.",
+      "Análisis inicial de suelo, P y K disponibles, pH, materia orgánica y salinidad. Vegetativo: N y Mg para crecimiento, P según deficiencia; floración y cuajado: revisar P, B y Ca mediante diagnóstico; llenado: K, Ca y agua. No convertir automáticamente demanda de N en gallinaza sin analizar P y sales. Dividir aportes orgánicos disponibles conforme fenología y capacidad de mineralización."
     ],
-    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "risk": "Marchitez vascular, nematodos, antracnosis y perforadores: usar material sano, evitar suelo con historial de solanáceas enfermas, drenar, vigilar semanalmente y diagnosticar antes de intervención. Si hay marchitez sospechosa aislar planta, no mover suelo ni incorporar residuos enfermos a compost corriente. Control biológico compatible y registrado cuando corresponda.",
     "connections": [
       [
         "compost",
-        "Evaluar compost maduro analizado según necesidades del suelo."
+        "Rotar con gramíneas o leguminosas no hospedantes; no seguir tomate, papa, pimentón o lulo enfermos. Compost y humus estabilizados; cobertura de residuos vegetales sanos. Mantener franjas florales sin competencia y agua apta."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado y analizado según necesidad."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "UNAD, revisión de fisiología y cultivo del lulo",
+        "https://hemeroteca.unad.edu.co/index.php/riaa/es/article/view/4641"
+      ],
+      [
+        "Revisión, texto completo",
+        "https://portal.amelica.org/ameli/journal/130/1302674009/html/"
+      ],
+      [
+        "AGROSAVIA, protocolo con énfasis en producción ecológica",
+        "https://www.bibliotecadigitaldebogota.gov.co/resources/3717987/"
+      ],
+      [
+        "FAO/AGROSAVIA, manejo sostenible para el Valle del Cauca",
+        "https://www.fao.org/family-farming/detail/es/c/1732525/"
+      ],
+      [
+        "FAO, evapotranspiración del cultivo",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "Utah State University, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ]
+    ],
     "doc": "guias/frutales/lulo.md"
   },
   {
@@ -2008,58 +2109,89 @@ window.ECOGUIAS = [
     "name": "Papa",
     "scientific": "Solanum tuberosum",
     "cat": "Raíces y tubérculos",
-    "eta": "Pendiente de validación agronómica",
+    "eta": "Ciclo piloto de 4–6 meses desde siembra, según cultivar y altitud",
     "icon": "",
     "color": "orange",
-    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
-    "yield": "No determinado",
-    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "intro": "Guía agroecológica ampliada: Piso frío andino y cultivar adaptado. Suelo suelto y bien drenado; UMN reporta pH 6–6,5 como ideal y tolerancia a pH 5. Ajustar a suelo colombiano, presión de sarna y cultivar; no encalar por rutina.",
+    "yield": "Consultar módulo, supuestos y registros de rendimiento en documento técnico.",
+    "layout": "Módulo neto 100 m², surcos a 1 m, 0,30 m entre plantas (unos 330 sitios); profundidad de siembra piloto 8–10 cm según textura. Reservar pasillos, drenaje y material para aporque; semilla certificada o autorizada y sana. No usar papa de cocina con historial desconocido.",
     "phases": [
       [
-        "Por validar",
+        "Antes de siembra",
         "Preparación del suelo",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Análisis, descompactar sin destruir estructura, drenaje y trazado."
       ],
       [
-        "Por validar",
+        "Día 0",
         "Siembra de tubérculos",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Tubérculo semilla sano, separar lotes, cubrir y registrar."
       ],
       [
-        "Por validar",
+        "Semanas 2–4, ensayo",
         "Emergencia",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Contar brotes y reponer solo si conviene al calendario."
       ],
       [
-        "Por validar",
+        "Semanas 4–8, ensayo",
         "Desarrollo vegetativo",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Aporcar antes de exponer tubérculos, vigilar tizón y malezas."
       ],
       [
-        "Por validar",
-        "Tuberización (follaje)",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Según cultivar",
+        "Tuberización",
+        "Mantener humedad uniforme, revisar K y N sin estimular follaje excesivo."
       ],
       [
-        "Por validar",
+        "Meses 4–6, supuesto",
         "Cosecha",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Evaluar madurez, piel firme, levantar sin golpes; clasificar y almacenar oscuro."
       ]
     ],
     "inputs": [
-      "Pendiente de especificación técnica"
+      "Módulo neto 100 m², surcos a 1 m, 0,30 m entre plantas (unos 330 sitios); profundidad de siembra piloto 8–10 cm según textura. Reservar pasillos, drenaje y material para aporque; semilla certificada o autorizada y sana. No usar papa de cocina con historial desconocido.",
+      "Material de propagación sano, análisis de suelo y agua, compost maduro analizado, herramientas y registros."
     ],
     "routine": [
-      "Pendiente de calendario de manejo"
+      "Verificar humedad al menos diariamente durante tuberización; evitar déficit y exceso. Ejemplo de demanda neta 4 mm/día × 100 m² = 400 L; a 80 % de eficiencia supuesta = 500 L brutos. Ajustar por lluvia, suelo y etapa; reducir riego al acercarse madurez según suelo y cultivar.",
+      "Antes de siembra: evaluar N, P, K, Mg y materia orgánica; compost maduro incorporado sin contacto concentrado con semilla. Vegetativo temprano: N disponible y P según análisis. Inicio y llenado de tubérculos: K y agua estables; evitar N tardío excesivo. No adoptar dosis minerales del manual convencional; calcular aporte orgánico disponible y límite por P. La papa extrae nutrientes y necesita reposición específica."
     ],
-    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "risk": "Tizón tardío, polilla guatemalteca, nematodos y enfermedades de semilla: material sano, rotación con no hospedantes durante varios ciclos según diagnóstico, retirar plantas voluntarias, aporque y vigilancia frecuente en tiempo húmedo. No confiar en preparados caseros contra tizón. Tubérculos verdes o muy brotados no destinados a consumo ni alimento animal sin evaluación por glicoalcaloides. Almacenar oscuro, ventilado y separado de semilla.",
     "connections": [
       [
         "compost",
-        "Evaluar compost maduro analizado según necesidades del suelo."
+        "Rotar con maíz o abonos verdes no hospedantes; nunca asumir que tomate o lulo son rotaciones válidas. Compost maduro analizado, cobertura sana y agua apta. No incorporar follaje enfermo al circuito de abonos sin tratamiento validado."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado y analizado según necesidad."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "AGROSAVIA, manual de papa para productores",
+        "https://www.bibliotecadigitaldebogota.gov.co/resources/3719453/"
+      ],
+      [
+        "AGROSAVIA, gestión del riesgo agroclimático",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/400"
+      ],
+      [
+        "UMN, cultivo de papa",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes"
+      ],
+      [
+        "FAO, evapotranspiración del cultivo",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "Utah State University, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ]
+    ],
     "doc": "guias/raices/papa.md"
   },
   {
@@ -2067,58 +2199,85 @@ window.ECOGUIAS = [
     "name": "Batata",
     "scientific": "Ipomoea batatas",
     "cat": "Raíces y tubérculos",
-    "eta": "Pendiente de validación agronómica",
+    "eta": "Ciclo piloto 3–5 meses desde plantación, confirmar madurez por cultivar",
     "icon": "",
     "color": "orange",
-    "intro": "Ficha visual preliminar. La guía técnica detallada está pendiente de elaboración y revisión.",
-    "yield": "No determinado",
-    "layout": "Pendiente de dimensionamiento según suelo, clima y variedad.",
+    "intro": "Guía agroecológica ampliada: Clima cálido, suelo suelto, profundo y drenado; seleccionar cultivar y evitar anegamiento. La recomendación AGROSAVIA-AURORA fue desarrollada en Caribe colombiano, por lo que debe ensayarse antes de extrapolar al Valle.",
+    "yield": "Consultar módulo, supuestos y registros de rendimiento en documento técnico.",
+    "layout": "Módulo 100 m², 1 m entre surcos y 0,30 m entre esquejes: aproximadamente 330 plantas, más pasillos. AGROSAVIA reporta 33.000 plantas/ha para Aurora en Caribe. Preparar caballones cuando lo exija drenaje; controlar escorrentía y erosión.",
     "phases": [
       [
-        "Por validar",
+        "Antes de plantar",
         "Preparación del suelo",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Muestrear, preparar caballones y drenaje, aplicar enmienda analizada si procede."
       ],
       [
-        "Por validar",
+        "Día 0",
         "Siembra de esquejes",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Material sano; enterrar varios nudos dejando follaje expuesto, regar."
       ],
       [
-        "Por validar",
+        "Semanas 1–3, ensayo",
         "Cobertura inicial",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Revisar enraizamiento y faltantes; retirar arvenses manualmente."
       ],
       [
-        "Por validar",
+        "Semanas 3–7, ensayo",
         "Desarrollo de guías",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Controlar competencia y mantener cobertura, no dañar raíces."
       ],
       [
-        "Por validar",
+        "Desde semanas 6–7, ensayo",
         "Engrosamiento de raíces",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Evitar exceso de N; mantener humedad uniforme y evaluar raíces de muestra."
       ],
       [
-        "Por validar",
+        "Meses 3–5, supuesto",
         "Cosecha",
-        "Representación educativa; no es una instrucción agronómica validada."
+        "Confirmar tamaño y calidad; levantar raíces sin heridas y acondicionar."
       ]
     ],
     "inputs": [
-      "Pendiente de especificación técnica"
+      "Módulo 100 m², 1 m entre surcos y 0,30 m entre esquejes: aproximadamente 330 plantas, más pasillos. AGROSAVIA reporta 33.000 plantas/ha para Aurora en Caribe. Preparar caballones cuando lo exija drenaje; controlar escorrentía y erosión.",
+      "Material de propagación sano, análisis de suelo y agua, compost maduro analizado, herramientas y registros."
     ],
     "routine": [
-      "Pendiente de calendario de manejo"
+      "Control diario al establecer, luego ajustar según humedad a profundidad de raíces. Ejemplo supuesto: déficit 3 mm/día × 100 m² = 300 L netos; a 90 % = 333 L brutos. Evitar encharcamiento y estrés prolongado en llenado; ajustar antes de cosechar.",
+      "Antes de plantar evaluar P, K, pH y materia orgánica. Enraizamiento: P disponible según diagnóstico; cobertura: N moderado; engrosamiento: K y humedad, evitar exceso de N que favorezca guías a costa de raíces. Calcular abonos maduros según N disponible y P y K; no usar estiércol fresco en caballones."
     ],
-    "risk": "No usar esta ficha visual como prescripción de cultivo o fertilización.",
+    "risk": "Picudos, pudriciones y virus: esquejes sanos, rotación con no hospedantes, cubrir grietas del suelo, retirar residuos infestados y no trasladar esquejes enfermos; diagnosticar antes de elegir control biológico. Curado y almacenamiento según protocolo varietal, separar raíces cortadas o podridas.",
     "connections": [
       [
         "compost",
-        "Evaluar compost maduro analizado según necesidades del suelo."
+        "Rotar con gramíneas y leguminosas no hospedantes. Guías sanas y descartes aptos podrían evaluarse como ingredientes animales previa formulación y control; no sustituir dieta completa. Compost y cobertura desde central de fertilidad."
+      ],
+      [
+        "lombricultura",
+        "Humus estabilizado y analizado según necesidad."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "AGROSAVIA, densidad Aurora",
+        "https://www.agrosavia.co/productos-y-servicios/oferta-tecnol%C3%B3gica/l%C3%ADnea-agr%C3%ADcola/ra%C3%ADces-y-tub%C3%A9rculos/recomendaciones-protocolos-y-metodolog%C3%ADas/401-recomendaci%C3%B3n-de-densidad-de-siembra-para-la-variedad-batata-agrosavia-aurora"
+      ],
+      [
+        "AGROSAVIA, época de siembra Aurora",
+        "https://www.agrosavia.co/productos-y-servicios/oferta-tecnol%C3%B3gica/l%C3%ADnea-agr%C3%ADcola/ra%C3%ADces-y-tub%C3%A9rculos/recomendaciones-protocolos-y-metodolog%C3%ADas/411-recomendaci%C3%B3n-para-%C3%A9pocas-de-siembra-de-la-variedad-de-batata-agrosavia-aurora"
+      ],
+      [
+        "FAO, evapotranspiración del cultivo",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "Utah State University, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ]
+    ],
     "doc": "guias/raices/batata.md"
   },
   {
