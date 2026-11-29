@@ -37,3 +37,12 @@ Registrar oxígeno al amanecer y tarde, temperatura, pH, amonio total y nitrito,
 - [Revisión de azolla en alimentación animal](https://pmc.ncbi.nlm.nih.gov/articles/PMC12719747/)
 - [Ensayo piloto de lenteja de agua y tratamiento de porcinaza](https://www.mdpi.com/2223-7747/14/17/2680)
 - [Feedipedia, Azolla](https://www.feedipedia.org/node/565)
+
+## Subdivisión funcional de estanques (diseño piloto)
+Cada especie dispone de 250 m² de espejo de agua, distribuidos preliminarmente en recepción 20, prelevante 30, levante 50, engorde A 80 y engorde B 70 m². Son superficies de reserva conceptual, no densidades aprobadas; los sectores de engorde pueden operar con lotes alternos. La incubación se proyecta fuera de los estanques de engorde, con equipo especializado, agua y bioseguridad independientes. Iniciar con alevines de proveedor autorizado y trazable. No trasladar por edad fija: decidir por peso, salud, biomasa y capacidad del sector receptor. Los 500 m² de espejo de agua a profundidad media hipotética de 1,2 m son 600 m³. No aplicar la densidad extensiva del estanque completo a un sector pequeño: a 1 pez/m², 150 m² de engorde representan 150 peces simultáneos por especie como escenario matemático, no 250. La densidad de alevinaje requiere diseño específico. No contar el mismo pez varias veces al calcular producción. La forma circular es opcional; garantizar acceso, drenaje, control de escapes, entradas independientes, aireación de respaldo y aislamiento hidráulico. Levantar topografía, permeabilidad, balance hídrico, cotas y estabilidad de taludes con profesional antes de excavar.
+
+## Fuentes de diseño consultadas
+- [FAO – planificación de construcción](https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6708e/x6708e12.htm)
+- [FAO – distribución de estanques](https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6708e/x6708e01.htm)
+- [FAO – tilapia del Nilo](https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm)
+- [Universidad de Nariño – producción de alevinos de cachama blanca](https://revistas.udenar.edu.co/index.php/reipa/article/view/1599)

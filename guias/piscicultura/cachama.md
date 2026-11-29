@@ -35,3 +35,6 @@ Lámina generada en conversación, pendiente de transferencia al repositorio. Es
 
 ## Referencia técnica
 https://upra.gov.co/sites/default/files/publicaciones/documentos/20240320_Zonif_Cachama.pdf
+
+## Manejo por lotes y etapas
+Cachama blanca (Piaractus brachypomus): reproducción e incubación requieren instalaciones y personal especializados; comenzar con alevines trazables. Separar recepción, prelevante, levante y engorde y transferir por talla, salud y capacidad del receptor. No copiar la tabla nutricional de tilapia ni reproducir sin protocolo especializado. Mantener separación hidráulica inicial de especies. Consultar [Universidad de Nariño – producción de alevinos](https://revistas.udenar.edu.co/index.php/reipa/article/view/1599) y [diseño del núcleo](../../nucleo-piscicola.html).
