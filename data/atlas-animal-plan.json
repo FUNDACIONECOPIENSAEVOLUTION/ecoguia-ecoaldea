@@ -1,0 +1,402 @@
+[
+  {
+    "id": "pollo",
+    "label": "Recepción",
+    "file": "assets/atlas/animal-026/pollo/etapa-01.webp",
+    "kind": "stage",
+    "numero": 1,
+    "paquete": 10
+  },
+  {
+    "id": "pollo",
+    "label": "Inicio",
+    "file": "assets/atlas/animal-026/pollo/etapa-02.webp",
+    "kind": "stage",
+    "numero": 2,
+    "paquete": 10
+  },
+  {
+    "id": "pollo",
+    "label": "Crecimiento",
+    "file": "assets/atlas/animal-026/pollo/etapa-03.webp",
+    "kind": "stage",
+    "numero": 3,
+    "paquete": 10
+  },
+  {
+    "id": "pollo",
+    "label": "Desarrollo",
+    "file": "assets/atlas/animal-026/pollo/etapa-04.webp",
+    "kind": "stage",
+    "numero": 4,
+    "paquete": 10
+  },
+  {
+    "id": "pollo",
+    "label": "Finalización",
+    "file": "assets/atlas/animal-026/pollo/etapa-05.webp",
+    "kind": "stage",
+    "numero": 5,
+    "paquete": 10
+  },
+  {
+    "id": "pollo",
+    "label": "Salida",
+    "file": "assets/atlas/animal-026/pollo/etapa-06.webp",
+    "kind": "stage",
+    "numero": 6,
+    "paquete": 10
+  },
+  {
+    "id": "ponedoras",
+    "label": "Pollitas",
+    "file": "assets/atlas/animal-026/ponedoras/etapa-01.webp",
+    "kind": "stage",
+    "numero": 7,
+    "paquete": 10
+  },
+  {
+    "id": "ponedoras",
+    "label": "Levante",
+    "file": "assets/atlas/animal-026/ponedoras/etapa-02.webp",
+    "kind": "stage",
+    "numero": 8,
+    "paquete": 10
+  },
+  {
+    "id": "ponedoras",
+    "label": "Desarrollo",
+    "file": "assets/atlas/animal-026/ponedoras/etapa-03.webp",
+    "kind": "stage",
+    "numero": 9,
+    "paquete": 10
+  },
+  {
+    "id": "ponedoras",
+    "label": "Inicio de postura",
+    "file": "assets/atlas/animal-026/ponedoras/etapa-04.webp",
+    "kind": "stage",
+    "numero": 10,
+    "paquete": 10
+  },
+  {
+    "id": "ponedoras",
+    "label": "Producción",
+    "file": "assets/atlas/animal-026/ponedoras/etapa-05.webp",
+    "kind": "stage",
+    "numero": 11,
+    "paquete": 11
+  },
+  {
+    "id": "ponedoras",
+    "label": "Recolección",
+    "file": "assets/atlas/animal-026/ponedoras/etapa-06.webp",
+    "kind": "stage",
+    "numero": 12,
+    "paquete": 11
+  },
+  {
+    "id": "cerdos",
+    "label": "Construcción y alistamiento",
+    "file": "assets/atlas/animal-026/cerdos/etapa-01.webp",
+    "kind": "stage",
+    "numero": 13,
+    "paquete": 11
+  },
+  {
+    "id": "cerdos",
+    "label": "Recepción de lechones",
+    "file": "assets/atlas/animal-026/cerdos/etapa-02.webp",
+    "kind": "stage",
+    "numero": 14,
+    "paquete": 11
+  },
+  {
+    "id": "cerdos",
+    "label": "Prelevante",
+    "file": "assets/atlas/animal-026/cerdos/etapa-03.webp",
+    "kind": "stage",
+    "numero": 15,
+    "paquete": 11
+  },
+  {
+    "id": "cerdos",
+    "label": "Levante",
+    "file": "assets/atlas/animal-026/cerdos/etapa-04.webp",
+    "kind": "stage",
+    "numero": 16,
+    "paquete": 11
+  },
+  {
+    "id": "cerdos",
+    "label": "Engorde",
+    "file": "assets/atlas/animal-026/cerdos/etapa-05.webp",
+    "kind": "stage",
+    "numero": 17,
+    "paquete": 11
+  },
+  {
+    "id": "cerdos",
+    "label": "Comercialización y limpieza",
+    "file": "assets/atlas/animal-026/cerdos/etapa-06.webp",
+    "kind": "stage",
+    "numero": 18,
+    "paquete": 11
+  },
+  {
+    "id": "bovinos-leche",
+    "label": "Lámina general",
+    "file": "assets/atlas/animal-026/bovinos-leche/lamina.webp",
+    "kind": "poster",
+    "numero": 19,
+    "paquete": 11
+  },
+  {
+    "id": "bovinos-leche",
+    "label": "Ternera recién nacida",
+    "file": "assets/atlas/animal-026/bovinos-leche/etapa-01.webp",
+    "kind": "stage",
+    "numero": 20,
+    "paquete": 11
+  },
+  {
+    "id": "bovinos-leche",
+    "label": "Crianza",
+    "file": "assets/atlas/animal-026/bovinos-leche/etapa-02.webp",
+    "kind": "stage",
+    "numero": 21,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-leche",
+    "label": "Novilla de levante",
+    "file": "assets/atlas/animal-026/bovinos-leche/etapa-03.webp",
+    "kind": "stage",
+    "numero": 22,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-leche",
+    "label": "Gestación y preparto",
+    "file": "assets/atlas/animal-026/bovinos-leche/etapa-04.webp",
+    "kind": "stage",
+    "numero": 23,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-leche",
+    "label": "Vaca en lactancia",
+    "file": "assets/atlas/animal-026/bovinos-leche/etapa-05.webp",
+    "kind": "stage",
+    "numero": 24,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-leche",
+    "label": "Vaca seca",
+    "file": "assets/atlas/animal-026/bovinos-leche/etapa-06.webp",
+    "kind": "stage",
+    "numero": 25,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-carne",
+    "label": "Lámina general",
+    "file": "assets/atlas/animal-026/bovinos-carne/lamina.webp",
+    "kind": "poster",
+    "numero": 26,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-carne",
+    "label": "Ternero",
+    "file": "assets/atlas/animal-026/bovinos-carne/etapa-01.webp",
+    "kind": "stage",
+    "numero": 27,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-carne",
+    "label": "Cría al pie de la madre",
+    "file": "assets/atlas/animal-026/bovinos-carne/etapa-02.webp",
+    "kind": "stage",
+    "numero": 28,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-carne",
+    "label": "Destete",
+    "file": "assets/atlas/animal-026/bovinos-carne/etapa-03.webp",
+    "kind": "stage",
+    "numero": 29,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-carne",
+    "label": "Levante",
+    "file": "assets/atlas/animal-026/bovinos-carne/etapa-04.webp",
+    "kind": "stage",
+    "numero": 30,
+    "paquete": 12
+  },
+  {
+    "id": "bovinos-carne",
+    "label": "Ceba",
+    "file": "assets/atlas/animal-026/bovinos-carne/etapa-05.webp",
+    "kind": "stage",
+    "numero": 31,
+    "paquete": 13
+  },
+  {
+    "id": "bovinos-carne",
+    "label": "Salida comercial",
+    "file": "assets/atlas/animal-026/bovinos-carne/etapa-06.webp",
+    "kind": "stage",
+    "numero": 32,
+    "paquete": 13
+  },
+  {
+    "id": "toro-reproductor",
+    "label": "Lámina general",
+    "file": "assets/atlas/animal-026/toro-reproductor/lamina.webp",
+    "kind": "poster",
+    "numero": 33,
+    "paquete": 13
+  },
+  {
+    "id": "toro-reproductor",
+    "label": "Selección genética",
+    "file": "assets/atlas/animal-026/toro-reproductor/etapa-01.webp",
+    "kind": "stage",
+    "numero": 34,
+    "paquete": 13
+  },
+  {
+    "id": "toro-reproductor",
+    "label": "Adaptación",
+    "file": "assets/atlas/animal-026/toro-reproductor/etapa-02.webp",
+    "kind": "stage",
+    "numero": 35,
+    "paquete": 13
+  },
+  {
+    "id": "toro-reproductor",
+    "label": "Evaluación reproductiva",
+    "file": "assets/atlas/animal-026/toro-reproductor/etapa-03.webp",
+    "kind": "stage",
+    "numero": 36,
+    "paquete": 13
+  },
+  {
+    "id": "toro-reproductor",
+    "label": "Servicio reproductivo",
+    "file": "assets/atlas/animal-026/toro-reproductor/etapa-04.webp",
+    "kind": "stage",
+    "numero": 37,
+    "paquete": 13
+  },
+  {
+    "id": "toro-reproductor",
+    "label": "Seguimiento",
+    "file": "assets/atlas/animal-026/toro-reproductor/etapa-05.webp",
+    "kind": "stage",
+    "numero": 38,
+    "paquete": 13
+  },
+  {
+    "id": "toro-reproductor",
+    "label": "Evaluación anual",
+    "file": "assets/atlas/animal-026/toro-reproductor/etapa-06.webp",
+    "kind": "stage",
+    "numero": 39,
+    "paquete": 13
+  },
+  {
+    "id": "integracion",
+    "label": "Aves junto a estanque cálido con recolección separada",
+    "file": "assets/atlas/animal-026/integracion/aves-peces.webp",
+    "kind": "integration",
+    "numero": 40,
+    "paquete": 13
+  },
+  {
+    "id": "integracion",
+    "label": "Porqueriza y estanque con circuitos independientes",
+    "file": "assets/atlas/animal-026/integracion/cerdos-peces.webp",
+    "kind": "integration",
+    "numero": 41,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Bovinos, compost y forrajes",
+    "file": "assets/atlas/animal-026/integracion/bovinos-suelo.webp",
+    "kind": "integration",
+    "numero": 42,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Plano de colores de unidades y flujos",
+    "file": "assets/atlas/animal-026/integracion/plano-integrado.webp",
+    "kind": "integration",
+    "numero": 43,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Captación, reserva y agua limpia",
+    "file": "assets/atlas/animal-026/integracion/agua-limpia.webp",
+    "kind": "integration",
+    "numero": 44,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Filtración y riego condicionado",
+    "file": "assets/atlas/animal-026/integracion/agua-peces.webp",
+    "kind": "integration",
+    "numero": 45,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Central de compostaje y control",
+    "file": "assets/atlas/animal-026/integracion/fertilidad.webp",
+    "kind": "integration",
+    "numero": 46,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Azolla y lenteja en agua apta independiente",
+    "file": "assets/atlas/animal-026/integracion/azolla-lemna.webp",
+    "kind": "integration",
+    "numero": 47,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Larvas sobre sustrato apto y procesamiento",
+    "file": "assets/atlas/animal-026/integracion/larvas.webp",
+    "kind": "integration",
+    "numero": 48,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Formulación de dietas y almacenamiento",
+    "file": "assets/atlas/animal-026/integracion/alimento.webp",
+    "kind": "integration",
+    "numero": 49,
+    "paquete": 14
+  },
+  {
+    "id": "integracion",
+    "label": "Vista hiperrealista del ecosistema completo",
+    "file": "assets/atlas/animal-026/integracion/ecosistema.webp",
+    "kind": "integration",
+    "numero": 50,
+    "paquete": 14
+  }
+]

@@ -94,24 +94,34 @@ window.ECOGUIAS = [
     "intro": "Cría de aves adaptadas al sistema agroecológico con refugio seco, ventilado, agua permanente, alimento completo y acceso a patio seguro.",
     "phases": [
       [
-        "Semanas 0–6",
-        "Cría",
-        "Calor, agua y alimento iniciador; registro de bajas"
+        "Día 1",
+        "Pollitas",
+        "Recepción, pesaje y crianza."
+      ],
+      [
+        "Semanas 1–6",
+        "Levante",
+        "Controlar peso, uniformidad y temperatura."
       ],
       [
         "Semanas 7–17",
-        "Levante",
-        "Control de peso, perchas, espacio y transición nutricional"
+        "Desarrollo",
+        "Transición nutricional, espacio y perchas."
       ],
       [
-        "Semanas 18–24",
+        "Semanas 18–24 orientativas",
         "Inicio de postura",
-        "Ajustar alimento y calcio de acuerdo con la línea"
+        "Revisar peso, madurez y dieta según línea."
       ],
       [
-        "Adulta",
-        "Producción variable",
-        "Registrar huevos, consumo y salud diariamente"
+        "Según curva genética",
+        "Producción",
+        "Registrar huevos, peso, agua y calcio."
+      ],
+      [
+        "Según ciclo",
+        "Recolección",
+        "Clasificar huevos y evaluar bienestar y continuidad."
       ]
     ],
     "inputs": [
@@ -772,32 +782,32 @@ window.ECOGUIAS = [
       [
         "Día 1",
         "Recepción",
-        "Pesar muestra y comprobar agua"
+        "Pesar pollitos, comprobar agua y temperatura según línea."
       ],
       [
         "Día 7",
         "Inicio",
-        "Verificar uniformidad"
+        "Pesar y comparar con curva genética."
       ],
       [
         "Día 14",
         "Crecimiento",
-        "Revisar cama y consumo"
+        "Revisar consumo, agua, plumaje y ventilación."
       ],
       [
         "Día 21",
         "Desarrollo",
-        "Pesar y ajustar equipos"
+        "Pesar y ajustar equipos y espacio."
       ],
       [
         "Día 28",
-        "Engorde",
-        "Controlar carga térmica"
+        "Finalización",
+        "Controlar calor, bienestar y consumo."
       ],
       [
-        "Días 35–42",
-        "Salida comercial",
-        "Decidir por peso, bienestar y mercado"
+        "Días 35–42 comercial, campero variable",
+        "Salida",
+        "Decidir por peso, genética, bienestar y mercado."
       ]
     ],
     "inputs": [
@@ -2643,7 +2653,7 @@ window.ECOGUIAS = [
     "eta": "Compra de lechones destetados; ciclo según peso y ganancia",
     "icon": "🐖",
     "color": "green",
-    "status": "Nueva ficha de prefactibilidad · atlas pendiente",
+    "status": "Ficha de prefactibilidad · vista general cargada; etapas pendientes",
     "intro": "Módulo porcino de pequeña escala con alimento completo por fase, agua apta permanente, bienestar y recuperación separada de porcinaza.",
     "yield": "Ejemplo de presupuesto: 10 cerdos con 2 kg/día de alimento cada uno durante 30 días consumen 600 kg; no es una ración universal.",
     "layout": "Ensayo conceptual: 10 animales en dos grupos de cinco; dos corrales de 3 × 3 m, pasillo de servicio de 1,5 m, alojamiento de aislamiento independiente, drenajes separados y área de tratamiento. No es un plano definitivo ni mínimo normativo.",
@@ -2729,6 +2739,265 @@ window.ECOGUIAS = [
         "https://extension.umn.edu/agriculture/animals-and-livestock/swine/formulating-farm-specific-swine-diets"
       ]
     ],
-    "doc": "guias/ganaderia/cerdos.md"
+    "doc": "guias/ganaderia/cerdos.md",
+    "image": "assets/atlas/cerdos/vista.webp"
+  },
+  {
+    "id": "bovinos-leche",
+    "name": "Bovinos de leche",
+    "scientific": "Bos taurus / Bos indicus y cruces",
+    "cat": "Ganadería",
+    "eta": "Según genética, peso y finalidad productiva",
+    "icon": "🐄",
+    "color": "green",
+    "intro": "Holstein, Jersey y cruces adaptados al clima; seleccionar por resultados locales y tolerancia al calor. Solo las hembras lactantes producen leche. Ordeño higiénico, control de mastitis y enfriamiento; respetar retiros de medicamentos.",
+    "status": "Esqueleto técnico · investigación y atlas pendientes",
+    "layout": "Establo ventilado, corral de terneros, paridera, ordeño separado de estiércol, sombra, agua, cercas y potreros.",
+    "phases": [
+      [
+        "Nacimiento",
+        "Ternera recién nacida",
+        "Registrar peso y calostrado"
+      ],
+      [
+        "Hasta destete",
+        "Crianza",
+        "Medir crecimiento y salud"
+      ],
+      [
+        "Hasta aptitud reproductiva",
+        "Novilla de levante",
+        "Comparar peso con curva de raza"
+      ],
+      [
+        "Antes del parto",
+        "Gestación y preparto",
+        "Preparar paridera y dieta de transición"
+      ],
+      [
+        "Tras el parto",
+        "Vaca en lactancia",
+        "Registrar litros, ubre y calidad de leche"
+      ],
+      [
+        "Antes del próximo parto",
+        "Vaca seca",
+        "Ajustar dieta y condición corporal"
+      ]
+    ],
+    "inputs": [
+      "Establo ventilado, corral de terneros, paridera, ordeño separado de estiércol, sombra, agua, cercas y potreros.",
+      "Agua apta, forraje analizado, dieta formulada y asistencia veterinaria."
+    ],
+    "routine": [
+      "Registrar peso, consumo, agua, condición corporal y salud; observar mañana y tarde."
+    ],
+    "risk": "Verificar capacidad forrajera, bioseguridad, bienestar, seguridad y permisos antes de instalar.",
+    "yield": "Pendiente curva cuantitativa por genética y condiciones del predio.",
+    "connections": [
+      [
+        "forrajes",
+        "Dimensionar materia seca disponible."
+      ],
+      [
+        "compost",
+        "Tratar estiércol, separar líquidos; no descargar a peces."
+      ]
+    ],
+    "sources": [
+      [
+        "ICA: bienestar e inocuidad",
+        "https://www.ica.gov.co/areas/pecuaria/servicios/inocuidad-en-las-cadenas-agroalimentarias"
+      ],
+      [
+        "FAO: lechería a pequeña escala",
+        "https://www.fao.org/4/t1265e/t1265e.htm"
+      ],
+      [
+        "FAO: nutrición bovina",
+        "https://www.fao.org/4/t1265e/t1275e01.htm"
+      ],
+      [
+        "FAO: alojamiento",
+        "https://www.fao.org/4/t1265e/t1270e04.htm"
+      ],
+      [
+        "FAO: reproducción",
+        "https://www.fao.org/4/t1265e/t1280e01.htm"
+      ]
+    ],
+    "doc": "guias/ganaderia/bovinos-leche.md"
+  },
+  {
+    "id": "bovinos-carne",
+    "name": "Bovinos de carne",
+    "scientific": "Bos taurus / Bos indicus y cruces",
+    "cat": "Ganadería",
+    "eta": "Según genética, peso y finalidad productiva",
+    "icon": "🐄",
+    "color": "green",
+    "intro": "Brahman, otros cebúes y cruces adaptados son opciones según predio. Diferenciar peso vivo de canal. Ejemplo matemático: pasar de 200 a 350 kg a ganancia observada de 0,5 kg/día tomaría 300 días, no una predicción.",
+    "status": "Esqueleto técnico · investigación y atlas pendientes",
+    "layout": "Potreros, sombra, agua, manga, aislamiento y almacenamiento de forraje; separar caminos residenciales.",
+    "phases": [
+      [
+        "Nacimiento",
+        "Ternero",
+        "Registrar peso, calostrado y salud"
+      ],
+      [
+        "Hasta destete",
+        "Cría al pie de la madre",
+        "Medir crecimiento"
+      ],
+      [
+        "Según desarrollo",
+        "Destete",
+        "Preparar transición y pesar"
+      ],
+      [
+        "Según ganancia",
+        "Levante",
+        "Ajustar dieta y carga de pastoreo"
+      ],
+      [
+        "Hasta peso objetivo",
+        "Ceba",
+        "Medir ganancia y bienestar"
+      ],
+      [
+        "Mercado definido",
+        "Salida comercial",
+        "Verificar transporte y movilización autorizada"
+      ]
+    ],
+    "inputs": [
+      "Potreros, sombra, agua, manga, aislamiento y almacenamiento de forraje; separar caminos residenciales.",
+      "Agua apta, forraje analizado, dieta formulada y asistencia veterinaria."
+    ],
+    "routine": [
+      "Registrar peso, consumo, agua, condición corporal y salud; observar mañana y tarde."
+    ],
+    "risk": "Verificar capacidad forrajera, bioseguridad, bienestar, seguridad y permisos antes de instalar.",
+    "yield": "Pendiente curva cuantitativa por genética y condiciones del predio.",
+    "connections": [
+      [
+        "forrajes",
+        "Dimensionar materia seca disponible."
+      ],
+      [
+        "compost",
+        "Tratar estiércol, separar líquidos; no descargar a peces."
+      ]
+    ],
+    "sources": [
+      [
+        "ICA: bienestar e inocuidad",
+        "https://www.ica.gov.co/areas/pecuaria/servicios/inocuidad-en-las-cadenas-agroalimentarias"
+      ],
+      [
+        "FAO: lechería a pequeña escala",
+        "https://www.fao.org/4/t1265e/t1265e.htm"
+      ],
+      [
+        "FAO: nutrición bovina",
+        "https://www.fao.org/4/t1265e/t1275e01.htm"
+      ],
+      [
+        "FAO: alojamiento",
+        "https://www.fao.org/4/t1265e/t1270e04.htm"
+      ],
+      [
+        "FAO: reproducción",
+        "https://www.fao.org/4/t1265e/t1280e01.htm"
+      ]
+    ],
+    "doc": "guias/ganaderia/bovinos-carne.md"
+  },
+  {
+    "id": "toro-reproductor",
+    "name": "Toro reproductor y reproducción bovina",
+    "scientific": "Bos taurus / Bos indicus y cruces",
+    "cat": "Ganadería",
+    "eta": "Según genética, peso y finalidad productiva",
+    "icon": "🐄",
+    "color": "green",
+    "intro": "El toro puede aportar genética y reproducción, no leche. En una ecoaldea pequeña comparar inseminación artificial y servicio externo antes de mantener un macho adulto. No se justifica mantenerlo solo para estiércol o tracción. Evitar acceso comunitario y consanguinidad.",
+    "status": "Esqueleto técnico · investigación y atlas pendientes",
+    "layout": "Si se justifica un toro residente, recinto exclusivo, cercas, portones y manga diseñados por profesional, manejo protegido, agua y sombra.",
+    "phases": [
+      [
+        "Antes de adquirir",
+        "Selección genética",
+        "Definir objetivos y parentesco"
+      ],
+      [
+        "Ingreso",
+        "Adaptación",
+        "Revisar origen y bioseguridad"
+      ],
+      [
+        "Antes del servicio",
+        "Evaluación reproductiva",
+        "Examen veterinario de aptitud"
+      ],
+      [
+        "Periodo planificado",
+        "Servicio reproductivo",
+        "Manejo exclusivo por personal entrenado"
+      ],
+      [
+        "Después del servicio",
+        "Seguimiento",
+        "Diagnóstico de gestación y registros"
+      ],
+      [
+        "Anual",
+        "Evaluación anual",
+        "Comparar costos, seguridad y alternativas"
+      ]
+    ],
+    "inputs": [
+      "Si se justifica un toro residente, recinto exclusivo, cercas, portones y manga diseñados por profesional, manejo protegido, agua y sombra.",
+      "Agua apta, forraje analizado, dieta formulada y asistencia veterinaria."
+    ],
+    "routine": [
+      "Registrar peso, consumo, agua, condición corporal y salud; observar mañana y tarde."
+    ],
+    "risk": "Verificar capacidad forrajera, bioseguridad, bienestar, seguridad y permisos antes de instalar.",
+    "yield": "Pendiente curva cuantitativa por genética y condiciones del predio.",
+    "connections": [
+      [
+        "forrajes",
+        "Dimensionar materia seca disponible."
+      ],
+      [
+        "compost",
+        "Tratar estiércol, separar líquidos; no descargar a peces."
+      ]
+    ],
+    "sources": [
+      [
+        "ICA: bienestar e inocuidad",
+        "https://www.ica.gov.co/areas/pecuaria/servicios/inocuidad-en-las-cadenas-agroalimentarias"
+      ],
+      [
+        "FAO: lechería a pequeña escala",
+        "https://www.fao.org/4/t1265e/t1265e.htm"
+      ],
+      [
+        "FAO: nutrición bovina",
+        "https://www.fao.org/4/t1265e/t1275e01.htm"
+      ],
+      [
+        "FAO: alojamiento",
+        "https://www.fao.org/4/t1265e/t1270e04.htm"
+      ],
+      [
+        "FAO: reproducción",
+        "https://www.fao.org/4/t1265e/t1280e01.htm"
+      ]
+    ],
+    "doc": "guias/ganaderia/toro-reproductor.md"
   }
 ];
