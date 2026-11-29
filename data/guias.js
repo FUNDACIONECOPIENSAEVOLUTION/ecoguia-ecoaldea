@@ -2653,7 +2653,7 @@ window.ECOGUIAS = [
     "eta": "Compra de lechones destetados; ciclo según peso y ganancia",
     "icon": "🐖",
     "color": "green",
-    "status": "Ficha de prefactibilidad · vista general cargada; etapas pendientes",
+    "status": "Ficha de prefactibilidad · atlas disponible; validación técnica pendiente",
     "intro": "Módulo porcino de pequeña escala con alimento completo por fase, agua apta permanente, bienestar y recuperación separada de porcinaza.",
     "yield": "Ejemplo de presupuesto: 10 cerdos con 2 kg/día de alimento cada uno durante 30 días consumen 600 kg; no es una ración universal.",
     "layout": "Ensayo conceptual: 10 animales en dos grupos de cinco; dos corrales de 3 × 3 m, pasillo de servicio de 1,5 m, alojamiento de aislamiento independiente, drenajes separados y área de tratamiento. No es un plano definitivo ni mínimo normativo.",
@@ -2751,7 +2751,7 @@ window.ECOGUIAS = [
     "icon": "🐄",
     "color": "green",
     "intro": "Holstein, Jersey y cruces adaptados al clima; seleccionar por resultados locales y tolerancia al calor. Solo las hembras lactantes producen leche. Ordeño higiénico, control de mastitis y enfriamiento; respetar retiros de medicamentos.",
-    "status": "Esqueleto técnico · investigación y atlas pendientes",
+    "status": "Esqueleto técnico · atlas disponible; curvas y dimensionamiento pendientes",
     "layout": "Establo ventilado, corral de terneros, paridera, ordeño separado de estiércol, sombra, agua, cercas y potreros.",
     "phases": [
       [
@@ -2837,7 +2837,7 @@ window.ECOGUIAS = [
     "icon": "🐄",
     "color": "green",
     "intro": "Brahman, otros cebúes y cruces adaptados son opciones según predio. Diferenciar peso vivo de canal. Ejemplo matemático: pasar de 200 a 350 kg a ganancia observada de 0,5 kg/día tomaría 300 días, no una predicción.",
-    "status": "Esqueleto técnico · investigación y atlas pendientes",
+    "status": "Esqueleto técnico · atlas disponible; curvas y dimensionamiento pendientes",
     "layout": "Potreros, sombra, agua, manga, aislamiento y almacenamiento de forraje; separar caminos residenciales.",
     "phases": [
       [
@@ -2923,7 +2923,7 @@ window.ECOGUIAS = [
     "icon": "🐄",
     "color": "green",
     "intro": "El toro puede aportar genética y reproducción, no leche. En una ecoaldea pequeña comparar inseminación artificial y servicio externo antes de mantener un macho adulto. No se justifica mantenerlo solo para estiércol o tracción. Evitar acceso comunitario y consanguinidad.",
-    "status": "Esqueleto técnico · investigación y atlas pendientes",
+    "status": "Esqueleto técnico · atlas disponible; curvas y dimensionamiento pendientes",
     "layout": "Si se justifica un toro residente, recinto exclusivo, cercas, portones y manga diseñados por profesional, manejo protegido, agua y sombra.",
     "phases": [
       [
