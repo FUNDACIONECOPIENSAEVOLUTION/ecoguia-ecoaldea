@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['guias/**','data/guias.js','atlas.js','manual.js','guia.html','biblioteca.html','styles.css','assets/atlas/**','scripts/generar-pdf.mjs','.github/workflows/ecoguia-pdf.yml']
+    paths: ['guias/**','data/**','*.js','*.html','*.css','assets/atlas/**','scripts/generar-pdf.mjs','.github/workflows/ecoguia-pdf.yml']
 permissions:
   contents: write
 concurrency:
@@ -12,6 +12,7 @@ concurrency:
 jobs:
   pdf:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,13 +21,28 @@ jobs:
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: node scripts/generar-pdf.mjs
+      - name: Optimizar y comprobar PDF
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ghostscript poppler-utils
+          mkdir -p optimized
+          for p in pdf/*.pdf; do
+            name=$(basename "$p")
+            gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=pdfwrite -dCompatibilityLevel=1.6 -dPDFSETTINGS=/ebook -dDetectDuplicateImages=true -sOutputFile="optimized/$name" "$p"
+            old=$(pdfinfo "$p" | awk '/^Pages:/ {print $2}')
+            new=$(pdfinfo "optimized/$name" | awk '/^Pages:/ {print $2}')
+            test -n "$old" && test "$old" = "$new"
+            if [ $(stat -c%s "optimized/$name") -ge $(stat -c%s "$p") ]; then cp "$p" "optimized/$name"; fi
+          done
+          du -sh optimized
       - uses: actions/upload-artifact@v4
         with:
           name: ECOGUIA-PDF
-          path: pdf/
-      - run: |
-          git config user.name "ECOGUIA PDF"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pdf/
-          git diff --cached --quiet || git commit -m "docs: regenerar manuales PDF ilustrados"
-          git push origin HEAD:main
+          path: optimized/
+      - name: Publicar descargas directas sin almacenar PDF en el historial
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view ecoguia-pdf >/dev/null 2>&1 || gh release create ecoguia-pdf --target "$GITHUB_SHA" --title "ECOGUIA - Manual y fichas PDF" --notes "Exportaciones ilustradas de prefactibilidad."
+          gh release upload ecoguia-pdf optimized/*.pdf --clobber
+          gh release edit ecoguia-pdf --notes "Exportación de la revisión $GITHUB_SHA. Contenido de prefactibilidad; verificar vigencia en la web."
