@@ -778,10 +778,158 @@ window.ECOATLAS={
         "label": "Ensilaje"
       }
     ]
+  },
+  "fresa": {
+    "name": "Fresa",
+    "poster": "assets/atlas/fresa/lamina.webp",
+    "stages": [
+      {
+        "label": "Preparación del suelo",
+        "src": "assets/atlas/fresa/etapa-01.webp"
+      },
+      {
+        "label": "Trasplante",
+        "src": "assets/atlas/fresa/etapa-02.webp"
+      },
+      {
+        "label": "Desarrollo vegetativo",
+        "src": "assets/atlas/fresa/etapa-03.webp"
+      },
+      {
+        "label": "Floración",
+        "src": "assets/atlas/fresa/etapa-04.webp"
+      },
+      {
+        "label": "Fructificación",
+        "src": "assets/atlas/fresa/etapa-05.webp"
+      },
+      {
+        "label": "Cosecha y selección",
+        "src": "assets/atlas/fresa/etapa-06.webp"
+      }
+    ]
+  },
+  "mora": {
+    "name": "Mora de Castilla",
+    "poster": "assets/atlas/mora/lamina.webp",
+    "stages": [
+      {
+        "label": "Preparación del terreno",
+        "src": "assets/atlas/mora/etapa-01.webp"
+      },
+      {
+        "label": "Trasplante",
+        "src": "assets/atlas/mora/etapa-02.webp"
+      },
+      {
+        "label": "Tutorado y crecimiento",
+        "src": "assets/atlas/mora/etapa-03.webp"
+      },
+      {
+        "label": "Floración",
+        "src": "assets/atlas/mora/etapa-04.webp"
+      },
+      {
+        "label": "Fruto en desarrollo",
+        "src": "assets/atlas/mora/etapa-05.webp"
+      },
+      {
+        "label": "Cosecha",
+        "src": "assets/atlas/mora/etapa-06.webp"
+      }
+    ]
+  },
+  "lulo": {
+    "name": "Lulo",
+    "poster": "assets/atlas/lulo/lamina.webp",
+    "stages": [
+      {
+        "label": "Semillero",
+        "src": "assets/atlas/lulo/etapa-01.webp"
+      },
+      {
+        "label": "Plántula",
+        "src": "assets/atlas/lulo/etapa-02.webp"
+      },
+      {
+        "label": "Trasplante",
+        "src": "assets/atlas/lulo/etapa-03.webp"
+      },
+      {
+        "label": "Floración",
+        "src": "assets/atlas/lulo/etapa-04.webp"
+      },
+      {
+        "label": "Fruto verde",
+        "src": "assets/atlas/lulo/etapa-05.webp"
+      },
+      {
+        "label": "Cosecha",
+        "src": "assets/atlas/lulo/etapa-06.webp"
+      }
+    ]
+  },
+  "papa": {
+    "name": "Papa",
+    "poster": "assets/atlas/papa/lamina.webp",
+    "stages": [
+      {
+        "label": "Preparación del suelo",
+        "src": "assets/atlas/papa/etapa-01.webp"
+      },
+      {
+        "label": "Siembra de tubérculos",
+        "src": "assets/atlas/papa/etapa-02.webp"
+      },
+      {
+        "label": "Emergencia",
+        "src": "assets/atlas/papa/etapa-03.webp"
+      },
+      {
+        "label": "Desarrollo vegetativo",
+        "src": "assets/atlas/papa/etapa-04.webp"
+      },
+      {
+        "label": "Tuberización (follaje)",
+        "src": "assets/atlas/papa/etapa-05.webp"
+      },
+      {
+        "label": "Cosecha",
+        "src": "assets/atlas/papa/etapa-06.webp"
+      }
+    ]
+  },
+  "batata": {
+    "name": "Batata",
+    "poster": "assets/atlas/batata/lamina.webp",
+    "stages": [
+      {
+        "label": "Preparación del suelo",
+        "src": "assets/atlas/batata/etapa-01.webp"
+      },
+      {
+        "label": "Siembra de esquejes",
+        "src": "assets/atlas/batata/etapa-02.webp"
+      },
+      {
+        "label": "Cobertura inicial",
+        "src": "assets/atlas/batata/etapa-03.webp"
+      },
+      {
+        "label": "Desarrollo de guías",
+        "src": "assets/atlas/batata/etapa-04.webp"
+      },
+      {
+        "label": "Engrosamiento de raíces",
+        "src": "assets/atlas/batata/etapa-05.webp"
+      },
+      {
+        "label": "Cosecha",
+        "src": "assets/atlas/batata/etapa-06.webp"
+      }
+    ]
   }
 };
 function mountAtlas(root){root.querySelectorAll("[data-atlas]").forEach(el=>{const g=window.ECOATLAS[el.dataset.atlas];if(!g||el.dataset.mounted)return;el.dataset.mounted="1";const full=el.classList.contains("atlas-full");function photo(src,alt){const im=document.createElement("img");im.src=src;im.alt=alt;im.loading=full?"eager":"lazy";im.decoding="async";im.onerror=()=>{im.replaceWith(document.createTextNode("Imagen no disponible"));};return im;}function link(src,alt){const a=document.createElement("a");a.href=src;a.target="_blank";a.rel="noopener";a.append(photo(src,alt));return a;}if(!full){el.replaceChildren(photo(g.stages.at(-1)?.src||g.poster,g.name+" · representación IA"));return;}el.replaceChildren();const h=document.createElement("h2");h.textContent="Atlas visual · "+g.name;el.append(h);const p=document.createElement("p");p.textContent="Ilustraciones hiperrealistas generadas por IA. Las seis imágenes son recortes de la lámina, no fotografías independientes ni evidencia de campo. Los tiempos y recomendaciones de la guía técnica prevalecen. No usar frass ni lixiviados sin tratamiento y verificación sanitaria.";el.append(p);const poster=document.createElement("figure");poster.className="atlas-poster";poster.append(link(g.poster,"Lámina completa de "+g.name));const cap=document.createElement("figcaption");cap.textContent="Lámina general · pulsar para ampliar";poster.append(cap);el.append(poster);const grid=document.createElement("div");grid.className="atlas-stages";g.stages.forEach((s,i)=>{const fig=document.createElement("figure");fig.append(link(s.src,g.name+" · "+s.label));const c=document.createElement("figcaption");c.textContent=(i+1)+". "+s.label;fig.append(c);grid.append(fig);});el.append(grid);});}
 
 
-// Incorporar el lote 5 solo cuando las siete imágenes de cada ficha estén disponibles.
-(async()=>{const labels={"fresa":["Preparación del suelo","Trasplante","Desarrollo vegetativo","Floración","Fructificación","Cosecha y selección"],"mora":["Preparación del terreno","Trasplante","Tutorado y crecimiento","Floración","Fruto en desarrollo","Cosecha"],"lulo":["Semillero","Plántula","Trasplante","Floración","Fruto verde","Cosecha"],"papa":["Preparación del suelo","Siembra de tubérculos","Emergencia","Desarrollo vegetativo","Tuberización (follaje)","Cosecha"],"batata":["Preparación del suelo","Siembra de esquejes","Cobertura inicial","Desarrollo de guías","Engrosamiento de raíces","Cosecha"]};const exists=async p=>{try{const r=await fetch(p,{method:'HEAD',cache:'no-cache'});return r.ok&&(r.headers.get('content-type')||'').startsWith('image/');}catch{return false;}};await Promise.all((window.ECOGUIAS||[]).filter(g=>labels[g.id]&&!window.ECOATLAS[g.id]).map(async g=>{const base='assets/atlas/'+g.id+'/',poster=base+'lamina.webp',stages=labels[g.id].map((label,i)=>({label,src:base+'etapa-0'+(i+1)+'.webp'}));if(!(await Promise.all([poster,...stages.map(s=>s.src)].map(exists))).every(Boolean))return;window.ECOATLAS[g.id]={name:g.name,poster,stages};const lib=document.querySelector('.atlas-library');if(lib){const tile=document.createElement('article');tile.className='atlas-tile';const a=document.createElement('a');a.href='guia.html?id='+encodeURIComponent(g.id);const img=document.createElement('img');img.src=poster;img.alt='Ilustración IA de '+g.name;img.loading='lazy';const title=document.createElement('strong');title.textContent=g.name+' · Ficha preliminar';a.append(img,title);tile.append(a);lib.append(tile);}}));mountAtlas(document);const n=Object.keys(window.ECOATLAS).length;const p=document.querySelector('.catalog-version');if(p)p.textContent='CATÁLOGO 0.14 · 26 guías iniciales + 5 fichas visuales · '+(n+2)+' láminas · '+(n*6)+' etapas';})();
