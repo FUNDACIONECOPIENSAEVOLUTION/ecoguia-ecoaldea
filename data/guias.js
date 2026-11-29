@@ -1143,43 +1143,53 @@ window.ECOGUIAS = [
     "name": "Plátano",
     "scientific": "Musa AAB",
     "cat": "Frutales",
-    "eta": "10–18 meses orientativos",
+    "eta": "10–18 meses desde plantación para primer racimo, hipótesis",
     "icon": "",
     "color": "orange",
-    "intro": "Clima cálido a templado húmedo; verificar aptitud y viento.",
-    "yield": "Medir producción útil por lote; sin garantía.",
-    "layout": "Suelo profundo y drenado; ensayo 3 × 3 m, ajustar a cultivar, pendiente y sistema.",
+    "intro": "Musa AAB, cálido a templado húmedo según cultivar; requiere protección de viento, agua suficiente y suelo sin saturación. Seleccionar Hartón, Dominico-Hartón u otro material regional según piso térmico, calidad sanitaria y mercado. pH piloto 5,5–7 según análisis y tolerancia varietal.",
+    "yield": "20 sitios, material trazable, 60 m lateral si se usa, filtro, herramientas, coberturas y soportes según carga. Ejemplo de 12 kg útiles/racimo × 20 racimos cosechados = 240 kg hipotéticos; no es rendimiento garantizado ni cosecha simultánea. Registrar ciclos sucesivos sin duplicar costos.",
+    "layout": "Cuatro hileras de cinco sitios a 3 × 3 m: módulo nominal 12 × 15 m = 180 m² más accesos y drenajes. 60 m de lateral si se adopta riego localizado; comprobar distribución alrededor de cada mata. Elegir colinos de vivero trazable o material autorizado, no transportar suelo o material sospechoso. Diseñar drenajes a partir de pendiente, estabilidad y descarga permitida; prever soportes de racimo y herramientas sanitarias separadas.",
     "phases": [
       [
-        "Mes 0",
-        "Siembra",
-        "Registrar material"
+        "Día 0",
+        "Colino",
+        "Seleccionar material sano y registrar lote, cultivar y procedencia; plantar según tamaño de cormo y condición de suelo."
       ],
       [
         "Meses 1–3",
         "Establecimiento",
-        "Revisar prendimiento"
+        "Verificar prendimiento, humedad, hojas nuevas y drenaje."
       ],
       [
         "Meses 4–8",
-        "Desarrollo",
-        "Manejo de hijos y nutrición"
+        "Crecimiento",
+        "Deshije gradual según sistema; mantener sucesión madre/hijo/nieto solo si capacidad y sanidad lo permiten; deshoje sanitario sin eliminar área foliar sana innecesariamente."
       ],
       [
-        "Meses 8–18",
-        "Racimo y cosecha",
-        "Evaluar llenado y mercado"
+        "Según emisión floral",
+        "Floración",
+        "Registrar emisión floral, vigor, altura y estabilidad; revisar soporte y disponibilidad de nutrientes."
+      ],
+      [
+        "Después de floración",
+        "Llenado",
+        "Medir manos, calibre y daños; vigilar agua y estabilidad del pseudotallo, apoyar racimo cuando proceda."
+      ],
+      [
+        "Meses 10–18",
+        "Cosecha",
+        "Cosechar con dos operarios si carga y altura lo exigen, evitando golpes; pesar racimo y fruta útil, registrar mata sucesora."
       ]
     ],
     "inputs": [
-      "Suelo profundo y drenado; ensayo 3 × 3 m, ajustar a cultivar, pendiente y sistema.",
-      "Elegir colinos sanos de origen trazable; preparar drenaje, sembrar sin enterrar excesivamente el cuello, cubrir suelo."
+      "Cuatro hileras de cinco sitios a 3 × 3 m: módulo nominal 12 × 15 m = 180 m² más accesos y drenajes. 60 m de lateral si se adopta riego localizado; comprobar distribución alrededor de cada mata. Elegir colinos de vivero trazable o material autorizado, no transportar suelo o material sospechoso. Diseñar drenajes a partir de pendiente, estabilidad y descarga permitida; prever soportes de racimo y herramientas sanitarias separadas.",
+      "Material trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Analizar suelo antes de siembra; compost maduro como enmienda según diagnóstico; revisar N y K durante crecimiento y antes de emisión de racimo. No repetir dosis sin análisis.",
-      "Revisar humedad y drenaje diariamente en establecimiento; mantener cobertura; deshije y deshoje sanitario con herramientas limpias."
+      "Ejemplo matemático de déficit neto supuesto 3 mm/día sobre 180 m², eficiencia 90 %: 600 L/día brutos. No es una dosis de riego ni una recomendación por planta. En riego localizado calcular área efectivamente humedecida y demanda del cultivo según ETc, suelo y etapa; medir lluvia efectiva, humedad radicular y caudal. Verificar diariamente durante establecimiento, floración y llenado y después de lluvias. Dividir volumen calculado por caudal total medido para estimar tiempo; suspender si saturado.",
+      "Establecimiento: P y N según suelo; vegetativo: alta demanda de N y K, revisar Mg y balance catiónico; floración/llenado: K, agua y área foliar funcional. Fraccionar aportes orgánicos según mineralización, no aplicar dosis convencionales del manual sin recalcular. Analizar tejido con protocolo local y conservar hojas sanas y pseudotallos no enfermos como cobertura o compost."
     ],
-    "risk": "Vigilar sigatoka, picudo y síntomas de marchitez; reportar sospechas de enfermedades cuarentenarias al ICA; no mover material sospechoso.",
+    "risk": "Vigilar sigatokas, picudos y marchiteces. No movilizar material sospechoso de moko o Fusarium R4T; aislar, consultar ICA y seguir instrucciones oficiales, no compostar ni trasladar suelo de focos. Herramientas y calzado según protocolo sanitario; no confiar en extractos caseros contra enfermedades cuarentenarias. Prevenir caída de plantas y riesgos de herramientas durante cosecha.",
     "connections": [
       [
         "compost",
@@ -1188,8 +1198,28 @@ window.ECOGUIAS = [
     ],
     "sources": [
       [
-        "Manual técnico AGROSAVIA / FAO",
-        "https://www.fao.org/family-farming/detail/es/c/1732528/"
+        "AGROSAVIA: densidades, fertilización y picudos",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/189"
+      ],
+      [
+        "AGROSAVIA: tecnología Suroeste antioqueño",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/303"
+      ],
+      [
+        "AGROSAVIA: crecimiento verde y agricultura climáticamente inteligente",
+        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/275"
+      ],
+      [
+        "FAO: evapotranspiración de cultivos",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "USU: fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA: agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/frutales/platano.md"
@@ -1313,53 +1343,51 @@ window.ECOGUIAS = [
     "cat": "Frutales",
     "color": "orange",
     "icon": "",
-    "eta": "Cosecha inicial orientativa: 8–12 meses desde siembra",
-    "intro": "Frutal tropical de crecimiento continuo; requiere drenaje, agua y nutrición sostenida.",
-    "yield": "Registrar kg comerciales por planta y semana; no se garantiza rendimiento.",
-    "layout": "Piloto de 20 plantas a 2,5 × 2,5 m: 125 m² netos teóricos, más accesos; ajustar a variedad y drenaje.",
+    "eta": "Primera cosecha piloto 8–12 meses desde siembra; verificar variedad",
+    "intro": "Frutal tropical a pleno sol, sensible a encharcamiento, heladas y viento. Referencia UF/IFAS para Florida: crecimiento óptimo aproximado 21–32 °C; no es un rango validado para todas las variedades colombianas. Suelo profundo y drenado, pH piloto 5,5–7. Seleccionar variedad por adaptación, sexo floral, mercado y resistencia; consultar proveedor sobre proporción de plantas hermafroditas o dioicas.",
+    "yield": "20 sitios finales, semilla o plantas de reserva según sexo y germinación, 50 m de lateral, emisores, filtro, cobertura, protección de viento, recipientes y mano de obra. Escenario aritmético: 10 kg útiles por sitio en un periodo definido × 20 = 200 kg; no pronóstico ni rendimiento anual.",
+    "layout": "Cuatro hileras de cinco sitios a 2,5 × 2,5 m: módulo nominal 10 × 12,5 m (125 m²) más accesos. 50 m de lateral por cuatro hileras de 12,5 m, filtro y válvulas; emisores alejados del cuello y ajustados al crecimiento radicular. Semillero protegido, sustrato limpio, bolsas o celdas con drenaje. Si se requiere seleccionar sexo, planear plantas de reserva y raleo según cultivar; no fijar una proporción universal. Caballones solo si el diagnóstico de drenaje los exige.",
     "phases": [
       [
-        "Inicio",
+        "Día 0",
         "Semillero",
-        "Semilla trazable y sustrato limpio"
+        "Sembrar semilla trazable a profundidad indicada por proveedor, mantener humedad y temperatura estable sin saturación."
       ],
       [
-        "Semanas 4–8",
-        "Trasplante orientativo",
-        "Elegir plantas sanas y endurecidas"
+        "Semanas 2–8",
+        "Plántula",
+        "Evaluar germinación, raíces y vigor; registrar fallas y endurecer gradualmente."
       ],
       [
-        "Meses 2–4",
-        "Establecimiento",
-        "Revisar raíces y drenaje"
+        "Semanas 6–10",
+        "Trasplante",
+        "Trasplantar con cepellón al nivel del suelo, regar y proteger de viento; controlar supervivencia semanalmente."
       ],
       [
         "Meses 4–7",
-        "Floración y cuajado",
-        "Evaluar nutrición y tipo floral"
+        "Floración",
+        "Identificar sexo floral según material, seleccionar plantas y polinizadores cuando proceda; registrar flores y cuajado."
       ],
       [
         "Meses 6–10",
-        "Llenado",
-        "Mantener humedad uniforme"
+        "Fruto verde",
+        "Medir diámetro, número de frutos y defectos; sostener plantas expuestas y mantener agua uniforme."
       ],
       [
         "Meses 8–12",
-        "Cosecha inicial tentativa",
-        "Seleccionar madurez según mercado"
+        "Cosecha",
+        "Recolectar según cambio de color y destino comercial, sin heridas; seleccionar, pesar y enfriar según madurez."
       ]
     ],
     "inputs": [
-      "Suelo profundo y drenado, pH orientativo 5,5–7",
-      "Semilla sana, semillero y riego localizado",
-      "Compost maduro analizado"
+      "Cuatro hileras de cinco sitios a 2,5 × 2,5 m: módulo nominal 10 × 12,5 m (125 m²) más accesos. 50 m de lateral por cuatro hileras de 12,5 m, filtro y válvulas; emisores alejados del cuello y ajustados al crecimiento radicular. Semillero protegido, sustrato limpio, bolsas o celdas con drenaje. Si se requiere seleccionar sexo, planear plantas de reserva y raleo según cultivar; no fijar una proporción universal. Caballones solo si el diagnóstico de drenaje los exige.",
+      "Material trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Inspección diaria de humedad, drenaje y síntomas",
-      "Revisar nutrición al establecimiento, floración y llenado; ajustar dosis por análisis",
-      "Registrar cosecha y descartes semanalmente"
+      "Ejemplo matemático de déficit neto supuesto 3 mm/día sobre 125 m², eficiencia 90 %: 417 L/día brutos. No es una dosis de riego ni una recomendación por planta. En riego localizado calcular área efectivamente humedecida y demanda del cultivo según ETc, suelo y etapa; medir lluvia efectiva, humedad radicular y caudal. Verificar diariamente durante establecimiento, floración y llenado y después de lluvias. Dividir volumen calculado por caudal total medido para estimar tiempo; suspender si saturado.",
+      "Semillero: sustrato aireado de baja salinidad. Arraigo: P disponible y agua, sin compost concentrado contra raíces. Crecimiento: N y Mg según análisis; floración y llenado: K, Ca y B según diagnóstico, sin dosis de B a ciegas. Frutal de producción continua: revisar carga y tejido por fase, dividir aportes según mineralización y evitar acumulación de P por gallinaza. No aplicar lixiviados ni preparados crudos sobre frutos."
     ],
-    "risk": "No usar estiércol fresco ni lixiviados crudos. Vigilar virosis, antracnosis y pudriciones; retirar plantas enfermas según diagnóstico y no trasladar residuos infectados a larvas o compost sin protocolo.",
+    "risk": "Vigilar mosaicos y deformaciones por virosis (incluido virus de mancha anular), áfidos, ácaros, antracnosis y pudriciones de raíz/cuello. Selección sanitaria, drenaje, eliminación de focos bajo diagnóstico, herramientas limpias, evitar traslado de plantas sospechosas. Controlar insectos mediante manejo integrado específico; el control de áfidos no garantiza prevenir transmisión viral. No alimentar animales con material podrido.",
     "connections": [
       [
         "compost",
@@ -1376,20 +1404,28 @@ window.ECOGUIAS = [
     ],
     "sources": [
       [
-        "FAO EcoCrop",
-        "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=630"
-      ],
-      [
-        "AGROSAVIA establecimiento",
+        "AGROSAVIA: establecimiento",
         "https://vivo.agrosavia.co/display/cali1284"
       ],
       [
-        "AGROSAVIA cosecha y poscosecha",
+        "AGROSAVIA: cosecha y poscosecha",
         "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/12"
       ],
       [
-        "AGROSAVIA fertilización",
-        "https://av.agrosavia.co/display/arco5035"
+        "UF/IFAS: papaya, suelo y manejo",
+        "https://ask.ifas.ufl.edu/es/publication/hs296"
+      ],
+      [
+        "FAO: evapotranspiración de cultivos",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "USU: fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA: agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/frutales/papaya.md"
@@ -1399,53 +1435,53 @@ window.ECOGUIAS = [
     "name": "Piña",
     "scientific": "Ananas comosus",
     "cat": "Frutales",
-    "eta": "12–24 meses como escenario preliminar; depende del propágulo y manejo",
+    "eta": "12–24 meses desde plantación, escenario dependiente del propágulo",
     "icon": "",
     "color": "orange",
-    "intro": "Clima cálido, suelo ácido y muy bien drenado; módulo piloto de 100 plantas con distribución definida por variedad y acceso.",
-    "yield": "Medir producción comercial; sin garantía.",
-    "layout": "Clima cálido, suelo ácido y muy bien drenado; módulo piloto de 100 plantas con distribución definida por variedad y acceso.",
+    "intro": "Clima cálido, pleno sol, drenaje excelente; referencia UF/IFAS 20–30 °C óptimos en Florida. Suelo ligeramente ácido a ácido, pH piloto 5–6,5 sujeto a análisis. Seleccionar MD2 u otro material regional conforme destino; no extrapolar el manual de propagación a rendimiento comercial de fruta.",
+    "yield": "100 colinos más reposición documentada, 20 m de laterales, cuatro camas, filtro, herramientas, cobertura y transporte. Ejemplo de 1,2 kg útiles por sitio × 100 = 120 kg si todos producen; descontar fallas y rechazos. Diferenciar fruta principal y eventual rebrote, no contabilizar ambos sin medir.",
+    "layout": "Cuatro camas de 1 × 5 m (20 m² cultivados), separadas por tres pasillos de aproximadamente 0,33 m: rectángulo nominal 5 × 5 m (25 m²), sin cabeceras exteriores. Cada cama con dos hileras a 0,5 m, alternar 12 y 13 colinos a unos 0,4 m: 25 por cama, 100 total. Cuatro laterales de 5 m como ensayo; verificar humectación de ambas hileras. Plantar colinos uniformes sin cubrir el cogollo; no incorporar sustrato enfermo.",
     "phases": [
       [
-        "Inicio",
+        "Día 0",
         "Propagación",
-        "Seleccionar colinos sanos de tamaño uniforme, preparar camas drenadas, plantar sin cubrir el cogollo."
+        "Elegir colinos MD2 u otro cultivar trazable, clasificar por tamaño y descartar daños."
       ],
       [
-        "Según desarrollo",
+        "Semanas 1–8",
         "Enraizamiento",
-        "Comprobar raíces y vigor"
+        "Comprobar anclaje y raíces, evitar agua estancada en cogollo, reponer fallas."
       ],
       [
-        "Según desarrollo",
+        "Meses 2–10",
         "Crecimiento",
-        "Registrar crecimiento y nutrición"
+        "Registrar número de hojas, vigor y cobertura; evaluar nutrición mediante muestreo especializado."
       ],
       [
         "Según desarrollo",
         "Floración",
-        "Verificar floración y sanidad"
+        "Registrar diferenciación floral; no inducir con sustancias o dosis improvisadas; consultar protocolo ecológico autorizado."
       ],
       [
-        "Según desarrollo",
+        "Tras floración",
         "Fruto verde",
-        "Revisar humedad y calidad"
+        "Medir diámetro y desarrollo del fruto, vigilar cochinillas y pudriciones; proteger de quemadura según diagnóstico."
       ],
       [
-        "Madurez comercial",
+        "Meses 12–24",
         "Cosecha",
-        "Registrar kg y descartes"
+        "Cosechar según madurez y mercado; registrar peso con/sin corona y calidad, evitar golpes."
       ]
     ],
     "inputs": [
-      "Clima cálido, suelo ácido y muy bien drenado; módulo piloto de 100 plantas con distribución definida por variedad y acceso.",
-      "Seleccionar colinos sanos de tamaño uniforme, preparar camas drenadas, plantar sin cubrir el cogollo."
+      "Cuatro camas de 1 × 5 m (20 m² cultivados), separadas por tres pasillos de aproximadamente 0,33 m: rectángulo nominal 5 × 5 m (25 m²), sin cabeceras exteriores. Cada cama con dos hileras a 0,5 m, alternar 12 y 13 colinos a unos 0,4 m: 25 por cama, 100 total. Cuatro laterales de 5 m como ensayo; verificar humectación de ambas hileras. Plantar colinos uniformes sin cubrir el cogollo; no incorporar sustrato enfermo.",
+      "Material trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Compost maduro según análisis previo; revisar nutrición al enraizamiento, crecimiento y antes de floración; evaluar N y K y evitar enmiendas alcalinas sin diagnóstico.",
-      "Revisar humedad diariamente; riego localizado según balance, sin agua estancada en el cogollo."
+      "Ejemplo matemático de déficit neto supuesto 3 mm/día sobre 25 m², eficiencia 90 %: 83 L/día brutos. No es una dosis de riego ni una recomendación por planta. En riego localizado calcular área efectivamente humedecida y demanda del cultivo según ETc, suelo y etapa; medir lluvia efectiva, humedad radicular y caudal. Verificar diariamente durante establecimiento, floración y llenado y después de lluvias. Dividir volumen calculado por caudal total medido para estimar tiempo; suspender si saturado.",
+      "Arraigo: P según disponibilidad y raíces; desarrollo vegetativo: N y K equilibrados, Mg y Fe según diagnóstico; floración y llenado: K y agua estable, evitar exceso de N y salinidad. No aplicar cal ni ceniza sin verificar pH. Usar compost maduro al suelo, evitando acumulación en cogollo; no trasladar fórmulas de fertilización convencional de MD2 a un programa orgánico."
     ],
-    "risk": "Vigilar cochinillas, pudriciones y marchitez; no trasladar material enfermo. No inducir floración sin protocolo compatible con el sistema ecológico.",
+    "risk": "Vigilar cochinillas asociadas a marchitez, hormigas, pudriciones de cogollo y raíz (Phytophthora y otros agentes). Material sano, drenaje, segregación de lotes, vigilancia semanal y control específico autorizado. Cosecha con guantes y herramienta limpia; prevenir heridas. No presumir que corona, hojas o cáscara sirven automáticamente como alimento animal.",
     "connections": [
       [
         "compost",
@@ -1462,8 +1498,28 @@ window.ECOGUIAS = [
     ],
     "sources": [
       [
-        "Referencia técnica AGROSAVIA",
+        "AGROSAVIA: manual de semilla MD2, CI Palmira",
         "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/39"
+      ],
+      [
+        "FAO: propagación MD2",
+        "https://www.fao.org/family-farming/detail/es/c/1732423/"
+      ],
+      [
+        "UF/IFAS: piña",
+        "https://ask.ifas.ufl.edu/publication/mg055"
+      ],
+      [
+        "FAO: evapotranspiración de cultivos",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "USU: fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA: agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/frutales/pina.md"
@@ -1547,53 +1603,53 @@ window.ECOGUIAS = [
     "name": "Maracuyá",
     "scientific": "Passiflora edulis",
     "cat": "Frutales",
-    "eta": "Primera cosecha variable, escenario de planificación 8–12 meses",
+    "eta": "Primera cosecha 8–12 meses, escenario",
     "icon": "",
     "color": "orange",
-    "intro": "Clima cálido a templado, suelo drenado; piloto de 20 plantas a 3 × 3 m (180 m² netos), con espaldera resistente.",
-    "yield": "Medir producción comercial; sin garantía.",
-    "layout": "Clima cálido a templado, suelo drenado; piloto de 20 plantas a 3 × 3 m (180 m² netos), con espaldera resistente.",
+    "intro": "Passiflora edulis amarilla, clima cálido a templado según genotipo; referencia UF/IFAS 18–30 °C para crecimiento en Florida. Suelo profundo, drenado, pH piloto 5,5–6,5. Seleccionar variedad por aptitud del predio, calidad y polinización; consultar zonificación UPRA, que no sustituye evaluación predial.",
+    "yield": "20 plantas más reserva, 60 m de línea de alambre (más tensores/anclajes), postes según cálculo, 60 m lateral, filtro, recipientes y horas de poda y cosecha. Ejemplo 5 kg útiles por sitio en periodo definido × 20 = 100 kg hipotéticos; medir frutos útiles y descartados. No es proyección anual.",
+    "layout": "Cuatro hileras de cinco sitios a 3 × 3 m: 180 m² nominales más accesos. Cuatro líneas de espaldera de 15 m y 60 m de alambre superior como presupuesto preliminar, más anclajes, postes y tensores. Altura piloto de 1,8–2 m, verificar carga, viento, resistencia y ergonomía con diseño estructural. Instalar drenaje, filtro y 60 m de goteo. Entrenar un tallo hacia alambre y dos ramas principales laterales; mantener cortina productiva aireada.",
     "phases": [
       [
-        "Inicio",
+        "Día 0",
         "Semillero",
-        "Sembrar material sano en vivero, trasplantar plántulas endurecidas, conducir un tallo al tutor y formar ramas productivas."
+        "Sembrar material trazable en sustrato limpio; seleccionar plantas sanas."
       ],
       [
-        "Según desarrollo",
+        "Semanas 6–10",
         "Trasplante",
-        "Comprobar raíces y vigor"
+        "Endurecer, trasplantar con cepellón, regar y revisar prendimiento."
       ],
       [
-        "Según desarrollo",
+        "Meses 2–5",
         "Tutorado",
-        "Registrar crecimiento y nutrición"
+        "Conducir tallo y ramas sobre espaldera; revisar tensores, guías y ventilación."
       ],
       [
-        "Según desarrollo",
+        "Meses 4–7",
         "Floración",
-        "Verificar floración y sanidad"
+        "Observar apertura floral y visitas de abejas grandes; evaluar cuajado y compatibilidad varietal. Si se ensaya polinización manual, usar protocolo validado y registrar flores marcadas."
       ],
       [
-        "Según desarrollo",
+        "Tras cuajado",
         "Fruto verde",
-        "Revisar humedad y calidad"
+        "Medir frutos, agua y nutrición; retirar focos bajo diagnóstico y registrar abortos."
       ],
       [
-        "Madurez comercial",
+        "Meses 8–12",
         "Cosecha",
-        "Registrar kg y descartes"
+        "Cosechar según madurez y destino, recoger frutos caídos aptos sin contaminación; seleccionar, pesar y conservar."
       ]
     ],
     "inputs": [
-      "Clima cálido a templado, suelo drenado; piloto de 20 plantas a 3 × 3 m (180 m² netos), con espaldera resistente.",
-      "Sembrar material sano en vivero, trasplantar plántulas endurecidas, conducir un tallo al tutor y formar ramas productivas."
+      "Cuatro hileras de cinco sitios a 3 × 3 m: 180 m² nominales más accesos. Cuatro líneas de espaldera de 15 m y 60 m de alambre superior como presupuesto preliminar, más anclajes, postes y tensores. Altura piloto de 1,8–2 m, verificar carga, viento, resistencia y ergonomía con diseño estructural. Instalar drenaje, filtro y 60 m de goteo. Entrenar un tallo hacia alambre y dos ramas principales laterales; mantener cortina productiva aireada.",
+      "Material trazable, análisis de suelo y agua, compost maduro y registros."
     ],
     "routine": [
-      "Aplicar compost maduro según análisis; revisar nutrición al trasplante, crecimiento, floración y llenado. Evaluar N, K y otros nutrientes sin dosis universales.",
-      "Revisar agua diariamente y ajustar riego a humedad, especialmente floración y fruto; mantener cobertura y drenaje."
+      "Ejemplo matemático de déficit neto supuesto 3 mm/día sobre 180 m², eficiencia 90 %: 600 L/día brutos. No es una dosis de riego ni una recomendación por planta. En riego localizado calcular área efectivamente humedecida y demanda del cultivo según ETc, suelo y etapa; medir lluvia efectiva, humedad radicular y caudal. Verificar diariamente durante establecimiento, floración y llenado y después de lluvias. Dividir volumen calculado por caudal total medido para estimar tiempo; suspender si saturado.",
+      "Semillero: baja salinidad; trasplante: P y N según diagnóstico; crecimiento de guías: N moderado; floración y fruto: K, Ca, Mg y B solo según necesidad comprobada. Evitar N excesivo y exceso de sombra. Mantener agua uniforme, revisar fertilidad después de cosechas, sin sumar dosis de otros cultivos. Proteger polinizadores y evitar tratamientos sobre flores."
     ],
-    "risk": "Monitorear trips, mosca del botón floral, virosis y marchitez; preservar polinizadores y retirar material enfermo bajo protocolo.",
+    "risk": "AGROSAVIA desarrolla monitoreo específico de trips y mosca del botón floral en Valle del Cauca y Huila. Revisar botones y flores con metodología de referencia; registrar porcentaje dañado y decidir según umbrales del protocolo, no improvisarlos. Vigilar marchitez, virosis y pudriciones; usar plantas sanas, drenaje, poda higiénica y diagnóstico. No eliminar polinizadores ni afirmar eficacia universal de plantas aromáticas.",
     "connections": [
       [
         "compost",
@@ -1610,8 +1666,32 @@ window.ECOGUIAS = [
     ],
     "sources": [
       [
-        "Referencia técnica AGROSAVIA",
+        "AGROSAVIA: oferta tecnológica para maracuyá",
         "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/172"
+      ],
+      [
+        "FAO/AGROSAVIA: sanidad en norte del Valle del Cauca",
+        "https://www.fao.org/family-farming/detail/es/c/1641223/"
+      ],
+      [
+        "UPRA: zonificación gulupa y maracuyá",
+        "https://upra.gov.co/es-co/node/1023"
+      ],
+      [
+        "AGROSAVIA/UNAL: tecnología de maracuyá",
+        "https://agris.fao.org/search/es/records/67dab6a1677d8be0233b59f2"
+      ],
+      [
+        "FAO: evapotranspiración de cultivos",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "USU: fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
+      ],
+      [
+        "ICA: agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
       ]
     ],
     "doc": "guias/frutales/maracuya.md"

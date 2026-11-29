@@ -1,0 +1,3 @@
+# ECOGUÍA 0.24
+
+Verificadas seis imágenes de asociaciones en el árbol GitHub: tres planos PNG y tres vistas WebP. Se incorporan directamente al HTML, con esquema vectorial opcional y carga en el compendio. Ampliadas cuatro fichas individuales: papaya, piña, plátano y maracuyá; sus 28 recursos de atlas existen. 19 de 32 fichas ampliadas en esta ronda. Quedan 13 existentes y cuatro especies de asociaciones sin ficha propia; faltan dosificación agronómica local y precios. ECOAGENT suspendido por actualización del usuario: no se verifica visualmente esta publicación todavía. PDF directos no confirmados.
