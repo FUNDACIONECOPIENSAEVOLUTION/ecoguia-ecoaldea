@@ -5,7 +5,7 @@ Periferia residencial con acceso vehicular, viviendas, jardines y piscinas indep
 ## Presupuesto de área ilustrativo
 Por vivienda: 100 m² de huella, 24 m² de piscina, 76 m² de jardín y espacio privado. Áreas comunes: vías y servicios 1000 m²; piscicultura y equipos 800; instalaciones animales 900; tratamiento 600; barreras verdes 700. Área restante para agricultura y frutales: 6000 menos 200 por vivienda: 5000 m² para cinco, 4400 para ocho, 4000 para diez. Verificar que las áreas reales de protección y servicios no excedan estas hipótesis.
 ## Núcleo y circuitos
-Lago productivo con agua independiente de piscinas recreativas. Gallinas, cerdos, conejos, codornices y eventual bovino en recintos separados, únicamente según capacidad real y requisitos sanitarios. No descargar estiércol crudo al lago ni instalar gallineros sobre peces de consumo. Recolectar residuos en circuitos cerrados hacia tratamiento y compostaje; usar en suelo solo tras verificación. Separar aguas residuales domésticas, piscinas, efluentes pecuarios y acuicultura. Acceso técnico independiente, barreras vegetales, control de olores y vectores. No garantizar que el centro elimine molestias. Evaluar primero alternativas sin bovinos por limitación de superficie.
+Lago productivo con agua independiente de piscinas recreativas. Gallinas, cerdos, conejos, codornices y eventual bovino en recintos separados, únicamente según capacidad real y requisitos sanitarios. Priorizar recuperación de nutrientes mediante una central de abonos orgánicos; biodigestor opcional. Gallineros próximos al lago con recolección independiente; no descargar estiércol crudo al agua de peces de consumo. Recolectar y tratar gallinaza, porcinaza y bovinaza por separado, estabilizar y analizar antes de aplicar al suelo. Separar aguas residuales domésticas, piscinas, efluentes pecuarios y acuicultura. Acceso técnico independiente, barreras vegetales, control de olores y vectores. No garantizar que el centro elimine molestias. Evaluar primero alternativas sin bovinos por limitación de superficie.
 ## Método de implantación
 1. Levantar límites, cotas, accesos, cuerpos de agua, restricciones y vientos.
 2. Delimitar áreas excluidas y franjas de protección.
@@ -19,3 +19,6 @@ Lago productivo con agua independiente de piscinas recreativas. Gallinas, cerdos
 - Porkcolombia, sostenibilidad y control de olores: https://porkcolombia.co/sostenibilidad-y-r-s-e/
 - Ley 388 de 1997, ordenamiento territorial: https://cancilleria.gov.co/normograma/compilacion/docs/ley_0388_1997.htm
 - Decreto 1077 de 2015: https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1077_2015_pr033.htm
+
+## Guía relacionada
+[Central de fertilidad](central-fertilidad.md)

@@ -37,3 +37,6 @@ Fotografías por etapa pendientes de adquisición con licencia y verificación d
 ## Fuentes
 - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden
 - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden
+
+## Integración con estiércoles comunitarios
+El biodigestor es opcional. Separar gallinaza, porcinaza y bovinaza; registrar origen, masa y humedad. Dimensionar fase activa y maduración por volumen real y protocolo validado; no mezclar todos los residuos sin balance. Verificar inocuidad antes de aplicar. Consultar [central de fertilidad](../../central-fertilidad.html) y [cartilla ICA](https://www.ica.gov.co/noticias/agricola/el-ica-emite-cartilla-para-la-elaboracion-de-abono).
