@@ -1,0 +1,3 @@
+# Revisión visual ECOGUÍA 0.26.2
+
+ECOAGENT 0.67.0 conectado y dominio autorizado. Capturas reales de portada 0.26, producción animal e integración. Hallazgos: cabecera animal recortada, espacios vacíos en grupos pequeños, tarjetas bovinas sin atlas, diagrama reducido y secciones largas. Se incorporan mosaico animal con imágenes existentes, cuadrícula adaptativa, indicadores de atlas pendiente, diagrama ampliado, índice interno y comprobación de carga antes de impresión. Se conserva plan de 50 imágenes. No se crean imágenes nuevas. Se alcanzó el límite de sesiones de ECOAGENT; no se cierran sesiones ajenas. Pendientes comprobación posterior, fichas cuantitativas, PDF directos.
