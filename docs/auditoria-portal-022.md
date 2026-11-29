@@ -1,0 +1,3 @@
+# Portal ECOGUÍA 0.22
+
+Revisión previa por ECOAGENT Web: dominio autorizado, apertura HTTP 200, inspección DOM, capturas reales de portada, catálogo y sección piscícola inferior. Hallazgos: portada alta, logotipo oscuro de poco contraste, catálogo mezclado, fichas extensas, miniaturas de láminas ilegibles y navegación larga. Rediseño: cuatro ramas con páginas propias y tarjetas enlazadas, búsqueda bajo demanda, ruta de prefactibilidad para aliados, acceso a documentación e impresión, preservación de calculadora y fichas existentes. Imágenes IA conceptuales, no evidencia de instalaciones. No se han generado nuevas imágenes. Validación pública posterior requerida; no afirmar pruebas móviles o de impresión sin realizarlas.
