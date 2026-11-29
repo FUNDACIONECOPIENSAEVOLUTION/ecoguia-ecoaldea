@@ -597,44 +597,53 @@ window.ECOGUIAS = [
     "name": "Yuca",
     "scientific": "Manihot esculenta",
     "cat": "Raíces y tubérculos",
-    "eta": "8–12 meses como hipótesis de planificación",
+    "eta": "8–12 meses desde plantación como escenario; depende de variedad y destino",
     "icon": "",
     "color": "orange",
-    "intro": "Zonas cálidas; seleccionar material regional y verificar aptitud local.",
-    "yield": "Registrar rendimiento comercial real por área o lote; sin garantía.",
-    "layout": "Suelo profundo, aireado y sin encharcamiento; módulo de ensayo 1 × 1 m por planta.",
+    "intro": "Cálido tropical, suelo profundo y drenado, pH piloto 5,5–6,5. Seleccionar variedad regional y destino, dulce o industrial; el potencial de compuestos cianogénicos varía y no puede determinarse solo por sabor. Evitar terrenos saturados y suelos erosionables sin protección.",
+    "yield": "100 estacas más reserva, herramientas, cobertura, transporte, lavado y procesamiento. Escenario 1,5 kg útiles/planta = 150 kg hipotéticos; registrar peso, calidad y materia seca.",
+    "layout": "Módulo neto de 10 × 10 m, 10 hileras de 10 sitios a 1 × 1 m como ensayo; ajustar a ramificación y cultivar. Preparar suelo profundo sin compactación, conservar cobertura y curvas a nivel según pendiente. Seleccionar estacas de unos 20 cm con 5–7 nudos de tallos maduros sanos (referencia FAO); preservar polaridad, plantar según humedad y textura con protocolo varietal. Reservar material de reposición sano.",
     "phases": [
       [
-        "Mes 0",
+        "Día 0",
         "Estaca",
-        "Seleccionar material sano"
+        "Elegir estacas trazables sanas; plantar con orientación correcta."
       ],
       [
-        "Mes 1–2",
+        "Semanas 1–4",
         "Brotación",
-        "Controlar competencia"
+        "Verificar brotes y pudriciones, reponer temprano si corresponde."
       ],
       [
-        "Mes 3–6",
+        "Meses 1–3",
+        "Planta joven",
+        "Mantener cobertura y controlar arvenses sin dañar raíces."
+      ],
+      [
+        "Meses 3–6",
         "Desarrollo",
-        "Monitorear nutrición"
+        "Registrar vigor y plagas, evaluar nutrientes y humedad."
       ],
       [
-        "Mes 8–12",
-        "Cosecha tentativa",
-        "Muestrear raíces y materia seca"
+        "Meses 4–10",
+        "Engrosamiento",
+        "Muestrear raíces de plantas representativas, evitar compactación."
+      ],
+      [
+        "Meses 8–12",
+        "Cosecha",
+        "Cosechar por madurez varietal, medir masa fresca y materia seca; procesar sin demora."
       ]
     ],
     "inputs": [
-      "Suelo profundo, aireado y sin encharcamiento; módulo de ensayo 1 × 1 m por planta.",
-      "Seleccionar estacas sanas de tallo maduro, preparar terreno con mínima perturbación y sembrar según recomendación varietal."
+      "Módulo neto de 10 × 10 m, 10 hileras de 10 sitios a 1 × 1 m como ensayo; ajustar a ramificación y cultivar. Preparar suelo profundo sin compactación, conservar cobertura y curvas a nivel según pendiente. Seleccionar estacas de unos 20 cm con 5–7 nudos de tallos maduros sanos (referencia FAO); preservar polaridad, plantar según humedad y textura con protocolo varietal. Reservar material de reposición sano.",
+      "Material sano, suelo y agua analizados, compost maduro, registros."
     ],
     "routine": [
-      "Compost maduro antes de siembra según análisis; evaluar potasio y otros nutrientes durante establecimiento y engrosamiento; no aplicar dosis fijas.",
-      "Asegurar humedad durante establecimiento; luego regar según lluvia y suelo, evitando saturación.",
-      "Vigilar bacteriosis, ácaros y pudriciones; usar material sano. No consumir raíces crudas; procesar apropiadamente según variedad."
+      "Ejemplo no prescriptivo: déficit diario neto 3 mm, superficie 100 m², eficiencia supuesta 90 %: 333 L/día brutos antes de considerar lluvia real. Calcular ETc = ETo × Kc por etapa y descontar lluvia efectiva y reserva del suelo. Medir caudal y tiempo; revisar humedad mañana y tarde durante arraigo y llenado, ajustar al suelo, no saturar. No se fija un Kc ni una dosis sin datos locales.",
+      "Establecimiento: P según diagnóstico y humedad para enraizar; vegetativo: N equilibrado; engrosamiento: K, Mg y otros nutrientes según suelo y tejido. Evitar exceso N que favorezca follaje y agotamiento de K en cultivos repetidos. Aplicar compost maduro calculado, conservar residuos sanos como cobertura."
     ],
-    "risk": "Vigilar bacteriosis, ácaros y pudriciones; usar material sano. No consumir raíces crudas; procesar apropiadamente según variedad.",
+    "risk": "Inspeccionar bacteriosis, ácaros, mosca blanca y pudriciones. No propagar tallos enfermos; higiene de herramientas, diversidad y drenaje. No consumir yuca cruda ni suministrar hojas, cáscaras o raíces crudas a animales. Utilizar únicamente variedades de consumo y procesamiento validado para reducir cianógenos; cocción simple no garantiza seguridad de variedades industriales. No almacenar raíces dañadas; procesar pronto y segregar material enfermo.",
     "connections": [
       [
         "compost",
@@ -647,12 +656,24 @@ window.ECOGUIAS = [
     ],
     "sources": [
       [
-        "Referencia técnica",
-        "https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/401"
+        "FAO, Save and Grow: Cassava",
+        "https://www.fao.org/4/i3278e/i3278e00.htm"
       ],
       [
-        "Manejo del suelo",
-        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+        "FAO, guía sostenible de yuca",
+        "https://www.fao.org/family-farming/detail/es/c/273828/"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ],
+      [
+        "FAO, evapotranspiración",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "USU, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
       ]
     ],
     "doc": "guias/raices/yuca.md",
@@ -954,53 +975,53 @@ window.ECOGUIAS = [
     "name": "Pimentón",
     "scientific": "Capsicum annuum",
     "cat": "Hortalizas",
-    "eta": "14–20 semanas desde siembra: hipótesis",
+    "eta": "14–20 semanas desde siembra como escenario piloto",
     "icon": "",
     "color": "orange",
-    "intro": "Sembrar en bandejas limpias; trasplantar plántulas endurecidas sin enterrar excesivamente el tallo; instalar tutorado según porte.",
-    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
-    "layout": "Suelo franco y drenado, pH orientativo 6–7; ensayo de 0,45 m entre plantas y 0,9 m entre hileras.",
+    "intro": "Templado a cálido moderado. Suelo franco drenado; pH piloto 6–7. Seleccionar variedad dulce, porte y tolerancia según altitud y mercado. Evitar temperaturas extremas durante cuajado. El manual AGROSAVIA para Oriente antioqueño corresponde a condiciones protegidas y no se extrapola automáticamente a campo abierto.",
+    "yield": "100 plantas, reserva de semillero, 45 m de lateral, filtro, soporte, cajas y trabajo. Escenario matemático 1 kg útil/planta durante periodo definido = 100 kg; no rendimiento esperado.",
+    "layout": "Cinco hileras de 9 m, separadas 1,05 m, con 20 sitios cada una a 0,45 m. Área neta nominal 47,25 m², redondeada a 48 para presupuesto; añadir pasillos y cabeceras. 45 m de lateral de goteo, 100 tutores o sistema de soporte calculado por carga, 110 celdas de semillero como reserva. Usar malla y ventilación cuando corresponda.",
     "phases": [
       [
         "Días 8–14",
         "Germinación",
-        "Mantener sustrato húmedo"
+        "Sembrar semilla sana a unos 0,5–1 cm como ensayo; mantener sustrato húmedo y aireado."
       ],
       [
         "Semanas 3–5",
         "Plántula",
-        "Revisar raíces"
+        "Seleccionar plántulas robustas; endurecer gradualmente, comprobar raíces y hojas."
       ],
       [
         "Semanas 5–7",
         "Trasplante",
-        "Endurecer antes"
+        "Plantar al nivel del cepellón, regar, instalar soporte y verificar prendimiento."
       ],
       [
         "Semanas 8–10",
         "Floración",
-        "Revisar estrés"
+        "Registrar flores y cuajado; controlar calor, humedad y trips."
       ],
       [
         "Semanas 10–14",
         "Fructificación",
-        "Mantener humedad"
+        "Medir frutos por planta; sostener ramas y mantener agua uniforme."
       ],
       [
         "Semanas 14–20",
-        "Cosecha tentativa",
-        "Cortar con pedúnculo"
+        "Cosecha",
+        "Cortar con pedúnculo al calibre y color del destino; pesar, separar daños y enfriar."
       ]
     ],
     "inputs": [
-      "Suelo franco y drenado, pH orientativo 6–7; ensayo de 0,45 m entre plantas y 0,9 m entre hileras.",
-      "Sembrar en bandejas limpias; trasplantar plántulas endurecidas sin enterrar excesivamente el tallo; instalar tutorado según porte."
+      "Cinco hileras de 9 m, separadas 1,05 m, con 20 sitios cada una a 0,45 m. Área neta nominal 47,25 m², redondeada a 48 para presupuesto; añadir pasillos y cabeceras. 45 m de lateral de goteo, 100 tutores o sistema de soporte calculado por carga, 110 celdas de semillero como reserva. Usar malla y ventilación cuando corresponda.",
+      "Material sano, suelo y agua analizados, compost maduro, registros."
     ],
     "routine": [
-      "Compost maduro según análisis antes de trasplante; revisar vigor a las 2–3 semanas y nutrición al cuajado; evitar exceso de N. No dosificar calcio sin diagnóstico.",
-      "Riego dirigido a raíces, revisar humedad diariamente y mantener uniforme durante fructificación; evitar mojar follaje."
+      "Ejemplo no prescriptivo: déficit diario neto 3 mm, superficie 48 m², eficiencia supuesta 90 %: 160 L/día brutos antes de considerar lluvia real. Calcular ETc = ETo × Kc por etapa y descontar lluvia efectiva y reserva del suelo. Medir caudal y tiempo; revisar humedad mañana y tarde durante arraigo y llenado, ajustar al suelo, no saturar. No se fija un Kc ni una dosis sin datos locales.",
+      "Semillero: sustrato de baja salinidad; arraigo: P disponible según análisis; vegetativo: N y Mg moderados; floración y fruto: K, Ca y B solo según diagnóstico, humedad uniforme. No aplicar extractos caseros ni abonos líquidos sobre flores/frutos; evitar exceso N. La pudrición apical puede relacionarse con transporte de Ca y estrés hídrico."
     ],
-    "risk": "Monitorear trips, ácaros, virosis y pudriciones; rotar fuera de solanáceas, usar material sano y proteger polinizadores.",
+    "risk": "Vigilar trips, ácaros, mosca blanca, virosis y pudriciones; aislar sospechas, usar material sano y mallas compatibles con ventilación. Inspeccionar dos veces por semana y aumentar en focos. Rotar fuera de Solanaceae (tomate, papa, lulo); no confundir pimentón y tomate con rotación sanitaria.",
     "connections": [
       [
         "compost",
@@ -1009,8 +1030,28 @@ window.ECOGUIAS = [
     ],
     "sources": [
       [
-        "Referencia técnica",
+        "AGROSAVIA, modelo de pimentón protegido",
+        "https://www.fao.org/family-farming/detail/es/c/1737416/"
+      ],
+      [
+        "UMN, cultivo de pimientos",
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+      ],
+      [
+        "University of Maryland, pimientos",
+        "https://www.extension.umd.edu/resource/growing-peppers-home-garden"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ],
+      [
+        "FAO, evapotranspiración",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "USU, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
       ]
     ],
     "doc": "guias/hortalizas/pimenton.md"
@@ -1020,53 +1061,53 @@ window.ECOGUIAS = [
     "name": "Pepino",
     "scientific": "Cucumis sativus",
     "cat": "Hortalizas",
-    "eta": "7–10 semanas desde siembra: hipótesis",
+    "eta": "7–10 semanas desde siembra como escenario",
     "icon": "",
     "color": "orange",
-    "intro": "Sembrar directamente en suelo cálido o usar plántulas jóvenes sin dañar raíces; instalar tutor antes de expansión de guías.",
-    "yield": "Medir producción útil; calendario no garantiza rendimiento.",
-    "layout": "Suelo suelto, drenado, con materia orgánica; ensayo tutorado con 0,4 m entre plantas y 1,2 m entre hileras.",
+    "intro": "Cálido moderado, suelo drenado y materia orgánica estabilizada, pH piloto 6–7. Elegir pepino de ensalada, encurtido o cultivar protegido; verificar tolerancia a enfermedades y polinización. Evitar calor extremo y saturación.",
+    "yield": "100 plantas, 40 m de lateral, soporte, filtro, semilla, cajas. Supuesto 1,5 kg útiles/planta durante periodo = 150 kg, no rendimiento garantizado.",
+    "layout": "Cinco hileras de 8 m a 1,2 m con 20 plantas a 0,40 m: 48 m² netos más accesos. 40 m de laterales si goteo, postes y espaldera dimensionados por peso, viento y suelo. Siembra directa o bandejas individuales; no dañar raíces al trasplantar. Separar variedades partenocárpicas de las que requieren polinizadores.",
     "phases": [
       [
         "Días 4–8",
         "Germinación",
-        "Evitar saturación"
+        "Sembrar a 1–2 cm según textura y recomendación de semilla; humedad sin saturación."
       ],
       [
         "Semanas 2–3",
         "Plántula",
-        "Revisar vigor"
+        "Revisar emergencia y vigor, aclarar sin dañar raíces."
       ],
       [
         "Semanas 3–4",
-        "Establecimiento",
-        "Tutorar sin dañar raíz"
+        "Trasplante",
+        "Trasplantar solo si se produjo plántula; siembra directa: completar establecimiento. Guiar al tutor."
       ],
       [
         "Semanas 5–6",
         "Floración",
-        "Proteger polinizadores"
+        "Distinguir flores, proteger polinizadores cuando el cultivar los necesita."
       ],
       [
         "Semanas 6–8",
         "Fruto tierno",
-        "Mantener agua uniforme"
+        "Medir longitud y calibre; agua estable, registrar defectos."
       ],
       [
         "Semanas 7–10",
-        "Cosecha tentativa",
-        "Cortar antes de sobremadurez"
+        "Cosecha",
+        "Cortar frutos tiernos antes de sobremadurez, inspeccionar diariamente en pico de cosecha."
       ]
     ],
     "inputs": [
-      "Suelo suelto, drenado, con materia orgánica; ensayo tutorado con 0,4 m entre plantas y 1,2 m entre hileras.",
-      "Sembrar directamente en suelo cálido o usar plántulas jóvenes sin dañar raíces; instalar tutor antes de expansión de guías."
+      "Cinco hileras de 8 m a 1,2 m con 20 plantas a 0,40 m: 48 m² netos más accesos. 40 m de laterales si goteo, postes y espaldera dimensionados por peso, viento y suelo. Siembra directa o bandejas individuales; no dañar raíces al trasplantar. Separar variedades partenocárpicas de las que requieren polinizadores.",
+      "Material sano, suelo y agua analizados, compost maduro, registros."
     ],
     "routine": [
-      "Compost maduro previo según análisis; revisar nutrición al inicio de floración y durante cosecha; evitar exceso de nitrógeno que favorece hojas sobre frutos.",
-      "Revisar humedad cada mañana, regar al pie y mantener uniforme durante floración y formación de fruto."
+      "Ejemplo no prescriptivo: déficit diario neto 3 mm, superficie 48 m², eficiencia supuesta 90 %: 160 L/día brutos antes de considerar lluvia real. Calcular ETc = ETo × Kc por etapa y descontar lluvia efectiva y reserva del suelo. Medir caudal y tiempo; revisar humedad mañana y tarde durante arraigo y llenado, ajustar al suelo, no saturar. No se fija un Kc ni una dosis sin datos locales.",
+      "Antes de siembra: compost maduro analizado, P y K según suelo. Vegetativo: N moderado. Floración/llenado: revisar K, Ca y Mg según análisis y mantener humedad uniforme; evitar N excesivo que favorezca follaje. No prometer que un bioinsumo sustituye toda la nutrición."
     ],
-    "risk": "Vigilar mildeo, oídio, mosca blanca y virosis; rotar cucurbitáceas; asegurar polinización en variedades que la necesitan.",
+    "risk": "Vigilar mildeos, oídio, mosca blanca, áfidos y virosis; monitoreo dos veces por semana, ventilación, riego al suelo, eliminación higiénica de focos y rotación fuera de Cucurbitaceae (incluye ahuyama). No excluir polinizadores por malla si la variedad los requiere. Cosechar con herramienta limpia y proteger de daño mecánico.",
     "connections": [
       [
         "compost",
@@ -1075,8 +1116,24 @@ window.ECOGUIAS = [
     ],
     "sources": [
       [
-        "Referencia técnica",
+        "Virginia Tech, cucurbitáceas",
+        "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-406/426-406.html"
+      ],
+      [
+        "UMN, pepino",
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cucumbers"
+      ],
+      [
+        "ICA, agricultura ecológica",
+        "https://www.ica.gov.co/areas/agricola/inocuidad/programas/agricultura-ecologica-1"
+      ],
+      [
+        "FAO, evapotranspiración",
+        "https://www.fao.org/4/X0490E/x0490e0a.htm"
+      ],
+      [
+        "USU, fuentes orgánicas de nutrientes",
+        "https://extension.usu.edu/vegetableguide/management/organic-nutrient-sources"
       ]
     ],
     "doc": "guias/hortalizas/pepino.md"

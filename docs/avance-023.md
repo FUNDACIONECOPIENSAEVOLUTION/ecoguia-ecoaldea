@@ -1,0 +1,3 @@
+# ECOGUÍA 0.23
+
+ECOAGENT verificó la portada 0.22 y la rama vegetal mediante capturas. Se corrige recorte de imagen principal (contain) y se añade acceso a tres asociaciones. Pimentón, pepino y yuca ampliados; 15 de 32 fichas en esta ronda. Nuevas asociaciones: milpa, zanahoria-lechuga-rúcula y tomate-lechuga-albahaca-cebolla. Los diseños y poblaciones son pilotos, no datos de campo. Se usan fotos de especies existentes y diagramas SVG de distribución; faltan láminas y fichas individuales de ahuyama, rúcula, cebolla y albahaca. El manual importa asociaciones. No se certifica el PDF directo. Pendiente revisar otras 17 fichas y visualización de despliegue.
