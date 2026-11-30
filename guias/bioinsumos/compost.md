@@ -32,10 +32,9 @@ No usar residuos peligrosos ni compost inmaduro; para estiércoles verificar red
 Registrar semillas o materiales, preparación, agua, abonos, trabajo, manejo y cosecha. Costo unitario = costo total / producción útil medida. No se dispone de cotización local verificada.
 
 ## Registro visual
-Fotografías por etapa pendientes de adquisición con licencia y verificación de identidad; no presentar imágenes genéricas como edades comprobadas.
+El atlas web registra seis ilustraciones conceptuales: selección, mezcla, humedad, calentamiento, maduración y aplicación. El calendario agrupa estas operaciones en cuatro fases de control. Las figuras no prueban temperatura, madurez ni inocuidad; las fotografías verificadas de campo continúan pendientes.
 
 ## Fuentes
-- https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden
 - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden
 
 ## Integración con estiércoles comunitarios
