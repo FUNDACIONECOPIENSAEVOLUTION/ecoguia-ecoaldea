@@ -31,7 +31,7 @@ No incorporar estiércol, agua residual o residuos crudos al estanque. Suspender
 Registrar insumos, cantidad, precio COP, fecha y proveedor; mano de obra, agua, energía y pérdidas. Dividir costo total por kg útiles cosechados. No hay cotizaciones locales verificadas. Para animales registrar peso semanal o quincenal y consumo acumulado; las metas deben proceder de la línea o especie específica. Para cultivos registrar población, peso por cosecha y descarte.
 
 ## Atlas visual
-Lámina generada en conversación, pendiente de transferencia al repositorio. Es una representación educativa, no fotografía de una instalación existente ni prueba de edad o rendimiento.
+El atlas web registra una lámina y seis ilustraciones conceptuales. Las dos primeras muestran reproducción e incubación especializadas, previas al inicio del lote de engorde. Los tiempos del calendario corresponden al lote iniciado con alevines trazables, no a la reproducción. Las figuras no son fotografías de instalaciones existentes ni pruebas de edad o rendimiento.
 
 ## Referencia técnica
 https://upra.gov.co/sites/default/files/publicaciones/documentos/20240320_Zonif_Cachama.pdf
