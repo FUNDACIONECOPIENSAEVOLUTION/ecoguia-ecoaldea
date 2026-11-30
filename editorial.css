@@ -60,3 +60,17 @@
 @media(max-width:580px){.directory-page .directory-grid{grid-template-columns:1fr}.directory-page .directory-card>img{aspect-ratio:16/9}.directory-page .directory-card>div{padding:14px}.editorial-manual .stagebook-grid{grid-template-columns:1fr}.editorial-manual .manual-controls .btn{width:100%;justify-content:center}.eco-image-viewer{padding:10px}.eco-viewer-nav button{padding:8px}}
 }
 @media print{.eco-image-viewer,.eco-zoom-hint{display:none!important}.eco-table-scroll{overflow:visible}.eco-table-scroll table{min-width:0}}
+
+/* 0.33 — lectura y navegación técnica de fichas */
+.guide-scientific{margin:.3rem 0 1rem;color:#49664f}
+.guide-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+.guide-summary>div{padding:16px;background:#eaf2e7;border:1px solid #d4e3d1;border-radius:10px;min-width:0}
+.guide-summary span{display:block;color:#425b4e;font-size:.85rem;margin-bottom:5px}
+.guide-summary strong{display:block;color:#173f34;font-size:1rem;line-height:1.5}
+.guide-intro{font-size:1.03rem;margin:16px 0}
+.guide-jumps{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.guide-jumps a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid #c7d9c5;border-radius:7px;text-decoration:none;background:#f2f7ef;color:#234c38;font-size:.87rem;font-weight:650}
+.guide-jumps a:hover,.guide-jumps a:focus-visible{background:#dcebd7}
+.manual-chapter [id]{scroll-margin-top:96px}
+@media(max-width:600px){.guide-summary{grid-template-columns:1fr}.guide-summary>div{padding:12px}.guide-jumps a{flex:1 1 42%;justify-content:center;text-align:center}}
+@media print{.guide-jumps{display:none!important}.guide-summary{grid-template-columns:1fr 1fr;break-inside:avoid}.guide-summary>div{padding:3mm;border-radius:0}.guide-summary strong{font-size:10pt}.guide-summary span{font-size:9pt}}
