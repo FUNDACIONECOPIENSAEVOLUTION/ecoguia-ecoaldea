@@ -35,4 +35,4 @@ Registrar materiales, insumos, agua, trabajo, pérdidas y kg útiles. Costo unit
 https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/327
 
 ## Atlas visual
-Pendiente de imágenes específicas verificadas.
+El atlas web registra seis ilustraciones conceptuales: lecho, sustrato, inoculación, procesamiento, humus y cosecha. El calendario conserva cuatro fases agrupadas. La cosecha depende de la evaluación del humus; las fotografías verificadas de campo continúan pendientes.
