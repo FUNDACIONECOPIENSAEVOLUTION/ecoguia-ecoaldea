@@ -35,4 +35,4 @@ Registrar materiales, insumos, agua, trabajo, pérdidas y kg útiles. Costo unit
 https://editorial.agrosavia.co/index.php/publicaciones/catalog/book/357
 
 ## Atlas visual
-Pendiente de imágenes específicas verificadas.
+El atlas web registra seis ilustraciones conceptuales: injerto, establecimiento, formación, floración, fruto y cosecha. El calendario mantiene sus cuatro hitos de planificación. La floración y la cosecha dependen del cultivar, el ambiente y la madurez real. Las fotografías verificadas de campo continúan pendientes.
